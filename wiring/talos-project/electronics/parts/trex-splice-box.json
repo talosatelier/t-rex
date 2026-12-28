@@ -1,0 +1,688 @@
+{
+ "format": "talos-electronic-part/1",
+ "id": "trex-splice-box",
+ "name": "Cajita del nudo",
+ "maker": "T-rex",
+ "kind": "distribution",
+ "summary": {
+  "en": "It joins 5 V, ground and data of the servos, the motor board and the Pi.",
+  "es": "Une 5 V, masa y datos de los servos, la placa de motores y la Pi."
+ },
+ "drawn": {
+  "by": "TALOS",
+  "from": null,
+  "licence": null,
+  "note": null
+ },
+ "model": null,
+ "board": null,
+ "shapes": [
+  {
+   "kind": "box",
+   "at": [
+    -5.8,
+    5.5,
+    -2.95
+   ],
+   "size_mm": [
+    1.2,
+    17.2,
+    11.0
+   ],
+   "radius_mm": 0,
+   "colour": "#8f9aa8",
+   "metal": false
+  },
+  {
+   "kind": "box",
+   "at": [
+    5.8,
+    5.5,
+    -2.95
+   ],
+   "size_mm": [
+    1.2,
+    17.2,
+    11.0
+   ],
+   "radius_mm": 0,
+   "colour": "#8f9aa8",
+   "metal": false
+  },
+  {
+   "kind": "box",
+   "at": [
+    0.0,
+    5.5,
+    -7.9
+   ],
+   "size_mm": [
+    10.4,
+    17.2,
+    1.1
+   ],
+   "radius_mm": 0,
+   "colour": "#8f9aa8",
+   "metal": false
+  },
+  {
+   "kind": "box",
+   "at": [
+    0.0,
+    5.5,
+    1.95
+   ],
+   "size_mm": [
+    10.4,
+    17.2,
+    1.2
+   ],
+   "radius_mm": 0,
+   "colour": "#8f9aa8",
+   "metal": false
+  },
+  {
+   "kind": "box",
+   "at": [
+    0.0,
+    -2.5,
+    -3.0
+   ],
+   "size_mm": [
+    10.4,
+    1.2,
+    8.7
+   ],
+   "radius_mm": 0,
+   "colour": "#8f9aa8",
+   "metal": false
+  },
+  {
+   "kind": "box",
+   "at": [
+    5.5,
+    6.3,
+    6.9
+   ],
+   "size_mm": [
+    1.8,
+    15.6,
+    8.7
+   ],
+   "radius_mm": 0,
+   "colour": "#8f9aa8",
+   "metal": false
+  },
+  {
+   "kind": "box",
+   "at": [
+    4.5,
+    -5.3,
+    -2.85
+   ],
+   "size_mm": [
+    3.8,
+    1.2,
+    10.8
+   ],
+   "radius_mm": 0,
+   "colour": "#8f9aa8",
+   "metal": false
+  },
+  {
+   "kind": "box",
+   "at": [
+    5.25,
+    -9.95,
+    -6.45
+   ],
+   "size_mm": [
+    2.3,
+    8.3,
+    9.6
+   ],
+   "radius_mm": 0,
+   "colour": "#8f9aa8",
+   "metal": false
+  }
+ ],
+ "connectors": [
+  {
+   "id": "S1",
+   "family": "leads",
+   "ways": 3,
+   "rows": 1,
+   "at": [
+    -2.4,
+    12.0,
+    -5.45
+   ],
+   "out": [
+    0,
+    1,
+    0
+   ],
+   "along": [
+    -1.0,
+    0.0,
+    0.0
+   ],
+   "pitch_mm": 1.7
+  },
+  {
+   "id": "S2",
+   "family": "leads",
+   "ways": 3,
+   "rows": 1,
+   "at": [
+    -2.4,
+    12.0,
+    -3.75
+   ],
+   "out": [
+    0,
+    1,
+    0
+   ],
+   "along": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "pitch_mm": 1.7
+  },
+  {
+   "id": "S11",
+   "family": "leads",
+   "ways": 3,
+   "rows": 1,
+   "at": [
+    2.667,
+    12.0,
+    -5.45
+   ],
+   "out": [
+    0,
+    1,
+    0
+   ],
+   "along": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "pitch_mm": 1.65
+  },
+  {
+   "id": "IN_5V",
+   "family": "leads",
+   "ways": 2,
+   "rows": 1,
+   "at": [
+    -4.0,
+    12.0,
+    -0.95
+   ],
+   "out": [
+    0,
+    1,
+    0
+   ],
+   "along": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "pitch_mm": 2.0
+  },
+  {
+   "id": "IN_GND",
+   "family": "leads",
+   "ways": 2,
+   "rows": 1,
+   "at": [
+    -2.0,
+    12.0,
+    -0.95
+   ],
+   "out": [
+    0,
+    1,
+    0
+   ],
+   "along": [
+    0.0,
+    0.0,
+    -1.0
+   ],
+   "pitch_mm": 2.0
+  },
+  {
+   "id": "MB_5V",
+   "family": "leads",
+   "ways": 1,
+   "rows": 1,
+   "at": [
+    -0.2,
+    12.0,
+    -1.85
+   ],
+   "out": [
+    0,
+    1,
+    0
+   ],
+   "along": [
+    1,
+    0,
+    0
+   ],
+   "pitch_mm": 0
+  },
+  {
+   "id": "MB_GND",
+   "family": "leads",
+   "ways": 1,
+   "rows": 1,
+   "at": [
+    -0.2,
+    12.0,
+    -0.25
+   ],
+   "out": [
+    0,
+    1,
+    0
+   ],
+   "along": [
+    1,
+    0,
+    0
+   ],
+   "pitch_mm": 0
+  },
+  {
+   "id": "MB_DATA",
+   "family": "leads",
+   "ways": 1,
+   "rows": 1,
+   "at": [
+    1.3,
+    12.0,
+    0.35
+   ],
+   "out": [
+    0,
+    1,
+    0
+   ],
+   "along": [
+    1,
+    0,
+    0
+   ],
+   "pitch_mm": 0
+  },
+  {
+   "id": "PI",
+   "family": "leads",
+   "ways": 2,
+   "rows": 1,
+   "at": [
+    3.6,
+    12.0,
+    -3.75
+   ],
+   "out": [
+    0,
+    1,
+    0
+   ],
+   "along": [
+    1.0,
+    0.0,
+    0.0
+   ],
+   "pitch_mm": 1.6
+  }
+ ],
+ "pins": [
+  {
+   "id": "S1.1",
+   "name": "GND",
+   "function": "ground",
+   "type": "passive",
+   "alternates": [],
+   "level_v": null,
+   "max_v": null,
+   "max_a": null,
+   "role": null,
+   "needed": false,
+   "origin": "assumed"
+  },
+  {
+   "id": "S1.2",
+   "name": "5V",
+   "function": "power",
+   "type": "passive",
+   "alternates": [],
+   "level_v": null,
+   "max_v": null,
+   "max_a": null,
+   "role": null,
+   "needed": false,
+   "origin": "assumed"
+  },
+  {
+   "id": "S1.3",
+   "name": "DATA",
+   "function": "servo",
+   "type": "passive",
+   "alternates": [],
+   "level_v": null,
+   "max_v": null,
+   "max_a": null,
+   "role": "data",
+   "needed": false,
+   "origin": "assumed"
+  },
+  {
+   "id": "S2.1",
+   "name": "GND",
+   "function": "ground",
+   "type": "passive",
+   "alternates": [],
+   "level_v": null,
+   "max_v": null,
+   "max_a": null,
+   "role": null,
+   "needed": false,
+   "origin": "assumed"
+  },
+  {
+   "id": "S2.2",
+   "name": "5V",
+   "function": "power",
+   "type": "passive",
+   "alternates": [],
+   "level_v": null,
+   "max_v": null,
+   "max_a": null,
+   "role": null,
+   "needed": false,
+   "origin": "assumed"
+  },
+  {
+   "id": "S2.3",
+   "name": "DATA",
+   "function": "servo",
+   "type": "passive",
+   "alternates": [],
+   "level_v": null,
+   "max_v": null,
+   "max_a": null,
+   "role": "data",
+   "needed": false,
+   "origin": "assumed"
+  },
+  {
+   "id": "S11.1",
+   "name": "GND",
+   "function": "ground",
+   "type": "passive",
+   "alternates": [],
+   "level_v": null,
+   "max_v": null,
+   "max_a": null,
+   "role": null,
+   "needed": false,
+   "origin": "assumed"
+  },
+  {
+   "id": "S11.2",
+   "name": "5V",
+   "function": "power",
+   "type": "passive",
+   "alternates": [],
+   "level_v": null,
+   "max_v": null,
+   "max_a": null,
+   "role": null,
+   "needed": false,
+   "origin": "assumed"
+  },
+  {
+   "id": "S11.3",
+   "name": "DATA",
+   "function": "servo",
+   "type": "passive",
+   "alternates": [],
+   "level_v": null,
+   "max_v": null,
+   "max_a": null,
+   "role": "data",
+   "needed": false,
+   "origin": "assumed"
+  },
+  {
+   "id": "IN_5V.1",
+   "name": "5V",
+   "function": "power",
+   "type": "passive",
+   "alternates": [],
+   "level_v": null,
+   "max_v": null,
+   "max_a": null,
+   "role": null,
+   "needed": false,
+   "origin": "assumed"
+  },
+  {
+   "id": "IN_5V.2",
+   "name": "5V",
+   "function": "power",
+   "type": "passive",
+   "alternates": [],
+   "level_v": null,
+   "max_v": null,
+   "max_a": null,
+   "role": null,
+   "needed": false,
+   "origin": "assumed"
+  },
+  {
+   "id": "IN_GND.1",
+   "name": "GND",
+   "function": "ground",
+   "type": "passive",
+   "alternates": [],
+   "level_v": null,
+   "max_v": null,
+   "max_a": null,
+   "role": null,
+   "needed": false,
+   "origin": "assumed"
+  },
+  {
+   "id": "IN_GND.2",
+   "name": "GND",
+   "function": "ground",
+   "type": "passive",
+   "alternates": [],
+   "level_v": null,
+   "max_v": null,
+   "max_a": null,
+   "role": null,
+   "needed": false,
+   "origin": "assumed"
+  },
+  {
+   "id": "MB_5V.1",
+   "name": "5V",
+   "function": "power",
+   "type": "passive",
+   "alternates": [],
+   "level_v": null,
+   "max_v": null,
+   "max_a": null,
+   "role": null,
+   "needed": false,
+   "origin": "assumed"
+  },
+  {
+   "id": "MB_GND.1",
+   "name": "GND",
+   "function": "ground",
+   "type": "passive",
+   "alternates": [],
+   "level_v": null,
+   "max_v": null,
+   "max_a": null,
+   "role": null,
+   "needed": false,
+   "origin": "assumed"
+  },
+  {
+   "id": "MB_DATA.1",
+   "name": "DATA",
+   "function": "servo",
+   "type": "passive",
+   "alternates": [],
+   "level_v": null,
+   "max_v": null,
+   "max_a": null,
+   "role": "data",
+   "needed": false,
+   "origin": "assumed"
+  },
+  {
+   "id": "PI.1",
+   "name": "5V",
+   "function": "power",
+   "type": "passive",
+   "alternates": [],
+   "level_v": null,
+   "max_v": null,
+   "max_a": null,
+   "role": null,
+   "needed": false,
+   "origin": "assumed"
+  },
+  {
+   "id": "PI.2",
+   "name": "GND",
+   "function": "ground",
+   "type": "passive",
+   "alternates": [],
+   "level_v": null,
+   "max_v": null,
+   "max_a": null,
+   "role": null,
+   "needed": false,
+   "origin": "assumed"
+  }
+ ],
+ "banks": [
+  {
+   "name": {
+    "en": "Cajita del nudo",
+    "es": "Cajita del nudo"
+   },
+   "left": [
+    "S1.1",
+    "S1.2",
+    "S1.3",
+    "S2.1",
+    "S2.2",
+    "S2.3",
+    "S11.1",
+    "S11.2",
+    "S11.3",
+    "IN_5V.1",
+    "IN_5V.2",
+    "IN_GND.1",
+    "IN_GND.2"
+   ],
+   "right": [
+    "MB_5V.1",
+    "MB_GND.1",
+    "MB_DATA.1",
+    "PI.1",
+    "PI.2"
+   ],
+   "verified": false
+  }
+ ],
+ "devices": [],
+ "links": [
+  {
+   "id": "5V",
+   "function": "power",
+   "level_v": null,
+   "pins": [
+    "S1.2",
+    "S2.2",
+    "S11.2",
+    "IN_5V.1",
+    "IN_5V.2",
+    "MB_5V.1",
+    "PI.1"
+   ]
+  },
+  {
+   "id": "GND",
+   "function": "ground",
+   "level_v": null,
+   "pins": [
+    "S1.1",
+    "S2.1",
+    "S11.1",
+    "IN_GND.1",
+    "IN_GND.2",
+    "MB_GND.1",
+    "PI.2"
+   ]
+  },
+  {
+   "id": "DATA",
+   "function": "servo",
+   "level_v": null,
+   "pins": [
+    "S1.3",
+    "S2.3",
+    "S11.3",
+    "MB_DATA.1"
+   ]
+  }
+ ],
+ "electrical": {
+  "supply_min_v": {
+   "value": null,
+   "origin": "not_published",
+   "note": "It has none"
+  },
+  "supply_max_v": {
+   "value": null,
+   "origin": "not_published",
+   "note": "Not published"
+  },
+  "supply_abs_max_v": {
+   "value": null,
+   "origin": "not_published",
+   "note": "Not published"
+  },
+  "typical_a": {
+   "value": null,
+   "origin": "not_published",
+   "note": "It depends on what is on it"
+  },
+  "max_a": {
+   "value": null,
+   "origin": "not_published",
+   "note": "Not published"
+  },
+  "can_termination": null,
+  "i2c": null
+ },
+ "sources": []
+}

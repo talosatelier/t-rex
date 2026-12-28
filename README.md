@@ -1,0 +1,69 @@
+<div align="center">
+
+# TALOS T-rex
+
+### A small walking T-rex, designed with [TALOS](https://github.com/talosatelier/talos)
+
+**Beta. Designed and simulated. Nobody has printed or built it yet.**
+
+![Status: beta](https://img.shields.io/badge/status-beta-4B0BA0)
+[![License: MIT](https://img.shields.io/badge/license-MIT-555)](LICENSE)
+
+</div>
+
+![The T-rex walks, roars and picks up a ball, in simulation](media/trex-beta.webp)
+
+<p align="center"><sub>Everything here is a physics simulation. Walking is learned. The roar and the ball are motions written by hand.</sub></p>
+
+> [!WARNING]
+> **Do not print it or buy the parts yet.** By our own calculation, the thigh, the hip bracket and the shin of this version
+> would crack after 0.5 to 2 hours of walking. We are changing their shape for V1.
+
+## What you can do today
+
+**Watch it move**, on any computer with Python:
+
+```sh
+git clone https://github.com/talosatelier/t-rex
+cd t-rex/robot
+pip install mujoco numpy
+python view.py clips/walk.npz    # or clips/roar.npz, clips/ball.npz
+```
+
+**Open the CAD.** 47 printed parts in [`cad/`](cad/PARTS.md): STL for all of them, STEP for the mechanical ones.
+
+**Train it.** The robot, the rewards and the walking policy are in [`training/`](docs/training.md).
+
+## What works, and how we know
+
+| Motion | How it is made | Result in simulation |
+|---|---|---|
+| **Walk** | Learned (reinforcement learning) | 0 of 64 robots fall at each speed from 0 to 0.18 m/s, on flat ground |
+| **Roar** | Written by hand | 0 of 48 fall with our motor model, 40 of 48 with the weaker curve its maker publishes |
+| **Pick up a ball** | Written by hand | 93 of 96 pick it up, 1 falls. Soft 36 mm ball, placed in front of the robot |
+
+Every robot in those tests has slightly different weights, friction and motors. None of this has run on a real robot.
+
+## V1, coming soon
+
+- New feet, with a curved rubber sole. The robot can stand on them, and we are training it to walk again with them.
+- Stronger legs.
+- The definitive wiring, print settings and an assembly guide.
+
+## What is in each folder
+
+| Folder | What it has |
+|---|---|
+| [`cad/`](cad/PARTS.md) | The printed parts, STL and STEP |
+| `robot/` | The whole robot for [MuJoCo](https://mujoco.org), the viewer and the three recordings |
+| [`training/`](docs/training.md) | What we trained the walk with, and the trained policy |
+| [`wiring/`](wiring/README.md) | The wiring, as drawn today |
+| [`docs/`](docs/status.md) | What is checked and what is not |
+
+The robot has 15 Dynamixel XL330-M288-T servos, an OpenRB-150 board, a Raspberry Pi Zero 2 W and one camera battery.
+In the 3D model, the servos, the OpenRB board and the 5 V converter are plain blocks: we do not redistribute their makers'
+files. Download them from [ROBOTIS](https://www.robotis.com) and [Pololu](https://www.pololu.com/product/4091).
+
+## License
+
+[MIT](LICENSE), except what comes from others: see [NOTICE](NOTICE.md).

@@ -1,0 +1,275 @@
+{
+ "format": "talos-electronic-part/1",
+ "id": "fuse-mini-10a-keystone-3568",
+ "name": "MINI 297 · 10 A",
+ "maker": "Littelfuse",
+ "kind": "fuse",
+ "summary": {
+  "en": "Small blade fuse of 10 A (red), in its Keystone 3568 holder. It melts and cuts the + of the battery.",
+  "es": "Fusible de coche pequeño, de 10 A (rojo), en su portafusible Keystone 3568. Se funde y corta el + de la batería."
+ },
+ "drawn": {
+  "by": "TALOS",
+  "from": null,
+  "licence": null,
+  "note": {
+   "en": "Measures of the datasheets: holder 16.00 × 6.73 × 7.37 with legs of 2.79; fuse 10.9 × 3.8 × 8.8.",
+   "es": "Medidas de las fichas: portafusible 16,00 × 6,73 × 7,37 con patas de 2,79; fusible 10,9 × 3,8 × 8,8."
+  }
+ },
+ "model": null,
+ "board": null,
+ "shapes": [
+  {
+   "kind": "box",
+   "at": [
+    0,
+    0,
+    -6.475
+   ],
+   "size_mm": [
+    16.0,
+    6.73,
+    7.37
+   ],
+   "radius_mm": 0.5,
+   "colour": "#1e2024",
+   "metal": false
+  },
+  {
+   "kind": "box",
+   "at": [
+    0,
+    0,
+    -14.56
+   ],
+   "size_mm": [
+    10.9,
+    3.8,
+    8.8
+   ],
+   "radius_mm": 0.5,
+   "colour": "#d8372c",
+   "metal": false
+  },
+  {
+   "kind": "box",
+   "at": [
+    -4.95,
+    -1.7,
+    -1.4
+   ],
+   "size_mm": [
+    1.57,
+    0.6,
+    2.8
+   ],
+   "radius_mm": 0,
+   "colour": "#c7cbd1",
+   "metal": true
+  },
+  {
+   "kind": "box",
+   "at": [
+    -4.95,
+    1.7,
+    -1.4
+   ],
+   "size_mm": [
+    1.57,
+    0.6,
+    2.8
+   ],
+   "radius_mm": 0,
+   "colour": "#c7cbd1",
+   "metal": true
+  },
+  {
+   "kind": "box",
+   "at": [
+    4.95,
+    -1.7,
+    -1.4
+   ],
+   "size_mm": [
+    1.57,
+    0.6,
+    2.8
+   ],
+   "radius_mm": 0,
+   "colour": "#c7cbd1",
+   "metal": true
+  },
+  {
+   "kind": "box",
+   "at": [
+    4.95,
+    1.7,
+    -1.4
+   ],
+   "size_mm": [
+    1.57,
+    0.6,
+    2.8
+   ],
+   "radius_mm": 0,
+   "colour": "#c7cbd1",
+   "metal": true
+  }
+ ],
+ "connectors": [
+  {
+   "id": "IN",
+   "family": "leads",
+   "ways": 1,
+   "rows": 1,
+   "at": [
+    4.95,
+    0,
+    0
+   ],
+   "out": [
+    0,
+    0,
+    1
+   ],
+   "along": [
+    1,
+    0,
+    0
+   ],
+   "pitch_mm": 0
+  },
+  {
+   "id": "OUT",
+   "family": "leads",
+   "ways": 1,
+   "rows": 1,
+   "at": [
+    -4.95,
+    0,
+    0
+   ],
+   "out": [
+    0,
+    0,
+    1
+   ],
+   "along": [
+    1,
+    0,
+    0
+   ],
+   "pitch_mm": 0
+  }
+ ],
+ "pins": [
+  {
+   "id": "IN.1",
+   "name": "IN",
+   "function": "power",
+   "type": "passive",
+   "alternates": [],
+   "level_v": null,
+   "max_v": 32,
+   "max_a": 10,
+   "role": null,
+   "needed": true,
+   "origin": "source",
+   "source": "mini",
+   "at": "p. 1, Ratings"
+  },
+  {
+   "id": "OUT.1",
+   "name": "OUT",
+   "function": "power",
+   "type": "passive",
+   "alternates": [],
+   "level_v": null,
+   "max_v": 32,
+   "max_a": 10,
+   "role": null,
+   "needed": true,
+   "origin": "source",
+   "source": "mini",
+   "at": "p. 1, Ratings"
+  }
+ ],
+ "banks": [
+  {
+   "name": {
+    "en": "MINI 297 · 10 A",
+    "es": "MINI 297 · 10 A"
+   },
+   "left": [
+    "IN.1"
+   ],
+   "right": [
+    "OUT.1"
+   ],
+   "verified": false
+  }
+ ],
+ "devices": [],
+ "links": [
+  {
+   "id": "V",
+   "function": "power",
+   "level_v": null,
+   "pins": [
+    "IN.1",
+    "OUT.1"
+   ]
+  }
+ ],
+ "electrical": {
+  "supply_min_v": {
+   "value": null,
+   "origin": "not_published",
+   "note": "It has none"
+  },
+  "supply_max_v": {
+   "value": 32,
+   "origin": "source",
+   "source": "mini",
+   "at": "p. 1, Voltage Rating"
+  },
+  "supply_abs_max_v": {
+   "value": null,
+   "origin": "not_published",
+   "note": "Not published"
+  },
+  "typical_a": {
+   "value": null,
+   "origin": "not_published",
+   "note": "It depends on what is on it"
+  },
+  "max_a": {
+   "value": 10,
+   "origin": "source",
+   "source": "mini",
+   "at": "p. 1, Ratings",
+   "note": "At 110 % it holds 100 hours at least"
+  },
+  "can_termination": null,
+  "i2c": null
+ },
+ "sources": [
+  {
+   "id": "mini",
+   "title": "Littelfuse, MINI blade fuses, 32 V (297)",
+   "url": "https://www.littelfuse.com/",
+   "read": "2026-12-26",
+   "revision": "No revision",
+   "kind": "maker"
+  },
+  {
+   "id": "key",
+   "title": "Keystone, catalogue M65, p. 42 (3568)",
+   "url": "https://www.keyelco.com/",
+   "read": "2026-12-26",
+   "revision": "M65",
+   "kind": "maker"
+  }
+ ]
+}

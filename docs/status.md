@@ -1,0 +1,28 @@
+# What is checked and what is not
+
+**Beta, 28 December 2026.** New head, chest, arms and neck, with the first version of the feet.
+
+## Checked, in simulation or by calculation
+- **Walking** (policy `remata_2_3350`), with the weights of this version: flat ground, 0, 0.05, 0.10, 0.15 and 0.18 m/s, 64
+  robots at each speed, none falls. On ±3 mm bumps, 80 robots at 0.10 and 0.18 m/s, none falls. At 0.05 m/s it only makes half
+  of the speed it is asked for.
+- **The weaker motor:** with the curve the servo maker publishes, 64 robots at 0.10 m/s and 64 at 0.18, none falls.
+- **Turning:** a 34-second route with turns, 16 robots, none falls. A program corrects the heading, as a person with a remote
+  control would.
+- **STEP files:** each one has the same volume and outer size as its STL.
+
+## Known problems
+- **The legs would not last.** Calculated fatigue life walking: thigh and shin, less than 1 hour; hip bracket, about 2.
+- **The first feet** would last less than 1 hour, printed standing up.
+- **The tongue and the jaw overlap** by about 7 mm³.
+- **The strength of the ring that holds the neck** is not checked.
+- **The roar** falls over in 40 of 48 tests with the motor curve published by the maker.
+
+## Not done
+- Nothing has been printed, weighed, wired or run on a real robot. All the weights are calculated.
+- There is no program for the real robot yet: only the simulation.
+- The robot does not see the ball: it repeats the same motion, so the ball has to be in its exact place. In an earlier version of
+  the motion, a ball 1 cm too close was picked up only 58 % of the time.
+- The roar and the ball were tested with a robot 7 g lighter than this one (1113 g instead of 1120 g).
+- There are no print settings and no assembly guide.
+- Tail and sound: the tail does not move and the roar is silent.

@@ -1,0 +1,341 @@
+{
+ "criterio": "Escrito el 22-12-2026, antes de entrenar: con ±3 mm de relieve caen ≤ 5 % de los arranques en 20 s, y en llano hace ≥ 80 % de la velocidad pedida a 0,10, 0,15 y 0,18 m/s. Ampliado el 22-12-2026, también antes de entrenar: con el motor pesimista (la curva de la ficha del XL330) en llano caen ≤ 5 % y hace ≥ 80 % a 0,10 y 0,18 m/s. Tiene que cumplir las tres. ±5 mm se mide como prueba dura, sin criterio. Ampliado el 23-12-2026, antes de entrenar (ventana E): en llano, también a velocidad 0, siguen de pie ≥ 95 % y el tronco va por encima del 85 % de su altura de pie el 95 % del tiempo, con ≤ 15° de inclinación; sin orden, quieto (≤ 0,02 m/s). Ampliado el 24-12-2026, antes de entrenar: las caídas se cuentan orden por orden; no se pasa más de 0,05 m/s de lo pedido; levanta los pies ≥ 4 mm; y al menos el 90 % de los arranques, uno por uno, va de pie, del 60 % de lo pedido a 0,06 m/s de más, girando ≤ 0,10 rad/s (≤ 0,03 parado) y con ≤ 0,04 m/s de lado; y en ±3 mm avanza al menos al 50 % de lo pedido. Ampliado tras la primera sesión corta: ninguna junta aprieta contra su tope más del 5 % del tiempo ni va pegada a él más del 10 %, ni lo pasa más de 1° (percentil 99), ni golpea donde chocan las piezas más de 2 veces por minuto; parado, ninguna toca su límite de fuerza más del 5 %, y andando, ninguna de las patas más del 20 %. Cambiado el 25-12-2026, antes de entrenar (ventana E): lo de ±3 mm se aprueba sobre la malla gruesa (50 mm de suelo bajo los baches, medida «suelo3_gruesa»), con los mismos topes: caen ≤ 5 % y avanza al menos al 50 % de lo pedido. Motivo: la suela atraviesa la malla fina (6 mm), y un suelo que se atraviesa no representa un suelo. No es para que sea más fácil: con ±3 mm la política de partida se cae igual en las dos (34 de 80 en la fina, 33 de 80 en la gruesa). La fina se mide también («suelo3») y se enseña, sin decidir. Cómo se comparan las dos recetas, decidido antes de lanzar: con varias copias de cada corrida (de la 3200 a la 3700) y con las dos semillas (sesión 4, la 42; sesión 5, la 7), nunca con una sola copia; una diferencia de menos de 10 puntos no cuenta; y a 0,10 m/s no se decide casi nada, porque ahí cambia mucho de una copia a la siguiente.",
+ "exige": [
+  {
+   "medida": "suelo3_gruesa",
+   "caen_pct_max": 5,
+   "ordenes": [
+    0.1,
+    0.18
+   ],
+   "velocidad_pct_min": 50
+  },
+  {
+   "medida": "llano",
+   "velocidad_pct_min": 80,
+   "ordenes": [
+    0.1,
+    0.15,
+    0.18
+   ],
+   "caen_pct_max": 5,
+   "de_pie": [
+    0,
+    0.1,
+    0.15,
+    0.18
+   ],
+   "altura_pct_min": 85,
+   "inclinacion_max": 15,
+   "quieto_m_s_max": 0.02,
+   "de_mas_m_s_max": 0.05,
+   "alza_mm_min": 4,
+   "robots_pct_min": 90,
+   "robot_velocidad_pct_min": 60,
+   "robot_de_mas_m_s_max": 0.06,
+   "robot_giro_max": 0.1,
+   "robot_giro_max_quieto": 0.03,
+   "robot_deriva_max": 0.04,
+   "empuja_tope_pct_max": 5,
+   "pegada_tope_pct_max": 10,
+   "golpes_pared_min_max": 2,
+   "pasa_tope_deg_p99_max": 1,
+   "limite_pct_max": {
+    "parado": 5,
+    "andando": 20
+   }
+  },
+  {
+   "medida": "pesimista",
+   "caen_pct_max": 5,
+   "velocidad_pct_min": 80,
+   "ordenes": [
+    0.1,
+    0.18
+   ],
+   "de_pie": [
+    0.1,
+    0.18
+   ],
+   "altura_pct_min": 85,
+   "inclinacion_max": 15,
+   "quieto_m_s_max": 0.02,
+   "de_mas_m_s_max": 0.05,
+   "alza_mm_min": 4,
+   "robots_pct_min": 90,
+   "robot_velocidad_pct_min": 60,
+   "robot_de_mas_m_s_max": 0.06,
+   "robot_giro_max": 0.1,
+   "robot_giro_max_quieto": 0.03,
+   "robot_deriva_max": 0.04,
+   "empuja_tope_pct_max": 5,
+   "pegada_tope_pct_max": 10,
+   "golpes_pared_min_max": 2,
+   "pasa_tope_deg_p99_max": 1,
+   "limite_pct_max": {
+    "parado": 5,
+    "andando": 20
+   }
+  }
+ ],
+ "casos": {
+  "montado_5V": {
+   "robot": "robot_montado.json",
+   "V": 5.0,
+   "L_A": {
+    "hip_yaw": 0.25,
+    "hip_roll": 0.35,
+    "hip_pitch": 0.95,
+    "knee": 0.9,
+    "ankle": 0.55,
+    "neck_pitch": 0.3,
+    "head_pitch": 0.2,
+    "head_yaw": 0.3,
+    "head_roll": 0.1
+   },
+   "dispersion_V": 0.03,
+   "xl330": {
+    "m6": 0.5,
+    "xl330_curva": 0.5
+   },
+   "que": "robot montado, 5 V regulados"
+  },
+  "borrador_5V": {
+   "robot": "robot_borrador.json",
+   "V": 5.0,
+   "L_A": {
+    "xl330": 1.75,
+    "xc330": 1.8
+   },
+   "dispersion_V": 0.03,
+   "xl330": {
+    "m6": 0.5,
+    "xl330_curva": 0.5
+   },
+   "que": "piezas reales de hoy sin acabar de montar, 5 V. Solo para probar el paquete"
+  },
+  "previsto_5V": {
+   "robot": "robot_previsto.json",
+   "V": 5.0,
+   "L_A": {
+    "xl330": 1.75,
+    "xc330": 1.8
+   },
+   "dispersion_V": 0.03,
+   "xl330": {
+    "m6": 0.5,
+    "xl330_curva": 0.5
+   },
+   "que": "robot previsto el 22-12-2026 (1125 g), 5 V. Solo para probar el paquete"
+  }
+ },
+ "corridas": [
+  {
+   "caso": "montado_5V",
+   "minimo_h": 1.0,
+   "desde": "sigue_1_1800/model_1800.pt",
+   "mas": 1900,
+   "mira": 400,
+   "corta": 1000,
+   "todo_tarde": 400,
+   "cabeza_lado": [
+    [
+     0,
+     3
+    ],
+    [
+     700,
+     6
+    ],
+    [
+     1000,
+     9
+    ],
+    [
+     1700,
+     12
+    ]
+   ],
+   "relieve": "0,1,2,3",
+   "relieve_en": "2200,2450,2700",
+   "relieve_parte": "0.25,0.35,0.5",
+   "vel_std2": "0:0.04,1850:0.02,2000:0.01",
+   "ruido_min": 0.2,
+   "sesion": 4,
+   "nombre": "remata_1",
+   "semilla": 42
+  },
+  {
+   "caso": "montado_5V",
+   "minimo_h": 1.0,
+   "desde": "sigue_1_1800/model_1800.pt",
+   "mas": 1900,
+   "mira": 400,
+   "corta": 1000,
+   "todo_tarde": 400,
+   "cabeza_lado": [
+    [
+     0,
+     3
+    ],
+    [
+     700,
+     6
+    ],
+    [
+     1000,
+     9
+    ],
+    [
+     1700,
+     12
+    ]
+   ],
+   "relieve": "0,1,2,3",
+   "relieve_en": "2200,2450,2700",
+   "relieve_parte": "0.25,0.35,0.5",
+   "vel_std2": "0:0.04,1850:0.02,2000:0.01",
+   "ruido_min": 0.2,
+   "sesion": 4,
+   "nombre": "remata_2",
+   "semilla": 42,
+   "vel_media": 0.44
+  },
+  {
+   "caso": "montado_5V",
+   "minimo_h": 1.0,
+   "desde": "sigue_1_1800/model_1800.pt",
+   "mas": 1900,
+   "mira": 400,
+   "corta": 1000,
+   "todo_tarde": 400,
+   "cabeza_lado": [
+    [
+     0,
+     3
+    ],
+    [
+     700,
+     6
+    ],
+    [
+     1000,
+     9
+    ],
+    [
+     1700,
+     12
+    ]
+   ],
+   "relieve": "0,1,2,3",
+   "relieve_en": "2200,2450,2700",
+   "relieve_parte": "0.25,0.35,0.5",
+   "vel_std2": "0:0.04,1850:0.02,2000:0.01",
+   "ruido_min": 0.2,
+   "sesion": 5,
+   "nombre": "remata_1",
+   "semilla": 7
+  },
+  {
+   "caso": "montado_5V",
+   "minimo_h": 1.0,
+   "desde": "sigue_1_1800/model_1800.pt",
+   "mas": 1900,
+   "mira": 400,
+   "corta": 1000,
+   "todo_tarde": 400,
+   "cabeza_lado": [
+    [
+     0,
+     3
+    ],
+    [
+     700,
+     6
+    ],
+    [
+     1000,
+     9
+    ],
+    [
+     1700,
+     12
+    ]
+   ],
+   "relieve": "0,1,2,3",
+   "relieve_en": "2200,2450,2700",
+   "relieve_parte": "0.25,0.35,0.5",
+   "vel_std2": "0:0.04,1850:0.02,2000:0.01",
+   "ruido_min": 0.2,
+   "sesion": 5,
+   "nombre": "remata_2",
+   "semilla": 7,
+   "vel_media": 0.44
+  }
+ ],
+ "medidas": {
+  "llano": "--velocidades 0,.05,.1,.15,.18 --por 64",
+  "suelo3_gruesa": "--velocidades .1,.18 --por 80 --suelo 3 --malla gruesa",
+  "suelo3": "--velocidades .1,.18 --por 80 --suelo 3",
+  "suelo5": "--velocidades .1,.18 --por 80 --suelo 5",
+  "empujon": "--velocidades .1,.18 --por 50 --empujon 0.3",
+  "pesimista": "--velocidades .1,.18 --por 50 --xl330 xl330_curva",
+  "calor": "--velocidades .1,.18 --por 60 --segundos 14"
+ },
+ "prueba": {
+  "caso": "montado_5V",
+  "caso_si_no_hay_montado": "borrador_5V",
+  "desde": null,
+  "iteraciones": 20,
+  "entornos": [
+   2048,
+   4096
+  ]
+ },
+ "reserva_h": 0.5,
+ "corta": {
+  "medida": "--velocidades 0,.15 --por 64 --segundos 10",
+  "exige": [
+   {
+    "medida": "corta",
+    "caen_pct_max": 60,
+    "caen_ordenes": [
+     0.15
+    ],
+    "ordenes": [
+     0.15
+    ],
+    "velocidad_pct_min": 20
+   }
+  ]
+ },
+ "pronto": {
+  "medida": "--velocidades 0,.15 --por 64 --segundos 10",
+  "exige": [
+   {
+    "medida": "pronto",
+    "caen_pct_max": 20,
+    "caen_ordenes": [
+     0.15
+    ],
+    "ordenes": [
+     0.15
+    ],
+    "velocidad_pct_min": 50,
+    "de_pie": [
+     0.15
+    ],
+    "altura_pct_min": 80,
+    "inclinacion_max": 20,
+    "empuja_tope_pct_max": 10,
+    "pegada_tope_pct_max": 25,
+    "golpes_pared_min_max": 20,
+    "pasa_tope_deg_p99_max": 2,
+    "limite_pct_max": {
+     "parado": 10,
+     "andando": 30
+    }
+   }
+  ]
+ }
+}
