@@ -1,0 +1,12 @@
+{
+ "huella_robot": "683fd92fe9716e21",
+ "robot": "robot_montado.json",
+ "caso": "montado_5V",
+ "motor": {
+  "m6": 0.5,
+  "xl330_curva": 0.5
+ },
+ "desde": "model_3350.pt",
+ "desde_sha": "09df4bdbae802253",
+ "desde_robot": "9efca5b080556368"
+}

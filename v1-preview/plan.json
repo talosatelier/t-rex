@@ -1,0 +1,255 @@
+{
+ "criterio": "Suela curva (28-12-2026), escrito antes de entrenar: suelo llano, dureza sorteada de 11 a 40 N/mm. Mandan llano y pesimista. Sin baches hoy. El examen que decide se hace aparte, con las 18 tiras (examen de la ventana de apoyo). Escrito el 22-12-2026, antes de entrenar: con ±3 mm de relieve caen ≤ 5 % de los arranques en 20 s, y en llano hace ≥ 80 % de la velocidad pedida a 0,10, 0,15 y 0,18 m/s. ",
+ "exige": [
+  {
+   "medida": "llano",
+   "velocidad_pct_min": 80,
+   "ordenes": [
+    0.1,
+    0.15,
+    0.18
+   ],
+   "caen_pct_max": 5,
+   "de_pie": [
+    0,
+    0.1,
+    0.15,
+    0.18
+   ],
+   "altura_pct_min": 85,
+   "inclinacion_max": 15,
+   "quieto_m_s_max": 0.02,
+   "de_mas_m_s_max": 0.05,
+   "alza_mm_min": 4,
+   "robots_pct_min": 90,
+   "robot_velocidad_pct_min": 60,
+   "robot_de_mas_m_s_max": 0.06,
+   "robot_giro_max": 0.1,
+   "robot_giro_max_quieto": 0.03,
+   "robot_deriva_max": 0.04,
+   "empuja_tope_pct_max": 5,
+   "pegada_tope_pct_max": 10,
+   "golpes_pared_min_max": 2,
+   "pasa_tope_deg_p99_max": 1,
+   "limite_pct_max": {
+    "parado": 5,
+    "andando": 20
+   }
+  },
+  {
+   "medida": "pesimista",
+   "caen_pct_max": 5,
+   "velocidad_pct_min": 80,
+   "ordenes": [
+    0.1,
+    0.18
+   ],
+   "de_pie": [
+    0.1,
+    0.18
+   ],
+   "altura_pct_min": 85,
+   "inclinacion_max": 15,
+   "quieto_m_s_max": 0.02,
+   "de_mas_m_s_max": 0.05,
+   "alza_mm_min": 4,
+   "robots_pct_min": 90,
+   "robot_velocidad_pct_min": 60,
+   "robot_de_mas_m_s_max": 0.06,
+   "robot_giro_max": 0.1,
+   "robot_giro_max_quieto": 0.03,
+   "robot_deriva_max": 0.04,
+   "empuja_tope_pct_max": 5,
+   "pegada_tope_pct_max": 10,
+   "golpes_pared_min_max": 2,
+   "pasa_tope_deg_p99_max": 1,
+   "limite_pct_max": {
+    "parado": 5,
+    "andando": 20
+   }
+  }
+ ],
+ "casos": {
+  "montado_5V": {
+   "robot": "robot_montado.json",
+   "V": 5.0,
+   "L_A": {
+    "hip_yaw": 0.25,
+    "hip_roll": 0.35,
+    "hip_pitch": 0.95,
+    "knee": 0.9,
+    "ankle": 0.55,
+    "neck_pitch": 0.3,
+    "head_pitch": 0.2,
+    "head_yaw": 0.3,
+    "head_roll": 0.1
+   },
+   "dispersion_V": 0.03,
+   "xl330": {
+    "m6": 0.5,
+    "xl330_curva": 0.5
+   },
+   "que": "robot montado, 5 V regulados"
+  },
+  "borrador_5V": {
+   "robot": "robot_borrador.json",
+   "V": 5.0,
+   "L_A": {
+    "xl330": 1.75,
+    "xc330": 1.8
+   },
+   "dispersion_V": 0.03,
+   "xl330": {
+    "m6": 0.5,
+    "xl330_curva": 0.5
+   },
+   "que": "piezas reales de hoy sin acabar de montar, 5 V. Solo para probar el paquete"
+  },
+  "previsto_5V": {
+   "robot": "robot_previsto.json",
+   "V": 5.0,
+   "L_A": {
+    "xl330": 1.75,
+    "xc330": 1.8
+   },
+   "dispersion_V": 0.03,
+   "xl330": {
+    "m6": 0.5,
+    "xl330_curva": 0.5
+   },
+   "que": "robot previsto el 22-12-2026 (1125 g), 5 V. Solo para probar el paquete"
+  }
+ },
+ "corridas": [
+  {
+   "caso": "montado_5V",
+   "sesion": 1,
+   "nombre": "curva_1",
+   "semilla": 42,
+   "minimo_h": 1.0,
+   "desde": "remata_2_3350/model_3350.pt",
+   "mas": 2500,
+   "corta": 600,
+   "todo_tarde": 400,
+   "cabeza_lado": [
+    [
+     0,
+     3
+    ],
+    [
+     700,
+     6
+    ],
+    [
+     1000,
+     9
+    ],
+    [
+     1700,
+     12
+    ]
+   ],
+   "vel_std2": "0:0.04,1850:0.02,2000:0.01",
+   "ruido_min": 0.2,
+   "vel_media": 0.44,
+   "desde_otro_robot": true
+  },
+  {
+   "caso": "montado_5V",
+   "sesion": 1,
+   "nombre": "curva_2",
+   "semilla": 7,
+   "minimo_h": 1.8,
+   "desde": null,
+   "mas": 4400,
+   "mira": 800,
+   "corta": 2000,
+   "todo_tarde": 800,
+   "ayuda_paso": 900,
+   "cabeza_lado": [
+    [
+     0,
+     2
+    ],
+    [
+     600,
+     4
+    ],
+    [
+     1000,
+     6
+    ],
+    [
+     1600,
+     9
+    ],
+    [
+     2100,
+     12
+    ]
+   ]
+  }
+ ],
+ "medidas": {
+  "llano": "--velocidades 0,.05,.1,.15,.18 --por 64",
+  "empujon": "--velocidades .1,.18 --por 50 --empujon 0.3",
+  "pesimista": "--velocidades .1,.18 --por 50 --xl330 xl330_curva",
+  "calor": "--velocidades .1,.18 --por 60 --segundos 14"
+ },
+ "prueba": {
+  "caso": "montado_5V",
+  "caso_si_no_hay_montado": "borrador_5V",
+  "desde": null,
+  "iteraciones": 20,
+  "entornos": [
+   2048,
+   4096
+  ]
+ },
+ "reserva_h": 0.5,
+ "corta": {
+  "medida": "--velocidades 0,.15 --por 64 --segundos 10",
+  "exige": [
+   {
+    "medida": "corta",
+    "caen_pct_max": 60,
+    "caen_ordenes": [
+     0.15
+    ],
+    "ordenes": [
+     0.15
+    ],
+    "velocidad_pct_min": 20
+   }
+  ]
+ },
+ "pronto": {
+  "medida": "--velocidades 0,.15 --por 64 --segundos 10",
+  "exige": [
+   {
+    "medida": "pronto",
+    "caen_pct_max": 20,
+    "caen_ordenes": [
+     0.15
+    ],
+    "ordenes": [
+     0.15
+    ],
+    "velocidad_pct_min": 50,
+    "de_pie": [
+     0.15
+    ],
+    "altura_pct_min": 80,
+    "inclinacion_max": 20,
+    "empuja_tope_pct_max": 10,
+    "pegada_tope_pct_max": 25,
+    "golpes_pared_min_max": 20,
+    "pasa_tope_deg_p99_max": 2,
+    "limite_pct_max": {
+     "parado": 10,
+     "andando": 30
+    }
+   }
+  ]
+ }
+}
