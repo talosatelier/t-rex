@@ -1,0 +1,8094 @@
+{
+ "formato": "robot_montado/2",
+ "estado": "montado",
+ "nombre": "trex_v1_preview",
+ "nota": "V1 preview, 28-12-2026. The beta with curved rubber soles. Masses are calculated: nothing has been printed or weighed.",
+ "suelo_z_mm": 0.0,
+ "tronco_origen_mm": [
+  0.0,
+  0.0,
+  122.0
+ ],
+ "imu_mm": [
+  6.077,
+  -31.316,
+  153.878
+ ],
+ "flexion_de_pie_grados": 40.0,
+ "pegados": {
+  "mandibula": "cabeza"
+ },
+ "juntas": [
+  {
+   "nombre": "giro_L",
+   "padre": "torso",
+   "punto_mm": [
+    10.85,
+    17.5,
+    126.43
+   ],
+   "eje": "z",
+   "tope_grados": [
+    -7.0,
+    18.0
+   ],
+   "tope_medido_grados": [
+    -9.0,
+    20.0
+   ],
+   "tope_origen": [
+    "medido el 23-12-2026 23:44: libre hasta -9°, choca a -9.5° escuadra–pata_R.escuadra con las dos patas a la vez; −2° de margen",
+    "medido el 23-12-2026 23:44: libre hasta +20°, choca a +20.5° muslo–torso.bandeja; −2° de margen"
+   ]
+  },
+  {
+   "nombre": "balanceo_L",
+   "padre": "giro_L",
+   "punto_mm": [
+    33.0,
+    19.6,
+    104.23
+   ],
+   "eje": "x",
+   "tope_grados": [
+    -14.5,
+    25.5
+   ],
+   "tope_medido_grados": [
+    -16.5,
+    27.5
+   ],
+   "tope_origen": [
+    "medido el 23-12-2026 23:44: libre hasta -16.5°, choca a -17° suela–pata_R.suela con las dos patas a la vez; −2° de margen",
+    "medido el 23-12-2026 23:44: libre hasta +27.5°, choca a +28° escuadra–torso.bastidor; −2° de margen"
+   ]
+  },
+  {
+   "nombre": "cabeceo_L",
+   "padre": "balanceo_L",
+   "punto_mm": [
+    0,
+    58,
+    104.93
+   ],
+   "eje": "y",
+   "tope_grados": [
+    -64.0,
+    60.0
+   ],
+   "tope_medido_grados": [
+    -66.0,
+    62.0
+   ],
+   "tope_origen": [
+    "medido el 23-12-2026 23:44: libre hasta -66°, choca a -66.5° escuadra–espinilla; −2° de margen",
+    "medido el 23-12-2026 23:44: libre hasta +62°, choca a +62.5° espinilla–torso.bandeja; −2° de margen"
+   ]
+  },
+  {
+   "nombre": "rodilla_L",
+   "padre": "muslo_L",
+   "punto_mm": [
+    -10.9,
+    58,
+    68.9
+   ],
+   "eje": "y",
+   "tope_grados": [
+    -62.0,
+    39.5
+   ],
+   "tope_medido_grados": [
+    -64.0,
+    41.5
+   ],
+   "tope_origen": [
+    "medido el 23-12-2026 23:44: libre hasta -64°, choca a -64.5° escuadra–pie; −2° de margen",
+    "medido el 23-12-2026 23:44: libre hasta +41.5°, choca a +42° espinilla–muslo; −2° de margen"
+   ]
+  },
+  {
+   "nombre": "tobillo_L",
+   "padre": "tibia_L",
+   "punto_mm": [
+    2.8,
+    58,
+    19.495
+   ],
+   "eje": "y",
+   "tope_grados": [
+    -24.0,
+    24.0
+   ],
+   "tope_medido_grados": [
+    -38.0,
+    29.5
+   ],
+   "tope_origen": [
+    "medido el 23-12-2026 23:44: libre hasta -38°, choca a -38.5° espinilla–pie; −2° de margen; recortado a −24°: la clavija del servo 9, SUPUESTA (pata/PARA-QUIEN-SIGA.md)",
+    "medido el 23-12-2026 23:44: libre hasta +29.5°, choca a +30° suela–servo.servo9; −2° de margen; recortado a +24°: el cable del tobillo, Ø 3 SUPUESTO, cabe a +27,5° sin holgura apenas (3,05–3,42 mm) y a +24° con 1 mm (tobillo/INFORME.md)"
+   ]
+  },
+  {
+   "nombre": "giro_R",
+   "padre": "torso",
+   "punto_mm": [
+    10.85,
+    -17.5,
+    126.43
+   ],
+   "eje": "z",
+   "tope_grados": [
+    -18.0,
+    7.0
+   ],
+   "tope_medido_grados": [
+    -20.0,
+    9.0
+   ],
+   "tope_origen": [
+    "medido el 23-12-2026 23:44: libre hasta +20°, choca a +20.5° muslo–torso.bandeja; −2° de margen",
+    "medido el 23-12-2026 23:44: libre hasta -9°, choca a -9.5° escuadra–pata_R.escuadra con las dos patas a la vez; −2° de margen"
+   ]
+  },
+  {
+   "nombre": "balanceo_R",
+   "padre": "giro_R",
+   "punto_mm": [
+    33.0,
+    -19.6,
+    104.23
+   ],
+   "eje": "x",
+   "tope_grados": [
+    -25.5,
+    14.5
+   ],
+   "tope_medido_grados": [
+    -27.5,
+    16.5
+   ],
+   "tope_origen": [
+    "medido el 23-12-2026 23:44: libre hasta +27.5°, choca a +28° escuadra–torso.bastidor; −2° de margen",
+    "medido el 23-12-2026 23:44: libre hasta -16.5°, choca a -17° suela–pata_R.suela con las dos patas a la vez; −2° de margen"
+   ]
+  },
+  {
+   "nombre": "cabeceo_R",
+   "padre": "balanceo_R",
+   "punto_mm": [
+    0,
+    -58,
+    104.93
+   ],
+   "eje": "y",
+   "tope_grados": [
+    -64.0,
+    60.0
+   ],
+   "tope_medido_grados": [
+    -66.0,
+    62.0
+   ],
+   "tope_origen": [
+    "medido el 23-12-2026 23:44: libre hasta -66°, choca a -66.5° escuadra–espinilla; −2° de margen",
+    "medido el 23-12-2026 23:44: libre hasta +62°, choca a +62.5° espinilla–torso.bandeja; −2° de margen"
+   ]
+  },
+  {
+   "nombre": "rodilla_R",
+   "padre": "muslo_R",
+   "punto_mm": [
+    -10.9,
+    -58,
+    68.9
+   ],
+   "eje": "y",
+   "tope_grados": [
+    -62.0,
+    39.5
+   ],
+   "tope_medido_grados": [
+    -64.0,
+    41.5
+   ],
+   "tope_origen": [
+    "medido el 23-12-2026 23:44: libre hasta -64°, choca a -64.5° escuadra–pie; −2° de margen",
+    "medido el 23-12-2026 23:44: libre hasta +41.5°, choca a +42° espinilla–muslo; −2° de margen"
+   ]
+  },
+  {
+   "nombre": "tobillo_R",
+   "padre": "tibia_R",
+   "punto_mm": [
+    2.8,
+    -58,
+    19.495
+   ],
+   "eje": "y",
+   "tope_grados": [
+    -24.0,
+    24.0
+   ],
+   "tope_medido_grados": [
+    -38.0,
+    29.5
+   ],
+   "tope_origen": [
+    "medido el 23-12-2026 23:44: libre hasta -38°, choca a -38.5° espinilla–pie; −2° de margen; recortado a −24°: la clavija del servo 9, SUPUESTA (pata/PARA-QUIEN-SIGA.md)",
+    "medido el 23-12-2026 23:44: libre hasta +29.5°, choca a +30° suela–servo.servo9; −2° de margen; recortado a +24°: el cable del tobillo, Ø 3 SUPUESTO, cabe a +27,5° sin holgura apenas (3,05–3,42 mm) y a +24° con 1 mm (tobillo/INFORME.md)"
+   ]
+  },
+  {
+   "nombre": "cuello_cabeceo",
+   "padre": "torso",
+   "punto_mm": [
+    46,
+    0,
+    182.07
+   ],
+   "eje": "y",
+   "tope_grados": [
+    -54.0,
+    40.0
+   ],
+   "tope_medido_grados": [
+    -57.0,
+    43.0
+   ],
+   "tope_origen": [
+    "medido el 23-12-2026 23:44: libre hasta -57°, choca a -57.5° cabeza.craneo–torso.carcasa; −2° de margen; hasta donde llega la tabla cuello × cabeza de cabeza/v1/INFORME.md",
+    "medido el 23-12-2026 23:44: libre hasta +43°, choca a +43.5° cabeza.mandibula–torso.brazo_der; −2° de margen; hasta donde llega la tabla cuello × cabeza de cabeza/v1/INFORME.md"
+   ]
+  },
+  {
+   "nombre": "cabeza_cabeceo",
+   "padre": "cuello",
+   "punto_mm": [
+    46,
+    0,
+    225.0
+   ],
+   "eje": "y",
+   "tope_grados": [
+    -70.0,
+    20.0
+   ],
+   "tope_medido_grados": [
+    -81.5,
+    31.5
+   ],
+   "tope_origen": [
+    "medido el 23-12-2026 23:44: libre hasta -81.5°, choca a -82° cabeza.craneo–torso.bastidor; −2° de margen; hasta donde llega la tabla cuello × cabeza de cabeza/v1/INFORME.md",
+    "medido el 23-12-2026 23:44: libre hasta +31.5°, choca a +32° cabeza.mandibula–torso.bastidor; −2° de margen; hasta donde llega la tabla cuello × cabeza de cabeza/v1/INFORME.md"
+   ]
+  },
+  {
+   "nombre": "cabeza_giro",
+   "padre": "horquilla_cabeza",
+   "punto_mm": [
+    46,
+    0,
+    243.7
+   ],
+   "eje": "z",
+   "tope_grados": [
+    -60.0,
+    60.0
+   ],
+   "tope_medido_grados": [
+    -92.0,
+    92.0
+   ],
+   "tope_origen": [
+    "medido el 23-12-2026 23:44: libre hasta -92°, no se miró más; −2° de margen; hasta donde llega la tabla cuello × cabeza de cabeza/v1/INFORME.md",
+    "medido el 23-12-2026 23:44: libre hasta +92°, no se miró más; −2° de margen; hasta donde llega la tabla cuello × cabeza de cabeza/v1/INFORME.md"
+   ]
+  },
+  {
+   "nombre": "cabeza_balanceo",
+   "padre": "puente_cabeza",
+   "punto_mm": [
+    61,
+    0,
+    258.2
+   ],
+   "eje": "x",
+   "tope_grados": [
+    -11.0,
+    11.0
+   ],
+   "tope_medido_grados": [
+    -13.0,
+    13.0
+   ],
+   "tope_origen": [
+    "medido el 23-12-2026 23:44: libre hasta -13°, choca a -13.5° cabeza.horquilla_cuello–cabeza.mandibula; −2° de margen",
+    "medido el 23-12-2026 23:44: libre hasta +13°, choca a +13.5° cabeza.horquilla_cuello–cabeza.mandibula; −2° de margen"
+   ]
+  }
+ ],
+ "servos": [
+  {
+   "nombre": "giro_L",
+   "modelo": "XL330-M288-T",
+   "cuerpo": "torso",
+   "masa_g": 18.0,
+   "centro_mm": [
+    3.628,
+    17.5,
+    140.448
+   ],
+   "inercia_g_mm2": [
+    1461.6,
+    2589.7,
+    2304.93,
+    0.0,
+    62.66,
+    0.0
+   ],
+   "plato_mm": [
+    10.85,
+    17.5,
+    126.43
+   ],
+   "plato_hacia": [
+    0,
+    0,
+    -1
+   ],
+   "caja_mm": [
+    [
+     -13.65,
+     7.5,
+     126.43
+    ],
+    [
+     20.35,
+     27.5,
+     152.43
+    ]
+   ],
+   "origen": "ficha"
+  },
+  {
+   "nombre": "balanceo_L",
+   "modelo": "XL330-M288-T",
+   "cuerpo": "giro_L",
+   "masa_g": 18.0,
+   "centro_mm": [
+    18.5,
+    19.6,
+    96.73
+   ],
+   "inercia_g_mm2": [
+    2334.0,
+    2527.5,
+    1393.5,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "plato_mm": [
+    33.0,
+    19.602,
+    104.23
+   ],
+   "plato_hacia": [
+    1,
+    0,
+    0
+   ],
+   "caja_mm": [
+    [
+     7.0,
+     9.6,
+     79.73
+    ],
+    [
+     30.0,
+     29.6,
+     113.73
+    ]
+   ],
+   "origen": "ficha"
+  },
+  {
+   "nombre": "cabeceo_L",
+   "modelo": "XL330-M288-T",
+   "cuerpo": "muslo_L",
+   "masa_g": 18.0,
+   "centro_mm": [
+    -7.386,
+    64.2,
+    103.628
+   ],
+   "inercia_g_mm2": [
+    1427.69,
+    2334.0,
+    2493.31,
+    0.0,
+    -193.93,
+    0.0
+   ],
+   "plato_mm": [
+    -0.001,
+    49.7,
+    104.929
+   ],
+   "plato_hacia": [
+    0,
+    -1,
+    0
+   ],
+   "caja_mm": [
+    [
+     -25.86,
+     52.7,
+     90.83
+    ],
+    [
+     11.09,
+     75.7,
+     116.43
+    ]
+   ],
+   "origen": "ficha"
+  },
+  {
+   "nombre": "rodilla_L",
+   "modelo": "XL330-M288-T",
+   "cuerpo": "muslo_L",
+   "masa_g": 18.0,
+   "centro_mm": [
+    -18.4,
+    64.2,
+    68.9
+   ],
+   "inercia_g_mm2": [
+    1393.5,
+    2334.0,
+    2527.5,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "plato_mm": [
+    -10.9,
+    49.7,
+    68.898
+   ],
+   "plato_hacia": [
+    0,
+    -1,
+    0
+   ],
+   "caja_mm": [
+    [
+     -35.4,
+     52.7,
+     58.9
+    ],
+    [
+     -1.4,
+     75.7,
+     78.9
+    ]
+   ],
+   "origen": "ficha"
+  },
+  {
+   "nombre": "tobillo_L",
+   "modelo": "XL330-M288-T",
+   "cuerpo": "tibia_L",
+   "masa_g": 18.0,
+   "centro_mm": [
+    -0.01,
+    58.0,
+    26.449
+   ],
+   "inercia_g_mm2": [
+    2368.37,
+    2334.0,
+    1552.63,
+    0.0,
+    393.87,
+    0.0
+   ],
+   "plato_mm": [
+    2.801,
+    43.5,
+    19.494
+   ],
+   "plato_hacia": [
+    0,
+    -1,
+    0
+   ],
+   "caja_mm": [
+    [
+     -15.65,
+     46.5,
+     6.94
+    ],
+    [
+     15.63,
+     69.5,
+     45.96
+    ]
+   ],
+   "origen": "ficha"
+  },
+  {
+   "nombre": "giro_R",
+   "modelo": "XL330-M288-T",
+   "cuerpo": "torso",
+   "masa_g": 18.0,
+   "centro_mm": [
+    3.628,
+    -17.5,
+    140.448
+   ],
+   "inercia_g_mm2": [
+    1461.6,
+    2589.7,
+    2304.93,
+    0.0,
+    62.66,
+    0.0
+   ],
+   "plato_mm": [
+    10.85,
+    -17.5,
+    126.43
+   ],
+   "plato_hacia": [
+    0,
+    0,
+    -1
+   ],
+   "caja_mm": [
+    [
+     -13.65,
+     -27.5,
+     126.43
+    ],
+    [
+     20.35,
+     -7.5,
+     152.43
+    ]
+   ],
+   "origen": "ficha"
+  },
+  {
+   "nombre": "balanceo_R",
+   "modelo": "XL330-M288-T",
+   "cuerpo": "giro_R",
+   "masa_g": 18.0,
+   "centro_mm": [
+    18.5,
+    -19.6,
+    96.73
+   ],
+   "inercia_g_mm2": [
+    2334.0,
+    2527.5,
+    1393.5,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "plato_mm": [
+    33.0,
+    -19.602,
+    104.23
+   ],
+   "plato_hacia": [
+    1,
+    0,
+    0
+   ],
+   "caja_mm": [
+    [
+     7.0,
+     -29.6,
+     79.73
+    ],
+    [
+     30.0,
+     -9.6,
+     113.73
+    ]
+   ],
+   "origen": "ficha"
+  },
+  {
+   "nombre": "cabeceo_R",
+   "modelo": "XL330-M288-T",
+   "cuerpo": "muslo_R",
+   "masa_g": 18.0,
+   "centro_mm": [
+    -7.386,
+    -64.2,
+    103.628
+   ],
+   "inercia_g_mm2": [
+    1427.69,
+    2334.0,
+    2493.31,
+    0.0,
+    -193.93,
+    0.0
+   ],
+   "plato_mm": [
+    -0.001,
+    -49.7,
+    104.929
+   ],
+   "plato_hacia": [
+    0,
+    1,
+    0
+   ],
+   "caja_mm": [
+    [
+     -25.86,
+     -75.7,
+     90.83
+    ],
+    [
+     11.09,
+     -52.7,
+     116.43
+    ]
+   ],
+   "origen": "ficha"
+  },
+  {
+   "nombre": "rodilla_R",
+   "modelo": "XL330-M288-T",
+   "cuerpo": "muslo_R",
+   "masa_g": 18.0,
+   "centro_mm": [
+    -18.4,
+    -64.2,
+    68.9
+   ],
+   "inercia_g_mm2": [
+    1393.5,
+    2334.0,
+    2527.5,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "plato_mm": [
+    -10.9,
+    -49.7,
+    68.898
+   ],
+   "plato_hacia": [
+    0,
+    1,
+    0
+   ],
+   "caja_mm": [
+    [
+     -35.4,
+     -75.7,
+     58.9
+    ],
+    [
+     -1.4,
+     -52.7,
+     78.9
+    ]
+   ],
+   "origen": "ficha"
+  },
+  {
+   "nombre": "tobillo_R",
+   "modelo": "XL330-M288-T",
+   "cuerpo": "tibia_R",
+   "masa_g": 18.0,
+   "centro_mm": [
+    -0.01,
+    -58.0,
+    26.449
+   ],
+   "inercia_g_mm2": [
+    2368.37,
+    2334.0,
+    1552.63,
+    0.0,
+    393.87,
+    0.0
+   ],
+   "plato_mm": [
+    2.801,
+    -43.5,
+    19.494
+   ],
+   "plato_hacia": [
+    0,
+    1,
+    0
+   ],
+   "caja_mm": [
+    [
+     -15.65,
+     -69.5,
+     6.94
+    ],
+    [
+     15.63,
+     -46.5,
+     45.96
+    ]
+   ],
+   "origen": "ficha"
+  },
+  {
+   "nombre": "cuello_cabeceo",
+   "modelo": "XL330-M288-T",
+   "cuerpo": "torso",
+   "masa_g": 18.0,
+   "centro_mm": [
+    46.0,
+    0.0,
+    175.106
+   ],
+   "inercia_g_mm2": [
+    2653.03,
+    2275.45,
+    1532.9,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "plato_mm": [
+    46.0,
+    14.5,
+    182.07
+   ],
+   "plato_hacia": [
+    0,
+    1,
+    0
+   ],
+   "caja_mm": [
+    [
+     36.0,
+     -14.5,
+     157.57
+    ],
+    [
+     56.0,
+     14.5,
+     191.57
+    ]
+   ],
+   "origen": "ficha"
+  },
+  {
+   "nombre": "cabeza_cabeceo",
+   "modelo": "XL330-M288-T",
+   "cuerpo": "cuello",
+   "masa_g": 18.0,
+   "centro_mm": [
+    46.0,
+    0.0,
+    218.036
+   ],
+   "inercia_g_mm2": [
+    2653.03,
+    2275.45,
+    1532.9,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "plato_mm": [
+    46.0,
+    14.5,
+    225.0
+   ],
+   "plato_hacia": [
+    0,
+    1,
+    0
+   ],
+   "caja_mm": [
+    [
+     36.0,
+     -14.5,
+     200.5
+    ],
+    [
+     56.0,
+     14.5,
+     234.5
+    ]
+   ],
+   "origen": "ficha"
+  },
+  {
+   "nombre": "cabeza_giro",
+   "modelo": "XL330-M288-T",
+   "cuerpo": "puente_cabeza",
+   "masa_g": 18.0,
+   "centro_mm": [
+    38.778,
+    0.0,
+    257.718
+   ],
+   "inercia_g_mm2": [
+    1461.6,
+    2589.71,
+    2304.93,
+    0.0,
+    62.66,
+    0.0
+   ],
+   "plato_mm": [
+    46.0,
+    0.0,
+    243.7
+   ],
+   "plato_hacia": [
+    0,
+    0,
+    -1
+   ],
+   "caja_mm": [
+    [
+     21.5,
+     -10.0,
+     243.7
+    ],
+    [
+     55.5,
+     10.0,
+     269.7
+    ]
+   ],
+   "origen": "ficha"
+  },
+  {
+   "nombre": "cabeza_balanceo",
+   "modelo": "XL330-M288-T",
+   "cuerpo": "cabeza",
+   "masa_g": 18.0,
+   "centro_mm": [
+    75.018,
+    0.0,
+    250.978
+   ],
+   "inercia_g_mm2": [
+    2304.93,
+    2589.71,
+    1461.6,
+    0.0,
+    62.66,
+    0.0
+   ],
+   "plato_mm": [
+    61.0,
+    0.0,
+    258.2
+   ],
+   "plato_hacia": [
+    -1,
+    0,
+    0
+   ],
+   "caja_mm": [
+    [
+     61.0,
+     -10.0,
+     233.7
+    ],
+    [
+     87.0,
+     10.0,
+     267.7
+    ]
+   ],
+   "origen": "ficha"
+  },
+  {
+   "nombre": "mandibula",
+   "modelo": "XL330-M288-T",
+   "cuerpo": "cabeza",
+   "masa_g": 18.0,
+   "centro_mm": [
+    54.222,
+    0.482,
+    285.0
+   ],
+   "inercia_g_mm2": [
+    1461.6,
+    2304.93,
+    2589.7,
+    62.66,
+    0.0,
+    0.0
+   ],
+   "plato_mm": [
+    47.0,
+    14.5,
+    285.0
+   ],
+   "plato_hacia": [
+    0,
+    1,
+    0
+   ],
+   "caja_mm": [
+    [
+     37.5,
+     -11.5,
+     275.0
+    ],
+    [
+     71.5,
+     14.5,
+     295.0
+    ]
+   ],
+   "origen": "ficha"
+  }
+ ],
+ "piezas": [
+  {
+   "id": "brazo_L",
+   "cuerpo": "giro_L",
+   "masa_g": 6.641,
+   "centro_mm": [
+    20.36,
+    18.978,
+    109.716
+   ],
+   "inercia_g_mm2": [
+    1551.3,
+    1679.4,
+    965.6,
+    -33.3,
+    575.0,
+    52.1
+   ],
+   "origen": "laminado"
+  },
+  {
+   "id": "bloque_L",
+   "cuerpo": "giro_L",
+   "masa_g": 6.06,
+   "centro_mm": [
+    25.438,
+    17.561,
+    80.797
+   ],
+   "inercia_g_mm2": [
+    692.6,
+    1296.2,
+    1644.2,
+    50.0,
+    46.7,
+    37.6
+   ],
+   "origen": "laminado"
+  },
+  {
+   "id": "escuadra_L",
+   "cuerpo": "balanceo_L",
+   "masa_g": 35.343,
+   "centro_mm": [
+    31.62,
+    33.457,
+    104.288
+   ],
+   "inercia_g_mm2": [
+    6892.4,
+    16035.0,
+    19382.6,
+    4254.5,
+    -58.0,
+    10.7
+   ],
+   "origen": "laminado"
+  },
+  {
+   "id": "muslo_L",
+   "cuerpo": "muslo_L",
+   "masa_g": 25.697,
+   "centro_mm": [
+    -12.254,
+    65.95,
+    89.956
+   ],
+   "inercia_g_mm2": [
+    11371.3,
+    13708.8,
+    5730.2,
+    35.2,
+    -2363.5,
+    202.0
+   ],
+   "origen": "laminado"
+  },
+  {
+   "id": "tapa_L",
+   "cuerpo": "muslo_L",
+   "masa_g": 8.759,
+   "centro_mm": [
+    -26.781,
+    81.197,
+    89.333
+   ],
+   "inercia_g_mm2": [
+    2169.6,
+    5557.1,
+    3428.4,
+    7.7,
+    -1222.3,
+    -6.5
+   ],
+   "origen": "laminado"
+  },
+  {
+   "id": "espinilla_L",
+   "cuerpo": "tibia_L",
+   "masa_g": 16.79,
+   "centro_mm": [
+    -2.831,
+    48.142,
+    48.58
+   ],
+   "inercia_g_mm2": [
+    5384.2,
+    4491.0,
+    3386.3,
+    -254.3,
+    1074.8,
+    -208.5
+   ],
+   "origen": "laminado"
+  },
+  {
+   "id": "pie_L",
+   "cuerpo": "pie_L",
+   "masa_g": 17.125,
+   "centro_mm": [
+    7.285,
+    57.826,
+    18.605
+   ],
+   "inercia_g_mm2": [
+    5129.8,
+    11320.7,
+    14879.2,
+    7.0,
+    858.8,
+    8.6
+   ],
+   "origen": "laminado"
+  },
+  {
+   "id": "suela_L",
+   "cuerpo": "pie_L",
+   "masa_g": 16.6,
+   "centro_mm": [
+    8.27,
+    58.0,
+    4.09
+   ],
+   "inercia_g_mm2": [
+    3448.74,
+    8790.42,
+    11623.81,
+    -1.38,
+    -50.05,
+    0.05
+   ],
+   "origen": "laminado"
+  },
+  {
+   "id": "garra_1_L",
+   "cuerpo": "pie_L",
+   "masa_g": 0.842,
+   "centro_mm": [
+    52.763,
+    58.024,
+    10.611
+   ],
+   "inercia_g_mm2": [
+    17.3,
+    20.8,
+    17.0,
+    -0.0,
+    1.4,
+    0.0
+   ],
+   "origen": "laminado"
+  },
+  {
+   "id": "garra_2_L",
+   "cuerpo": "pie_L",
+   "masa_g": 0.79,
+   "centro_mm": [
+    40.177,
+    37.157,
+    10.403
+   ],
+   "inercia_g_mm2": [
+    15.1,
+    17.6,
+    14.7,
+    1.2,
+    1.1,
+    -0.4
+   ],
+   "origen": "laminado"
+  },
+  {
+   "id": "garra_3_L",
+   "cuerpo": "pie_L",
+   "masa_g": 0.782,
+   "centro_mm": [
+    40.203,
+    78.835,
+    10.424
+   ],
+   "inercia_g_mm2": [
+    15.0,
+    17.6,
+    14.7,
+    -1.2,
+    1.2,
+    0.5
+   ],
+   "origen": "laminado"
+  },
+  {
+   "id": "brazo_R",
+   "cuerpo": "giro_R",
+   "masa_g": 6.641,
+   "centro_mm": [
+    20.36,
+    -18.978,
+    109.716
+   ],
+   "inercia_g_mm2": [
+    1551.3,
+    1679.4,
+    965.6,
+    33.3,
+    575.0,
+    -52.1
+   ],
+   "origen": "laminado"
+  },
+  {
+   "id": "bloque_R",
+   "cuerpo": "giro_R",
+   "masa_g": 6.06,
+   "centro_mm": [
+    25.438,
+    -17.561,
+    80.797
+   ],
+   "inercia_g_mm2": [
+    692.6,
+    1296.2,
+    1644.2,
+    -50.0,
+    46.7,
+    -37.6
+   ],
+   "origen": "laminado"
+  },
+  {
+   "id": "escuadra_R",
+   "cuerpo": "balanceo_R",
+   "masa_g": 35.343,
+   "centro_mm": [
+    31.62,
+    -33.457,
+    104.288
+   ],
+   "inercia_g_mm2": [
+    6892.4,
+    16035.0,
+    19382.6,
+    -4254.5,
+    -58.0,
+    -10.7
+   ],
+   "origen": "laminado"
+  },
+  {
+   "id": "muslo_R",
+   "cuerpo": "muslo_R",
+   "masa_g": 25.697,
+   "centro_mm": [
+    -12.254,
+    -65.95,
+    89.956
+   ],
+   "inercia_g_mm2": [
+    11371.3,
+    13708.8,
+    5730.2,
+    -35.2,
+    -2363.5,
+    -202.0
+   ],
+   "origen": "laminado"
+  },
+  {
+   "id": "tapa_R",
+   "cuerpo": "muslo_R",
+   "masa_g": 8.759,
+   "centro_mm": [
+    -26.781,
+    -81.197,
+    89.333
+   ],
+   "inercia_g_mm2": [
+    2169.6,
+    5557.1,
+    3428.4,
+    -7.7,
+    -1222.3,
+    6.5
+   ],
+   "origen": "laminado"
+  },
+  {
+   "id": "espinilla_R",
+   "cuerpo": "tibia_R",
+   "masa_g": 16.79,
+   "centro_mm": [
+    -2.831,
+    -48.142,
+    48.58
+   ],
+   "inercia_g_mm2": [
+    5384.2,
+    4491.0,
+    3386.3,
+    254.3,
+    1074.8,
+    208.5
+   ],
+   "origen": "laminado"
+  },
+  {
+   "id": "pie_R",
+   "cuerpo": "pie_R",
+   "masa_g": 17.125,
+   "centro_mm": [
+    7.285,
+    -57.826,
+    18.605
+   ],
+   "inercia_g_mm2": [
+    5129.8,
+    11320.7,
+    14879.2,
+    -7.0,
+    858.8,
+    -8.6
+   ],
+   "origen": "laminado"
+  },
+  {
+   "id": "suela_R",
+   "cuerpo": "pie_R",
+   "masa_g": 16.6,
+   "centro_mm": [
+    8.27,
+    -58.0,
+    4.09
+   ],
+   "inercia_g_mm2": [
+    3448.74,
+    8790.42,
+    11623.81,
+    1.38,
+    -50.05,
+    -0.05
+   ],
+   "origen": "laminado"
+  },
+  {
+   "id": "garra_1_R",
+   "cuerpo": "pie_R",
+   "masa_g": 0.842,
+   "centro_mm": [
+    52.763,
+    -58.024,
+    10.611
+   ],
+   "inercia_g_mm2": [
+    17.3,
+    20.8,
+    17.0,
+    0.0,
+    1.4,
+    -0.0
+   ],
+   "origen": "laminado"
+  },
+  {
+   "id": "garra_2_R",
+   "cuerpo": "pie_R",
+   "masa_g": 0.79,
+   "centro_mm": [
+    40.177,
+    -37.157,
+    10.403
+   ],
+   "inercia_g_mm2": [
+    15.1,
+    17.6,
+    14.7,
+    -1.2,
+    1.1,
+    0.4
+   ],
+   "origen": "laminado"
+  },
+  {
+   "id": "garra_3_R",
+   "cuerpo": "pie_R",
+   "masa_g": 0.782,
+   "centro_mm": [
+    40.203,
+    -78.835,
+    10.424
+   ],
+   "inercia_g_mm2": [
+    15.0,
+    17.6,
+    14.7,
+    1.2,
+    1.2,
+    -0.5
+   ],
+   "origen": "laminado"
+  },
+  {
+   "id": "bastidor",
+   "cuerpo": "torso",
+   "masa_g": 36.157,
+   "centro_mm": [
+    24.606,
+    -1.236,
+    147.538
+   ],
+   "inercia_g_mm2": [
+    21569.2,
+    31035.5,
+    30284.5,
+    -658.4,
+    -8718.6,
+    -306.2
+   ],
+   "origen": "laminado"
+  },
+  {
+   "id": "nudo",
+   "cuerpo": "torso",
+   "masa_g": 1.875,
+   "centro_mm": [
+    15.514,
+    13.539,
+    159.654
+   ],
+   "inercia_g_mm2": [
+    147.5,
+    93.3,
+    129.4,
+    10.7,
+    -10.1,
+    -19.2
+   ],
+   "origen": "laminado"
+  },
+  {
+   "id": "bandeja",
+   "cuerpo": "torso",
+   "masa_g": 35.539,
+   "centro_mm": [
+    -35.744,
+    0.433,
+    116.773
+   ],
+   "inercia_g_mm2": [
+    32097.3,
+    22601.7,
+    28058.0,
+    -6.8,
+    -3844.8,
+    -18.1
+   ],
+   "origen": "laminado"
+  },
+  {
+   "id": "tapa",
+   "cuerpo": "torso",
+   "masa_g": 3.584,
+   "centro_mm": [
+    -32.287,
+    0.005,
+    88.109
+   ],
+   "inercia_g_mm2": [
+    1144.3,
+    291.5,
+    1431.1,
+    -0.2,
+    -1.3,
+    0.0
+   ],
+   "origen": "laminado"
+  },
+  {
+   "id": "quilla",
+   "cuerpo": "torso",
+   "masa_g": 3.265,
+   "centro_mm": [
+    4.457,
+    -0.025,
+    108.457
+   ],
+   "inercia_g_mm2": [
+    552.3,
+    1060.9,
+    509.9,
+    -0.0,
+    -155.2,
+    -0.0
+   ],
+   "origen": "laminado"
+  },
+  {
+   "id": "carcasa",
+   "cuerpo": "torso",
+   "masa_g": 21.545,
+   "centro_mm": [
+    -11.359,
+    -0.001,
+    160.784
+   ],
+   "inercia_g_mm2": [
+    22302.9,
+    18492.3,
+    29791.9,
+    1.5,
+    -2515.3,
+    -0.6
+   ],
+   "origen": "laminado"
+  },
+  {
+   "id": "pecho",
+   "cuerpo": "torso",
+   "masa_g": 11.12,
+   "centro_mm": [
+    45.799,
+    0.068,
+    155.021
+   ],
+   "inercia_g_mm2": [
+    10642.04,
+    2466.39,
+    9685.08,
+    11.24,
+    -21.03,
+    -0.75
+   ],
+   "origen": "laminado"
+  },
+  {
+   "id": "brazo_izq",
+   "cuerpo": "torso",
+   "masa_g": 4.4,
+   "centro_mm": [
+    66.13,
+    43.076,
+    144.423
+   ],
+   "inercia_g_mm2": [
+    303.1,
+    2112.4,
+    1842.6,
+    -16.3,
+    518.1,
+    5.5
+   ],
+   "origen": "laminado"
+  },
+  {
+   "id": "brazo_der",
+   "cuerpo": "torso",
+   "masa_g": 4.381,
+   "centro_mm": [
+    66.144,
+    -43.078,
+    144.328
+   ],
+   "inercia_g_mm2": [
+    299.5,
+    2098.3,
+    1832.0,
+    16.3,
+    511.8,
+    -5.3
+   ],
+   "origen": "laminado"
+  },
+  {
+   "id": "cola_espiga",
+   "cuerpo": "torso",
+   "masa_g": 11.824,
+   "centro_mm": [
+    -64.845,
+    -0.0,
+    112.518
+   ],
+   "inercia_g_mm2": [
+    2879.4,
+    1600.8,
+    1787.9,
+    -0.0,
+    -56.2,
+    0.1
+   ],
+   "origen": "laminado"
+  },
+  {
+   "id": "cola1_inf",
+   "cuerpo": "torso",
+   "masa_g": 26.45,
+   "centro_mm": [
+    -122.335,
+    -0.002,
+    103.663
+   ],
+   "inercia_g_mm2": [
+    7842.9,
+    26905.9,
+    31006.7,
+    0.6,
+    3717.8,
+    0.4
+   ],
+   "origen": "laminado"
+  },
+  {
+   "id": "cola1_sup",
+   "cuerpo": "torso",
+   "masa_g": 14.699,
+   "centro_mm": [
+    -99.927,
+    0.0,
+    123.995
+   ],
+   "inercia_g_mm2": [
+    5395.1,
+    9987.1,
+    13153.6,
+    0.4,
+    -410.6,
+    0.3
+   ],
+   "origen": "laminado"
+  },
+  {
+   "id": "cola2_inf",
+   "cuerpo": "torso",
+   "masa_g": 9.553,
+   "centro_mm": [
+    -194.357,
+    0.003,
+    119.38
+   ],
+   "inercia_g_mm2": [
+    2474.3,
+    7672.5,
+    6993.5,
+    -0.7,
+    2887.3,
+    0.4
+   ],
+   "origen": "laminado"
+  },
+  {
+   "id": "cola2_sup",
+   "cuerpo": "torso",
+   "masa_g": 10.602,
+   "centro_mm": [
+    -185.166,
+    0.001,
+    132.108
+   ],
+   "inercia_g_mm2": [
+    2126.0,
+    7852.4,
+    8139.0,
+    1.0,
+    1986.3,
+    -0.3
+   ],
+   "origen": "laminado"
+  },
+  {
+   "id": "bateria",
+   "cuerpo": "torso",
+   "masa_g": 112,
+   "centro_mm": [
+    -28.004,
+    0.0,
+    125.548
+   ],
+   "inercia_g_mm2": [
+    60167.37,
+    50598.85,
+    17396.34,
+    0.0,
+    48.26,
+    0.0
+   ],
+   "origen": "ficha"
+  },
+  {
+   "id": "pi",
+   "cuerpo": "torso",
+   "masa_g": 10,
+   "centro_mm": [
+    24.351,
+    2.361,
+    145.968
+   ],
+   "inercia_g_mm2": [
+    3833.01,
+    679.9,
+    3176.41,
+    -26.37,
+    -23.96,
+    24.6
+   ],
+   "origen": "ficha"
+  },
+  {
+   "id": "openrb",
+   "cuerpo": "torso",
+   "masa_g": 13,
+   "centro_mm": [
+    32.179,
+    -0.166,
+    142.335
+   ],
+   "inercia_g_mm2": [
+    4756.14,
+    903.64,
+    4026.36,
+    102.56,
+    -0.32,
+    -4.45
+   ],
+   "origen": "ficha"
+  },
+  {
+   "id": "conv",
+   "cuerpo": "torso",
+   "masa_g": 7,
+   "centro_mm": [
+    2.702,
+    -1.169,
+    159.261
+   ],
+   "inercia_g_mm2": [
+    300.67,
+    613.11,
+    369.34,
+    -10.17,
+    15.67,
+    18.86
+   ],
+   "origen": "ficha"
+  },
+  {
+   "id": "imu",
+   "cuerpo": "torso",
+   "masa_g": 2.5,
+   "centro_mm": [
+    6.077,
+    -31.316,
+    153.878
+   ],
+   "inercia_g_mm2": [
+    91.3,
+    223.63,
+    136.13,
+    -0.2,
+    -1.19,
+    -0.21
+   ],
+   "origen": "ficha"
+  },
+  {
+   "id": "cabeza_craneo",
+   "cuerpo": "cabeza",
+   "masa_g": 91.432,
+   "centro_mm": [
+    92.284,
+    -0.002,
+    258.323
+   ],
+   "inercia_g_mm2": [
+    144541.0,
+    224923.5,
+    248922.4,
+    -15.7,
+    35688.1,
+    0.4
+   ],
+   "origen": "laminado"
+  },
+  {
+   "id": "cabeza_mandibula",
+   "cuerpo": "mandibula",
+   "masa_g": 45.715,
+   "centro_mm": [
+    86.301,
+    0.642,
+    206.632
+   ],
+   "inercia_g_mm2": [
+    82427.7,
+    100948.7,
+    148048.3,
+    1856.3,
+    26680.0,
+    -910.3
+   ],
+   "origen": "laminado"
+  },
+  {
+   "id": "cabeza_ojo_izq_camara",
+   "cuerpo": "cabeza",
+   "masa_g": 7.968,
+   "centro_mm": [
+    75.516,
+    39.402,
+    264.596
+   ],
+   "inercia_g_mm2": [
+    2317.8,
+    2882.2,
+    2303.6,
+    361.0,
+    27.5,
+    56.8
+   ],
+   "origen": "laminado"
+  },
+  {
+   "id": "cabeza_ojo_der",
+   "cuerpo": "cabeza",
+   "masa_g": 7.294,
+   "centro_mm": [
+    75.651,
+    -39.659,
+    264.549
+   ],
+   "inercia_g_mm2": [
+    2244.4,
+    2678.7,
+    2116.2,
+    -278.0,
+    32.8,
+    -66.8
+   ],
+   "origen": "laminado"
+  },
+  {
+   "id": "cabeza_bastidor",
+   "cuerpo": "cabeza",
+   "masa_g": 7.412,
+   "centro_mm": [
+    76.216,
+    -0.91,
+    260.341
+   ],
+   "inercia_g_mm2": [
+    1951.1,
+    1545.9,
+    1223.3,
+    -36.7,
+    90.8,
+    150.6
+   ],
+   "origen": "laminado"
+  },
+  {
+   "id": "cabeza_puente",
+   "cuerpo": "puente_cabeza",
+   "masa_g": 3.712,
+   "centro_mm": [
+    50.265,
+    0.031,
+    263.765
+   ],
+   "inercia_g_mm2": [
+    433.9,
+    844.7,
+    652.7,
+    -0.6,
+    223.0,
+    0.4
+   ],
+   "origen": "laminado"
+  },
+  {
+   "id": "cabeza_horquilla_cabeza",
+   "cuerpo": "horquilla_cabeza",
+   "masa_g": 2.796,
+   "centro_mm": [
+    46.129,
+    2.166,
+    234.611
+   ],
+   "inercia_g_mm2": [
+    613.9,
+    218.3,
+    486.3,
+    10.9,
+    3.4,
+    73.8
+   ],
+   "origen": "laminado"
+  },
+  {
+   "id": "cabeza_horquilla_cuello",
+   "cuerpo": "cuello",
+   "masa_g": 3.952,
+   "centro_mm": [
+    45.396,
+    -0.005,
+    199.339
+   ],
+   "inercia_g_mm2": [
+    967.8,
+    538.7,
+    874.0,
+    -0.1,
+    -10.6,
+    0.1
+   ],
+   "origen": "laminado"
+  },
+  {
+   "id": "cabeza_manivela",
+   "cuerpo": "cabeza",
+   "masa_g": 0.841,
+   "centro_mm": [
+    45.16,
+    16.297,
+    285.324
+   ],
+   "inercia_g_mm2": [
+    16.0,
+    39.2,
+    27.0,
+    2.5,
+    1.8,
+    -0.4
+   ],
+   "origen": "laminado"
+  },
+  {
+   "id": "cabeza_biela",
+   "cuerpo": "cabeza",
+   "masa_g": 0.841,
+   "centro_mm": [
+    31.408,
+    18.691,
+    262.398
+   ],
+   "inercia_g_mm2": [
+    219.5,
+    246.0,
+    27.6,
+    -0.0,
+    -72.4,
+    -0.0
+   ],
+   "origen": "laminado"
+  },
+  {
+   "id": "cabeza_lengua",
+   "cuerpo": "mandibula",
+   "masa_g": 6.962,
+   "centro_mm": [
+    112.396,
+    0.0,
+    201.359
+   ],
+   "inercia_g_mm2": [
+    938.8,
+    1718.4,
+    2463.1,
+    0.1,
+    131.0,
+    -0.0
+   ],
+   "origen": "laminado"
+  },
+  {
+   "id": "tornillo_L_t_cuerpo3_2",
+   "cuerpo": "giro_L",
+   "masa_g": 0.387,
+   "centro_mm": [
+    29.524,
+    11.6,
+    111.73
+   ],
+   "inercia_g_mm2": [
+    0.38,
+    5.28,
+    5.28,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "origen": "calculado"
+  },
+  {
+   "id": "tornillo_L_t_cuerpo3_3",
+   "cuerpo": "giro_L",
+   "masa_g": 0.387,
+   "centro_mm": [
+    30.324,
+    11.6,
+    81.73
+   ],
+   "inercia_g_mm2": [
+    0.38,
+    5.28,
+    5.28,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "origen": "calculado"
+  },
+  {
+   "id": "tornillo_L_t_cuerpo3_4",
+   "cuerpo": "giro_L",
+   "masa_g": 0.387,
+   "centro_mm": [
+    30.324,
+    27.6,
+    81.73
+   ],
+   "inercia_g_mm2": [
+    0.38,
+    5.28,
+    5.28,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "origen": "calculado"
+  },
+  {
+   "id": "tornillo_L_t_cuerpo5_2",
+   "cuerpo": "muslo_L",
+   "masa_g": 0.387,
+   "centro_mm": [
+    5.997,
+    74.624,
+    114.111
+   ],
+   "inercia_g_mm2": [
+    5.28,
+    0.38,
+    5.28,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "origen": "calculado"
+  },
+  {
+   "id": "tornillo_L_t_cuerpo5_4",
+   "cuerpo": "muslo_L",
+   "masa_g": 0.387,
+   "centro_mm": [
+    -20.769,
+    74.624,
+    93.144
+   ],
+   "inercia_g_mm2": [
+    5.28,
+    0.38,
+    5.28,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "origen": "calculado"
+  },
+  {
+   "id": "tornillo_L_t_cuerpo7_3",
+   "cuerpo": "muslo_L",
+   "masa_g": 0.387,
+   "centro_mm": [
+    -33.4,
+    74.624,
+    76.9
+   ],
+   "inercia_g_mm2": [
+    5.28,
+    0.38,
+    5.28,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "origen": "calculado"
+  },
+  {
+   "id": "tornillo_L_t_cuerpo7_4",
+   "cuerpo": "muslo_L",
+   "masa_g": 0.387,
+   "centro_mm": [
+    -33.4,
+    74.624,
+    60.9
+   ],
+   "inercia_g_mm2": [
+    5.28,
+    0.38,
+    5.28,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "origen": "calculado"
+  },
+  {
+   "id": "tornillo_L_t_cuerpo9_f3",
+   "cuerpo": "tibia_L",
+   "masa_g": 0.387,
+   "centro_mm": [
+    1.789,
+    46.876,
+    43.353
+   ],
+   "inercia_g_mm2": [
+    5.28,
+    0.38,
+    5.28,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "origen": "calculado"
+  },
+  {
+   "id": "tornillo_L_t_cuerpo9_t3",
+   "cuerpo": "tibia_L",
+   "masa_g": 0.387,
+   "centro_mm": [
+    1.789,
+    68.624,
+    43.353
+   ],
+   "inercia_g_mm2": [
+    5.28,
+    0.38,
+    5.28,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "origen": "calculado"
+  },
+  {
+   "id": "tornillo_L_t_loca3_1",
+   "cuerpo": "balanceo_L",
+   "masa_g": 0.338,
+   "centro_mm": [
+    0.987,
+    25.6,
+    104.23
+   ],
+   "inercia_g_mm2": [
+    0.35,
+    3.14,
+    3.14,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "origen": "calculado"
+  },
+  {
+   "id": "tornillo_L_t_loca3_3",
+   "cuerpo": "balanceo_L",
+   "masa_g": 0.338,
+   "centro_mm": [
+    0.987,
+    13.6,
+    104.23
+   ],
+   "inercia_g_mm2": [
+    0.35,
+    3.14,
+    3.14,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "origen": "calculado"
+  },
+  {
+   "id": "tornillo_L_t_loca9_1",
+   "cuerpo": "pie_L",
+   "masa_g": 0.24,
+   "centro_mm": [
+    8.8,
+    73.954,
+    19.495
+   ],
+   "inercia_g_mm2": [
+    0.77,
+    0.3,
+    0.77,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "origen": "calculado"
+  },
+  {
+   "id": "tornillo_L_t_loca9_2",
+   "cuerpo": "pie_L",
+   "masa_g": 0.24,
+   "centro_mm": [
+    -3.2,
+    73.954,
+    19.495
+   ],
+   "inercia_g_mm2": [
+    0.77,
+    0.3,
+    0.77,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "origen": "calculado"
+  },
+  {
+   "id": "tornillo_L_t_loca9_3",
+   "cuerpo": "pie_L",
+   "masa_g": 0.24,
+   "centro_mm": [
+    2.8,
+    73.954,
+    25.495
+   ],
+   "inercia_g_mm2": [
+    0.77,
+    0.3,
+    0.77,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "origen": "calculado"
+  },
+  {
+   "id": "tornillo_L_t_loca9_4",
+   "cuerpo": "pie_L",
+   "masa_g": 0.24,
+   "centro_mm": [
+    2.8,
+    73.954,
+    13.495
+   ],
+   "inercia_g_mm2": [
+    0.77,
+    0.3,
+    0.77,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "origen": "calculado"
+  },
+  {
+   "id": "tornillo_L_t_plato1_1",
+   "cuerpo": "giro_L",
+   "masa_g": 0.289,
+   "centro_mm": [
+    10.85,
+    23.5,
+    124.566
+   ],
+   "inercia_g_mm2": [
+    1.68,
+    1.68,
+    0.33,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "origen": "calculado"
+  },
+  {
+   "id": "tornillo_L_t_plato1_2",
+   "cuerpo": "giro_L",
+   "masa_g": 0.289,
+   "centro_mm": [
+    16.85,
+    17.5,
+    124.566
+   ],
+   "inercia_g_mm2": [
+    1.68,
+    1.68,
+    0.33,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "origen": "calculado"
+  },
+  {
+   "id": "tornillo_L_t_plato1_3",
+   "cuerpo": "giro_L",
+   "masa_g": 0.289,
+   "centro_mm": [
+    10.85,
+    11.5,
+    124.566
+   ],
+   "inercia_g_mm2": [
+    1.68,
+    1.68,
+    0.33,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "origen": "calculado"
+  },
+  {
+   "id": "tornillo_L_t_plato1_4",
+   "cuerpo": "giro_L",
+   "masa_g": 0.289,
+   "centro_mm": [
+    4.85,
+    17.5,
+    124.566
+   ],
+   "inercia_g_mm2": [
+    1.68,
+    1.68,
+    0.33,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "origen": "calculado"
+  },
+  {
+   "id": "tornillo_L_t_plato3_1",
+   "cuerpo": "balanceo_L",
+   "masa_g": 0.289,
+   "centro_mm": [
+    34.864,
+    25.6,
+    104.23
+   ],
+   "inercia_g_mm2": [
+    0.33,
+    1.68,
+    1.68,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "origen": "calculado"
+  },
+  {
+   "id": "tornillo_L_t_plato3_2",
+   "cuerpo": "balanceo_L",
+   "masa_g": 0.289,
+   "centro_mm": [
+    34.864,
+    19.6,
+    110.23
+   ],
+   "inercia_g_mm2": [
+    0.33,
+    1.68,
+    1.68,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "origen": "calculado"
+  },
+  {
+   "id": "tornillo_L_t_plato3_3",
+   "cuerpo": "balanceo_L",
+   "masa_g": 0.289,
+   "centro_mm": [
+    34.864,
+    13.6,
+    104.23
+   ],
+   "inercia_g_mm2": [
+    0.33,
+    1.68,
+    1.68,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "origen": "calculado"
+  },
+  {
+   "id": "tornillo_L_t_plato3_4",
+   "cuerpo": "balanceo_L",
+   "masa_g": 0.289,
+   "centro_mm": [
+    34.864,
+    19.6,
+    98.23
+   ],
+   "inercia_g_mm2": [
+    0.33,
+    1.68,
+    1.68,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "origen": "calculado"
+  },
+  {
+   "id": "tornillo_L_t_plato5_1",
+   "cuerpo": "balanceo_L",
+   "masa_g": 0.289,
+   "centro_mm": [
+    4.243,
+    47.736,
+    100.687
+   ],
+   "inercia_g_mm2": [
+    1.68,
+    0.33,
+    1.68,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "origen": "calculado"
+  },
+  {
+   "id": "tornillo_L_t_plato5_2",
+   "cuerpo": "balanceo_L",
+   "masa_g": 0.289,
+   "centro_mm": [
+    4.243,
+    47.736,
+    109.173
+   ],
+   "inercia_g_mm2": [
+    1.68,
+    0.33,
+    1.68,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "origen": "calculado"
+  },
+  {
+   "id": "tornillo_L_t_plato5_3",
+   "cuerpo": "balanceo_L",
+   "masa_g": 0.289,
+   "centro_mm": [
+    -4.243,
+    47.736,
+    109.173
+   ],
+   "inercia_g_mm2": [
+    1.68,
+    0.33,
+    1.68,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "origen": "calculado"
+  },
+  {
+   "id": "tornillo_L_t_plato5_4",
+   "cuerpo": "balanceo_L",
+   "masa_g": 0.289,
+   "centro_mm": [
+    -4.243,
+    47.736,
+    100.687
+   ],
+   "inercia_g_mm2": [
+    1.68,
+    0.33,
+    1.68,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "origen": "calculado"
+  },
+  {
+   "id": "tornillo_L_t_plato7_1",
+   "cuerpo": "tibia_L",
+   "masa_g": 0.289,
+   "centro_mm": [
+    -10.9,
+    47.836,
+    62.9
+   ],
+   "inercia_g_mm2": [
+    1.68,
+    0.33,
+    1.68,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "origen": "calculado"
+  },
+  {
+   "id": "tornillo_L_t_plato7_2",
+   "cuerpo": "tibia_L",
+   "masa_g": 0.289,
+   "centro_mm": [
+    -4.9,
+    47.836,
+    68.9
+   ],
+   "inercia_g_mm2": [
+    1.68,
+    0.33,
+    1.68,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "origen": "calculado"
+  },
+  {
+   "id": "tornillo_L_t_plato7_3",
+   "cuerpo": "tibia_L",
+   "masa_g": 0.289,
+   "centro_mm": [
+    -10.9,
+    47.836,
+    74.9
+   ],
+   "inercia_g_mm2": [
+    1.68,
+    0.33,
+    1.68,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "origen": "calculado"
+  },
+  {
+   "id": "tornillo_L_t_plato7_4",
+   "cuerpo": "tibia_L",
+   "masa_g": 0.289,
+   "centro_mm": [
+    -16.9,
+    47.836,
+    68.9
+   ],
+   "inercia_g_mm2": [
+    1.68,
+    0.33,
+    1.68,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "origen": "calculado"
+  },
+  {
+   "id": "tornillo_L_t_plato9_1",
+   "cuerpo": "pie_L",
+   "masa_g": 0.24,
+   "centro_mm": [
+    8.8,
+    42.046,
+    19.495
+   ],
+   "inercia_g_mm2": [
+    0.77,
+    0.3,
+    0.77,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "origen": "calculado"
+  },
+  {
+   "id": "tornillo_L_t_plato9_2",
+   "cuerpo": "pie_L",
+   "masa_g": 0.24,
+   "centro_mm": [
+    -3.2,
+    42.046,
+    19.495
+   ],
+   "inercia_g_mm2": [
+    0.77,
+    0.3,
+    0.77,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "origen": "calculado"
+  },
+  {
+   "id": "tornillo_L_t_plato9_3",
+   "cuerpo": "pie_L",
+   "masa_g": 0.24,
+   "centro_mm": [
+    2.8,
+    42.046,
+    25.495
+   ],
+   "inercia_g_mm2": [
+    0.77,
+    0.3,
+    0.77,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "origen": "calculado"
+  },
+  {
+   "id": "tornillo_L_t_plato9_4",
+   "cuerpo": "pie_L",
+   "masa_g": 0.24,
+   "centro_mm": [
+    2.8,
+    42.046,
+    13.495
+   ],
+   "inercia_g_mm2": [
+    0.77,
+    0.3,
+    0.77,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "origen": "calculado"
+  },
+  {
+   "id": "tornillo_L_t_tapa",
+   "cuerpo": "muslo_L",
+   "masa_g": 0.338,
+   "centro_mm": [
+    -37.9,
+    79.513,
+    69.6
+   ],
+   "inercia_g_mm2": [
+    3.14,
+    0.35,
+    3.14,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "origen": "calculado"
+  },
+  {
+   "id": "cable_L_giro",
+   "cuerpo": "giro_L",
+   "masa_g": 1.0,
+   "centro_mm": [
+    20.0,
+    25.0,
+    115.0
+   ],
+   "inercia_g_mm2": [
+    10.67,
+    10.67,
+    10.67,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "origen": "supuesto"
+  },
+  {
+   "id": "cable_L_muslo",
+   "cuerpo": "muslo_L",
+   "masa_g": 1.0,
+   "centro_mm": [
+    -5.0,
+    58.0,
+    88.0
+   ],
+   "inercia_g_mm2": [
+    10.67,
+    10.67,
+    10.67,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "origen": "supuesto"
+  },
+  {
+   "id": "cable_L_tibia",
+   "cuerpo": "tibia_L",
+   "masa_g": 1.0,
+   "centro_mm": [
+    -4.0,
+    58.0,
+    45.0
+   ],
+   "inercia_g_mm2": [
+    10.67,
+    10.67,
+    10.67,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "origen": "supuesto"
+  },
+  {
+   "id": "tornillo_R_t_cuerpo3_2",
+   "cuerpo": "giro_R",
+   "masa_g": 0.387,
+   "centro_mm": [
+    29.524,
+    -11.6,
+    111.73
+   ],
+   "inercia_g_mm2": [
+    0.38,
+    5.28,
+    5.28,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "origen": "calculado"
+  },
+  {
+   "id": "tornillo_R_t_cuerpo3_3",
+   "cuerpo": "giro_R",
+   "masa_g": 0.387,
+   "centro_mm": [
+    30.324,
+    -11.6,
+    81.73
+   ],
+   "inercia_g_mm2": [
+    0.38,
+    5.28,
+    5.28,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "origen": "calculado"
+  },
+  {
+   "id": "tornillo_R_t_cuerpo3_4",
+   "cuerpo": "giro_R",
+   "masa_g": 0.387,
+   "centro_mm": [
+    30.324,
+    -27.6,
+    81.73
+   ],
+   "inercia_g_mm2": [
+    0.38,
+    5.28,
+    5.28,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "origen": "calculado"
+  },
+  {
+   "id": "tornillo_R_t_cuerpo5_2",
+   "cuerpo": "muslo_R",
+   "masa_g": 0.387,
+   "centro_mm": [
+    5.997,
+    -74.624,
+    114.111
+   ],
+   "inercia_g_mm2": [
+    5.28,
+    0.38,
+    5.28,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "origen": "calculado"
+  },
+  {
+   "id": "tornillo_R_t_cuerpo5_4",
+   "cuerpo": "muslo_R",
+   "masa_g": 0.387,
+   "centro_mm": [
+    -20.769,
+    -74.624,
+    93.144
+   ],
+   "inercia_g_mm2": [
+    5.28,
+    0.38,
+    5.28,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "origen": "calculado"
+  },
+  {
+   "id": "tornillo_R_t_cuerpo7_3",
+   "cuerpo": "muslo_R",
+   "masa_g": 0.387,
+   "centro_mm": [
+    -33.4,
+    -74.624,
+    76.9
+   ],
+   "inercia_g_mm2": [
+    5.28,
+    0.38,
+    5.28,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "origen": "calculado"
+  },
+  {
+   "id": "tornillo_R_t_cuerpo7_4",
+   "cuerpo": "muslo_R",
+   "masa_g": 0.387,
+   "centro_mm": [
+    -33.4,
+    -74.624,
+    60.9
+   ],
+   "inercia_g_mm2": [
+    5.28,
+    0.38,
+    5.28,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "origen": "calculado"
+  },
+  {
+   "id": "tornillo_R_t_cuerpo9_f3",
+   "cuerpo": "tibia_R",
+   "masa_g": 0.387,
+   "centro_mm": [
+    1.789,
+    -46.876,
+    43.353
+   ],
+   "inercia_g_mm2": [
+    5.28,
+    0.38,
+    5.28,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "origen": "calculado"
+  },
+  {
+   "id": "tornillo_R_t_cuerpo9_t3",
+   "cuerpo": "tibia_R",
+   "masa_g": 0.387,
+   "centro_mm": [
+    1.789,
+    -68.624,
+    43.353
+   ],
+   "inercia_g_mm2": [
+    5.28,
+    0.38,
+    5.28,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "origen": "calculado"
+  },
+  {
+   "id": "tornillo_R_t_loca3_1",
+   "cuerpo": "balanceo_R",
+   "masa_g": 0.338,
+   "centro_mm": [
+    0.987,
+    -25.6,
+    104.23
+   ],
+   "inercia_g_mm2": [
+    0.35,
+    3.14,
+    3.14,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "origen": "calculado"
+  },
+  {
+   "id": "tornillo_R_t_loca3_3",
+   "cuerpo": "balanceo_R",
+   "masa_g": 0.338,
+   "centro_mm": [
+    0.987,
+    -13.6,
+    104.23
+   ],
+   "inercia_g_mm2": [
+    0.35,
+    3.14,
+    3.14,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "origen": "calculado"
+  },
+  {
+   "id": "tornillo_R_t_loca9_1",
+   "cuerpo": "pie_R",
+   "masa_g": 0.24,
+   "centro_mm": [
+    8.8,
+    -73.954,
+    19.495
+   ],
+   "inercia_g_mm2": [
+    0.77,
+    0.3,
+    0.77,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "origen": "calculado"
+  },
+  {
+   "id": "tornillo_R_t_loca9_2",
+   "cuerpo": "pie_R",
+   "masa_g": 0.24,
+   "centro_mm": [
+    -3.2,
+    -73.954,
+    19.495
+   ],
+   "inercia_g_mm2": [
+    0.77,
+    0.3,
+    0.77,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "origen": "calculado"
+  },
+  {
+   "id": "tornillo_R_t_loca9_3",
+   "cuerpo": "pie_R",
+   "masa_g": 0.24,
+   "centro_mm": [
+    2.8,
+    -73.954,
+    25.495
+   ],
+   "inercia_g_mm2": [
+    0.77,
+    0.3,
+    0.77,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "origen": "calculado"
+  },
+  {
+   "id": "tornillo_R_t_loca9_4",
+   "cuerpo": "pie_R",
+   "masa_g": 0.24,
+   "centro_mm": [
+    2.8,
+    -73.954,
+    13.495
+   ],
+   "inercia_g_mm2": [
+    0.77,
+    0.3,
+    0.77,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "origen": "calculado"
+  },
+  {
+   "id": "tornillo_R_t_plato1_1",
+   "cuerpo": "giro_R",
+   "masa_g": 0.289,
+   "centro_mm": [
+    10.85,
+    -23.5,
+    124.566
+   ],
+   "inercia_g_mm2": [
+    1.68,
+    1.68,
+    0.33,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "origen": "calculado"
+  },
+  {
+   "id": "tornillo_R_t_plato1_2",
+   "cuerpo": "giro_R",
+   "masa_g": 0.289,
+   "centro_mm": [
+    16.85,
+    -17.5,
+    124.566
+   ],
+   "inercia_g_mm2": [
+    1.68,
+    1.68,
+    0.33,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "origen": "calculado"
+  },
+  {
+   "id": "tornillo_R_t_plato1_3",
+   "cuerpo": "giro_R",
+   "masa_g": 0.289,
+   "centro_mm": [
+    10.85,
+    -11.5,
+    124.566
+   ],
+   "inercia_g_mm2": [
+    1.68,
+    1.68,
+    0.33,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "origen": "calculado"
+  },
+  {
+   "id": "tornillo_R_t_plato1_4",
+   "cuerpo": "giro_R",
+   "masa_g": 0.289,
+   "centro_mm": [
+    4.85,
+    -17.5,
+    124.566
+   ],
+   "inercia_g_mm2": [
+    1.68,
+    1.68,
+    0.33,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "origen": "calculado"
+  },
+  {
+   "id": "tornillo_R_t_plato3_1",
+   "cuerpo": "balanceo_R",
+   "masa_g": 0.289,
+   "centro_mm": [
+    34.864,
+    -25.6,
+    104.23
+   ],
+   "inercia_g_mm2": [
+    0.33,
+    1.68,
+    1.68,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "origen": "calculado"
+  },
+  {
+   "id": "tornillo_R_t_plato3_2",
+   "cuerpo": "balanceo_R",
+   "masa_g": 0.289,
+   "centro_mm": [
+    34.864,
+    -19.6,
+    110.23
+   ],
+   "inercia_g_mm2": [
+    0.33,
+    1.68,
+    1.68,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "origen": "calculado"
+  },
+  {
+   "id": "tornillo_R_t_plato3_3",
+   "cuerpo": "balanceo_R",
+   "masa_g": 0.289,
+   "centro_mm": [
+    34.864,
+    -13.6,
+    104.23
+   ],
+   "inercia_g_mm2": [
+    0.33,
+    1.68,
+    1.68,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "origen": "calculado"
+  },
+  {
+   "id": "tornillo_R_t_plato3_4",
+   "cuerpo": "balanceo_R",
+   "masa_g": 0.289,
+   "centro_mm": [
+    34.864,
+    -19.6,
+    98.23
+   ],
+   "inercia_g_mm2": [
+    0.33,
+    1.68,
+    1.68,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "origen": "calculado"
+  },
+  {
+   "id": "tornillo_R_t_plato5_1",
+   "cuerpo": "balanceo_R",
+   "masa_g": 0.289,
+   "centro_mm": [
+    4.243,
+    -47.736,
+    100.687
+   ],
+   "inercia_g_mm2": [
+    1.68,
+    0.33,
+    1.68,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "origen": "calculado"
+  },
+  {
+   "id": "tornillo_R_t_plato5_2",
+   "cuerpo": "balanceo_R",
+   "masa_g": 0.289,
+   "centro_mm": [
+    4.243,
+    -47.736,
+    109.173
+   ],
+   "inercia_g_mm2": [
+    1.68,
+    0.33,
+    1.68,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "origen": "calculado"
+  },
+  {
+   "id": "tornillo_R_t_plato5_3",
+   "cuerpo": "balanceo_R",
+   "masa_g": 0.289,
+   "centro_mm": [
+    -4.243,
+    -47.736,
+    109.173
+   ],
+   "inercia_g_mm2": [
+    1.68,
+    0.33,
+    1.68,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "origen": "calculado"
+  },
+  {
+   "id": "tornillo_R_t_plato5_4",
+   "cuerpo": "balanceo_R",
+   "masa_g": 0.289,
+   "centro_mm": [
+    -4.243,
+    -47.736,
+    100.687
+   ],
+   "inercia_g_mm2": [
+    1.68,
+    0.33,
+    1.68,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "origen": "calculado"
+  },
+  {
+   "id": "tornillo_R_t_plato7_1",
+   "cuerpo": "tibia_R",
+   "masa_g": 0.289,
+   "centro_mm": [
+    -10.9,
+    -47.836,
+    62.9
+   ],
+   "inercia_g_mm2": [
+    1.68,
+    0.33,
+    1.68,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "origen": "calculado"
+  },
+  {
+   "id": "tornillo_R_t_plato7_2",
+   "cuerpo": "tibia_R",
+   "masa_g": 0.289,
+   "centro_mm": [
+    -4.9,
+    -47.836,
+    68.9
+   ],
+   "inercia_g_mm2": [
+    1.68,
+    0.33,
+    1.68,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "origen": "calculado"
+  },
+  {
+   "id": "tornillo_R_t_plato7_3",
+   "cuerpo": "tibia_R",
+   "masa_g": 0.289,
+   "centro_mm": [
+    -10.9,
+    -47.836,
+    74.9
+   ],
+   "inercia_g_mm2": [
+    1.68,
+    0.33,
+    1.68,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "origen": "calculado"
+  },
+  {
+   "id": "tornillo_R_t_plato7_4",
+   "cuerpo": "tibia_R",
+   "masa_g": 0.289,
+   "centro_mm": [
+    -16.9,
+    -47.836,
+    68.9
+   ],
+   "inercia_g_mm2": [
+    1.68,
+    0.33,
+    1.68,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "origen": "calculado"
+  },
+  {
+   "id": "tornillo_R_t_plato9_1",
+   "cuerpo": "pie_R",
+   "masa_g": 0.24,
+   "centro_mm": [
+    8.8,
+    -42.046,
+    19.495
+   ],
+   "inercia_g_mm2": [
+    0.77,
+    0.3,
+    0.77,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "origen": "calculado"
+  },
+  {
+   "id": "tornillo_R_t_plato9_2",
+   "cuerpo": "pie_R",
+   "masa_g": 0.24,
+   "centro_mm": [
+    -3.2,
+    -42.046,
+    19.495
+   ],
+   "inercia_g_mm2": [
+    0.77,
+    0.3,
+    0.77,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "origen": "calculado"
+  },
+  {
+   "id": "tornillo_R_t_plato9_3",
+   "cuerpo": "pie_R",
+   "masa_g": 0.24,
+   "centro_mm": [
+    2.8,
+    -42.046,
+    25.495
+   ],
+   "inercia_g_mm2": [
+    0.77,
+    0.3,
+    0.77,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "origen": "calculado"
+  },
+  {
+   "id": "tornillo_R_t_plato9_4",
+   "cuerpo": "pie_R",
+   "masa_g": 0.24,
+   "centro_mm": [
+    2.8,
+    -42.046,
+    13.495
+   ],
+   "inercia_g_mm2": [
+    0.77,
+    0.3,
+    0.77,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "origen": "calculado"
+  },
+  {
+   "id": "tornillo_R_t_tapa",
+   "cuerpo": "muslo_R",
+   "masa_g": 0.338,
+   "centro_mm": [
+    -37.9,
+    -79.513,
+    69.6
+   ],
+   "inercia_g_mm2": [
+    3.14,
+    0.35,
+    3.14,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "origen": "calculado"
+  },
+  {
+   "id": "cable_R_giro",
+   "cuerpo": "giro_R",
+   "masa_g": 1.0,
+   "centro_mm": [
+    20.0,
+    -25.0,
+    115.0
+   ],
+   "inercia_g_mm2": [
+    10.67,
+    10.67,
+    10.67,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "origen": "supuesto"
+  },
+  {
+   "id": "cable_R_muslo",
+   "cuerpo": "muslo_R",
+   "masa_g": 1.0,
+   "centro_mm": [
+    -5.0,
+    -58.0,
+    88.0
+   ],
+   "inercia_g_mm2": [
+    10.67,
+    10.67,
+    10.67,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "origen": "supuesto"
+  },
+  {
+   "id": "cable_R_tibia",
+   "cuerpo": "tibia_R",
+   "masa_g": 1.0,
+   "centro_mm": [
+    -4.0,
+    -58.0,
+    45.0
+   ],
+   "inercia_g_mm2": [
+    10.67,
+    10.67,
+    10.67,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "origen": "supuesto"
+  },
+  {
+   "id": "tornillos_torso",
+   "cuerpo": "torso",
+   "masa_g": 2.0,
+   "centro_mm": [
+    10.0,
+    0.0,
+    140.0
+   ],
+   "inercia_g_mm2": [
+    300.0,
+    300.0,
+    300.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "origen": "supuesto"
+  },
+  {
+   "id": "cables_torso",
+   "cuerpo": "torso",
+   "masa_g": 12.25,
+   "centro_mm": [
+    0.0,
+    0.0,
+    140.0
+   ],
+   "inercia_g_mm2": [
+    1837.5,
+    1837.5,
+    1837.5,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "origen": "supuesto"
+  },
+  {
+   "id": "camara",
+   "cuerpo": "cabeza",
+   "masa_g": 4.0,
+   "centro_mm": [
+    75.0,
+    30.0,
+    262.0
+   ],
+   "inercia_g_mm2": [
+    42.67,
+    42.67,
+    42.67,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "origen": "supuesto"
+  },
+  {
+   "id": "cables_cabeza",
+   "cuerpo": "cabeza",
+   "masa_g": 4.55,
+   "centro_mm": [
+    60.0,
+    0.0,
+    255.0
+   ],
+   "inercia_g_mm2": [
+    303.33,
+    303.33,
+    303.33,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "origen": "supuesto"
+  },
+  {
+   "id": "tornillos_cabeza",
+   "cuerpo": "cabeza",
+   "masa_g": 2.0,
+   "centro_mm": [
+    65.0,
+    0.0,
+    255.0
+   ],
+   "inercia_g_mm2": [
+    133.33,
+    133.33,
+    133.33,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "origen": "supuesto"
+  },
+  {
+   "id": "tornillos_cuello",
+   "cuerpo": "cuello",
+   "masa_g": 0.833,
+   "centro_mm": [
+    46.0,
+    0.0,
+    204.0
+   ],
+   "inercia_g_mm2": [
+    55.56,
+    55.56,
+    55.56,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "origen": "supuesto"
+  },
+  {
+   "id": "tornillos_horquilla",
+   "cuerpo": "horquilla_cabeza",
+   "masa_g": 0.833,
+   "centro_mm": [
+    46.0,
+    0.0,
+    235.0
+   ],
+   "inercia_g_mm2": [
+    55.56,
+    55.56,
+    55.56,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "origen": "supuesto"
+  },
+  {
+   "id": "cable_cuello",
+   "cuerpo": "cuello",
+   "masa_g": 1.75,
+   "centro_mm": [
+    46.0,
+    0.0,
+    204.0
+   ],
+   "inercia_g_mm2": [
+    116.67,
+    116.67,
+    116.67,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "origen": "supuesto"
+  },
+  {
+   "id": "loca_balanceo_L",
+   "cuerpo": "balanceo_L",
+   "masa_g": 0.8,
+   "centro_mm": [
+    4.0,
+    19.6,
+    104.23
+   ],
+   "inercia_g_mm2": [
+    13.33,
+    13.33,
+    13.33,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "origen": "supuesto"
+  },
+  {
+   "id": "loca_tobillo_L",
+   "cuerpo": "pie_L",
+   "masa_g": 0.8,
+   "centro_mm": [
+    2.8,
+    72.5,
+    19.49
+   ],
+   "inercia_g_mm2": [
+    13.33,
+    13.33,
+    13.33,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "origen": "supuesto"
+  },
+  {
+   "id": "loca_balanceo_R",
+   "cuerpo": "balanceo_R",
+   "masa_g": 0.8,
+   "centro_mm": [
+    4.0,
+    -19.6,
+    104.23
+   ],
+   "inercia_g_mm2": [
+    13.33,
+    13.33,
+    13.33,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "origen": "supuesto"
+  },
+  {
+   "id": "loca_tobillo_R",
+   "cuerpo": "pie_R",
+   "masa_g": 0.8,
+   "centro_mm": [
+    2.8,
+    -72.5,
+    19.49
+   ],
+   "inercia_g_mm2": [
+    13.33,
+    13.33,
+    13.33,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "origen": "supuesto"
+  },
+  {
+   "id": "loca_cuello",
+   "cuerpo": "cuello",
+   "masa_g": 0.8,
+   "centro_mm": [
+    46.0,
+    -14.5,
+    182.07
+   ],
+   "inercia_g_mm2": [
+    13.33,
+    13.33,
+    13.33,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "origen": "supuesto"
+  },
+  {
+   "id": "loca_cabeza",
+   "cuerpo": "horquilla_cabeza",
+   "masa_g": 0.8,
+   "centro_mm": [
+    46.0,
+    -14.5,
+    225.0
+   ],
+   "inercia_g_mm2": [
+    13.33,
+    13.33,
+    13.33,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "origen": "supuesto"
+  }
+ ],
+ "choques": [
+  {
+   "nombre": "suela_L",
+   "cuerpo": "pie_L",
+   "grupo": "pata_L",
+   "tipo": "suela",
+   "contorno_mm": [
+    [
+     -32.91,
+     58.92
+    ],
+    [
+     -32.57,
+     53.15
+    ],
+    [
+     -28.63,
+     44.01
+    ],
+    [
+     -26.38,
+     40.92
+    ],
+    [
+     -25.36,
+     40.11
+    ],
+    [
+     -20.3,
+     38.2
+    ],
+    [
+     32.67,
+     31.1
+    ],
+    [
+     34.56,
+     31.75
+    ],
+    [
+     47.53,
+     49.37
+    ],
+    [
+     49.14,
+     54.43
+    ],
+    [
+     49.61,
+     58.1
+    ],
+    [
+     49.23,
+     61.15
+    ],
+    [
+     47.59,
+     66.7
+    ],
+    [
+     34.56,
+     84.25
+    ],
+    [
+     34.31,
+     84.5
+    ],
+    [
+     34.16,
+     84.54
+    ],
+    [
+     33.29,
+     84.67
+    ],
+    [
+     -21.45,
+     77.45
+    ],
+    [
+     -24.73,
+     76.33
+    ],
+    [
+     -26.29,
+     74.99
+    ],
+    [
+     -30.17,
+     69.34
+    ],
+    [
+     -32.22,
+     64.03
+    ]
+   ],
+   "z_mm": 0.0,
+   "alto_mm": 6.0
+  },
+  {
+   "nombre": "pie_L",
+   "cuerpo": "pie_L",
+   "grupo": "pata_L",
+   "tipo": "convexo",
+   "puntos_mm": [
+    [
+     -36.15,
+     58.5,
+     8.0
+    ],
+    [
+     -35.48,
+     63.23,
+     8.57
+    ],
+    [
+     -34.97,
+     50.8,
+     8.24
+    ],
+    [
+     -34.4,
+     66.3,
+     7.82
+    ],
+    [
+     -32.57,
+     45.79,
+     7.88
+    ],
+    [
+     -31.96,
+     71.39,
+     8.15
+    ],
+    [
+     -28.79,
+     41.14,
+     8.08
+    ],
+    [
+     -27.84,
+     75.5,
+     7.92
+    ],
+    [
+     -25.25,
+     39.17,
+     7.75
+    ],
+    [
+     -22.7,
+     77.65,
+     15.35
+    ],
+    [
+     -22.19,
+     77.92,
+     7.72
+    ],
+    [
+     -21.92,
+     48.05,
+     34.93
+    ],
+    [
+     -20.52,
+     38.28,
+     20.35
+    ],
+    [
+     -20.25,
+     70.49,
+     35.53
+    ],
+    [
+     -20.25,
+     43.21,
+     34.39
+    ],
+    [
+     -19.28,
+     73.56,
+     34.72
+    ],
+    [
+     -17.29,
+     41.66,
+     35.29
+    ],
+    [
+     -14.6,
+     75.51,
+     35.18
+    ],
+    [
+     -10.72,
+     39.91,
+     34.79
+    ],
+    [
+     2.67,
+     41.16,
+     35.29
+    ],
+    [
+     31.57,
+     30.18,
+     7.95
+    ],
+    [
+     32.05,
+     85.93,
+     8.11
+    ],
+    [
+     33.83,
+     84.63,
+     16.58
+    ],
+    [
+     48.63,
+     59.68,
+     21.09
+    ],
+    [
+     60.99,
+     57.96,
+     8.71
+    ],
+    [
+     61.69,
+     58.14,
+     5.35
+    ],
+    [
+     61.78,
+     58.45,
+     6.77
+    ],
+    [
+     61.86,
+     57.95,
+     5.5
+    ],
+    [
+     61.97,
+     57.64,
+     6.07
+    ],
+    [
+     62.03,
+     58.14,
+     5.88
+    ],
+    [
+     41.86,
+     35.26,
+     15.81
+    ],
+    [
+     44.56,
+     32.21,
+     5.88
+    ],
+    [
+     46.55,
+     33.16,
+     8.75
+    ],
+    [
+     47.4,
+     33.39,
+     5.46
+    ],
+    [
+     48.01,
+     34.18,
+     5.23
+    ],
+    [
+     48.38,
+     33.79,
+     5.67
+    ],
+    [
+     42.7,
+     81.95,
+     14.21
+    ],
+    [
+     45.72,
+     83.28,
+     5.49
+    ],
+    [
+     48.2,
+     82.45,
+     6.07
+    ],
+    [
+     48.38,
+     82.21,
+     5.67
+    ],
+    [
+     3.09,
+     75.1,
+     35.12
+    ],
+    [
+     33.66,
+     31.5,
+     16.89
+    ],
+    [
+     55.06,
+     56.17,
+     16.04
+    ],
+    [
+     35.97,
+     79.73,
+     20.09
+    ],
+    [
+     -28.58,
+     69.99,
+     21.46
+    ],
+    [
+     -28.94,
+     45.62,
+     20.2
+    ],
+    [
+     55.96,
+     60.24,
+     14.89
+    ],
+    [
+     -31.04,
+     59.19,
+     20.19
+    ],
+    [
+     48.64,
+     53.87,
+     20.45
+    ],
+    [
+     -18.96,
+     36.91,
+     8.4
+    ],
+    [
+     35.62,
+     34.97,
+     19.6
+    ],
+    [
+     -25.71,
+     74.65,
+     20.19
+    ],
+    [
+     -25.07,
+     41.14,
+     21.16
+    ],
+    [
+     -15.41,
+     78.44,
+     22.77
+    ],
+    [
+     -22.23,
+     67.26,
+     34.58
+    ],
+    [
+     -15.21,
+     39.89,
+     34.03
+    ],
+    [
+     39.2,
+     32.31,
+     5.29
+    ],
+    [
+     39.2,
+     83.69,
+     5.29
+    ],
+    [
+     44.37,
+     83.42,
+     10.31
+    ],
+    [
+     -17.99,
+     79.22,
+     10.82
+    ],
+    [
+     -32.25,
+     53.38,
+     17.14
+    ],
+    [
+     -20.58,
+     76.85,
+     23.91
+    ],
+    [
+     35.28,
+     83.06,
+     18.23
+    ],
+    [
+     46.66,
+     81.82,
+     9.98
+    ],
+    [
+     49.52,
+     63.39,
+     19.26
+    ],
+    [
+     -29.61,
+     43.21,
+     13.74
+    ],
+    [
+     42.85,
+     33.33,
+     13.25
+    ],
+    [
+     -21.49,
+     70.81,
+     34.39
+    ],
+    [
+     -20.25,
+     46.92,
+     35.66
+    ],
+    [
+     -18.15,
+     79.19,
+     8.24
+    ],
+    [
+     -16.89,
+     75.56,
+     33.91
+    ],
+    [
+     -24.5,
+     77.51,
+     8.4
+    ],
+    [
+     58.24,
+     55.97,
+     12.15
+    ],
+    [
+     33.99,
+     30.67,
+     13.57
+    ],
+    [
+     57.67,
+     58.14,
+     13.62
+    ],
+    [
+     2.67,
+     40.05,
+     34.49
+    ],
+    [
+     -13.47,
+     76.48,
+     33.75
+    ]
+   ]
+  },
+  {
+   "nombre": "tibia_L",
+   "cuerpo": "tibia_L",
+   "grupo": "pata_L",
+   "tipo": "convexo",
+   "puntos_mm": [
+    [
+     -21.4,
+     38.0,
+     69.2
+    ],
+    [
+     -20.27,
+     48.2,
+     71.79
+    ],
+    [
+     -20.23,
+     38.0,
+     73.72
+    ],
+    [
+     -19.84,
+     38.0,
+     74.41
+    ],
+    [
+     -18.39,
+     38.0,
+     76.26
+    ],
+    [
+     -17.93,
+     71.99,
+     44.66
+    ],
+    [
+     -17.57,
+     49.7,
+     75.09
+    ],
+    [
+     -17.3,
+     70.95,
+     41.99
+    ],
+    [
+     -17.11,
+     72.64,
+     45.18
+    ],
+    [
+     -14.48,
+     48.2,
+     78.02
+    ],
+    [
+     -14.45,
+     38.0,
+     78.78
+    ],
+    [
+     -12.26,
+     49.7,
+     77.9
+    ],
+    [
+     -10.6,
+     38.0,
+     79.4
+    ],
+    [
+     -9.81,
+     38.0,
+     79.34
+    ],
+    [
+     -6.0,
+     48.2,
+     77.39
+    ],
+    [
+     -4.74,
+     38.0,
+     77.4
+    ],
+    [
+     -4.37,
+     29.5,
+     16.68
+    ],
+    [
+     -2.85,
+     29.5,
+     14.26
+    ],
+    [
+     -2.06,
+     38.0,
+     74.56
+    ],
+    [
+     -1.66,
+     38.0,
+     73.89
+    ],
+    [
+     1.09,
+     29.5,
+     11.99
+    ],
+    [
+     1.75,
+     72.67,
+     52.53
+    ],
+    [
+     5.61,
+     29.5,
+     12.33
+    ],
+    [
+     9.31,
+     71.94,
+     49.88
+    ],
+    [
+     9.74,
+     29.5,
+     16.15
+    ],
+    [
+     10.16,
+     29.5,
+     17.23
+    ],
+    [
+     10.48,
+     29.5,
+     20.07
+    ],
+    [
+     12.25,
+     71.73,
+     43.6
+    ],
+    [
+     -2.91,
+     46.5,
+     6.94
+    ],
+    [
+     -2.91,
+     69.5,
+     6.94
+    ],
+    [
+     15.63,
+     46.5,
+     14.43
+    ],
+    [
+     15.63,
+     69.5,
+     14.43
+    ],
+    [
+     13.93,
+     40.89,
+     37.55
+    ],
+    [
+     -18.25,
+     41.79,
+     44.39
+    ],
+    [
+     1.09,
+     29.5,
+     27.0
+    ],
+    [
+     10.3,
+     41.85,
+     49.04
+    ],
+    [
+     14.3,
+     67.98,
+     36.19
+    ],
+    [
+     1.26,
+     72.81,
+     39.86
+    ],
+    [
+     10.48,
+     72.8,
+     43.56
+    ],
+    [
+     -2.8,
+     48.2,
+     74.42
+    ],
+    [
+     -11.43,
+     33.94,
+     31.51
+    ],
+    [
+     -9.44,
+     48.2,
+     78.59
+    ],
+    [
+     7.14,
+     29.5,
+     25.86
+    ],
+    [
+     -7.58,
+     49.7,
+     77.37
+    ],
+    [
+     -18.56,
+     48.2,
+     75.01
+    ],
+    [
+     -3.87,
+     29.5,
+     23.34
+    ],
+    [
+     8.5,
+     72.76,
+     48.99
+    ],
+    [
+     10.22,
+     70.81,
+     49.25
+    ],
+    [
+     8.04,
+     29.5,
+     13.85
+    ]
+   ]
+  },
+  {
+   "nombre": "muslo_L",
+   "cuerpo": "muslo_L",
+   "grupo": "pata_L",
+   "tipo": "convexo",
+   "puntos_mm": [
+    [
+     -36.71,
+     51.01,
+     58.49
+    ],
+    [
+     -36.69,
+     51.49,
+     57.7
+    ],
+    [
+     -35.79,
+     51.49,
+     57.18
+    ],
+    [
+     -35.67,
+     50.89,
+     57.73
+    ],
+    [
+     -26.73,
+     50.8,
+     111.05
+    ],
+    [
+     -10.78,
+     51.49,
+     120.06
+    ],
+    [
+     -10.43,
+     76.89,
+     120.06
+    ],
+    [
+     -1.04,
+     51.89,
+     57.05
+    ],
+    [
+     -1.0,
+     77.05,
+     57.43
+    ],
+    [
+     -0.85,
+     51.31,
+     57.34
+    ],
+    [
+     -0.41,
+     76.31,
+     57.3
+    ],
+    [
+     -0.07,
+     51.15,
+     58.16
+    ],
+    [
+     -0.01,
+     76.89,
+     57.99
+    ],
+    [
+     0.1,
+     51.89,
+     57.76
+    ],
+    [
+     6.2,
+     51.01,
+     119.8
+    ],
+    [
+     6.23,
+     51.89,
+     120.31
+    ],
+    [
+     6.88,
+     76.31,
+     120.15
+    ],
+    [
+     7.15,
+     51.49,
+     119.85
+    ],
+    [
+     8.77,
+     51.01,
+     117.18
+    ],
+    [
+     9.28,
+     52.1,
+     117.36
+    ],
+    [
+     11.85,
+     50.73,
+     96.45
+    ],
+    [
+     12.84,
+     51.49,
+     96.91
+    ],
+    [
+     -62.5,
+     77.9,
+     93.96
+    ],
+    [
+     -62.25,
+     82.5,
+     92.66
+    ],
+    [
+     -62.07,
+     82.17,
+     96.57
+    ],
+    [
+     -61.9,
+     81.99,
+     90.72
+    ],
+    [
+     -61.45,
+     82.98,
+     96.38
+    ],
+    [
+     -61.31,
+     77.9,
+     98.4
+    ],
+    [
+     -60.14,
+     77.9,
+     100.0
+    ],
+    [
+     -59.95,
+     82.65,
+     99.83
+    ],
+    [
+     -56.9,
+     82.17,
+     102.23
+    ],
+    [
+     -44.95,
+     82.78,
+     56.8
+    ],
+    [
+     -44.69,
+     82.17,
+     56.1
+    ],
+    [
+     -40.96,
+     83.05,
+     55.12
+    ],
+    [
+     -39.84,
+     82.34,
+     54.15
+    ],
+    [
+     8.36,
+     82.98,
+     116.25
+    ],
+    [
+     11.26,
+     82.65,
+     115.0
+    ],
+    [
+     13.81,
+     82.98,
+     108.13
+    ],
+    [
+     14.04,
+     82.5,
+     110.7
+    ],
+    [
+     14.35,
+     81.99,
+     106.79
+    ],
+    [
+     -36.74,
+     51.01,
+     79.2
+    ],
+    [
+     -47.15,
+     77.9,
+     59.21
+    ],
+    [
+     12.92,
+     76.1,
+     96.22
+    ],
+    [
+     -42.43,
+     77.9,
+     54.71
+    ],
+    [
+     -33.67,
+     83.07,
+     56.97
+    ],
+    [
+     3.46,
+     82.84,
+     116.73
+    ],
+    [
+     -61.65,
+     77.9,
+     90.11
+    ],
+    [
+     -47.12,
+     82.17,
+     59.22
+    ],
+    [
+     -26.7,
+     51.79,
+     112.2
+    ],
+    [
+     14.35,
+     77.9,
+     110.09
+    ],
+    [
+     13.15,
+     77.9,
+     113.18
+    ],
+    [
+     -10.26,
+     50.7,
+     119.02
+    ],
+    [
+     -57.51,
+     77.9,
+     101.99
+    ],
+    [
+     -55.45,
+     83.05,
+     101.85
+    ],
+    [
+     -45.21,
+     77.9,
+     56.52
+    ],
+    [
+     -29.15,
+     51.89,
+     56.55
+    ],
+    [
+     -36.69,
+     82.89,
+     54.88
+    ],
+    [
+     11.66,
+     83.07,
+     103.23
+    ],
+    [
+     13.15,
+     81.99,
+     113.17
+    ],
+    [
+     -39.18,
+     77.9,
+     54.03
+    ]
+   ]
+  },
+  {
+   "nombre": "escuadra_L",
+   "cuerpo": "balanceo_L",
+   "grupo": "cadera_L",
+   "tipo": "convexo",
+   "puntos_mm": [
+    [
+     -10.0,
+     38.6,
+     91.63
+    ],
+    [
+     -9.99,
+     34.35,
+     116.83
+    ],
+    [
+     -9.94,
+     34.06,
+     116.83
+    ],
+    [
+     -9.88,
+     47.83,
+     115.4
+    ],
+    [
+     -9.86,
+     48.04,
+     93.45
+    ],
+    [
+     -9.82,
+     33.79,
+     91.63
+    ],
+    [
+     -9.46,
+     48.34,
+     115.2
+    ],
+    [
+     -9.29,
+     48.11,
+     116.12
+    ],
+    [
+     -9.27,
+     48.14,
+     92.36
+    ],
+    [
+     -9.18,
+     47.76,
+     92.04
+    ],
+    [
+     -8.76,
+     47.72,
+     116.67
+    ],
+    [
+     -8.28,
+     48.37,
+     92.23
+    ],
+    [
+     -8.19,
+     47.87,
+     91.69
+    ],
+    [
+     -8.18,
+     48.11,
+     116.64
+    ],
+    [
+     -0.9,
+     11.4,
+     100.23
+    ],
+    [
+     -0.9,
+     11.4,
+     108.23
+    ],
+    [
+     55.7,
+     7.04,
+     103.29
+    ],
+    [
+     55.7,
+     7.87,
+     108.83
+    ],
+    [
+     55.7,
+     8.39,
+     98.48
+    ],
+    [
+     55.7,
+     9.37,
+     111.59
+    ],
+    [
+     55.7,
+     11.5,
+     94.58
+    ],
+    [
+     55.7,
+     13.57,
+     115.3
+    ],
+    [
+     55.7,
+     17.1,
+     116.58
+    ],
+    [
+     55.7,
+     18.34,
+     91.69
+    ],
+    [
+     55.7,
+     44.72,
+     116.81
+    ],
+    [
+     55.7,
+     44.94,
+     91.7
+    ],
+    [
+     55.7,
+     45.88,
+     116.26
+    ],
+    [
+     55.7,
+     46.03,
+     92.36
+    ],
+    [
+     55.7,
+     46.17,
+     92.52
+    ],
+    [
+     55.7,
+     46.47,
+     115.37
+    ],
+    [
+     55.7,
+     46.6,
+     93.72
+    ],
+    [
+     57.9,
+     9.36,
+     106.04
+    ],
+    [
+     57.9,
+     16.54,
+     94.29
+    ],
+    [
+     59.3,
+     25.83,
+     113.19
+    ],
+    [
+     59.3,
+     42.63,
+     95.61
+    ],
+    [
+     59.3,
+     43.22,
+     112.14
+    ],
+    [
+     35.68,
+     14.71,
+     92.63
+    ],
+    [
+     35.68,
+     14.71,
+     115.84
+    ],
+    [
+     9.07,
+     49.7,
+     105.68
+    ],
+    [
+     35.68,
+     7.2,
+     106.42
+    ],
+    [
+     37.6,
+     48.38,
+     92.24
+    ],
+    [
+     37.6,
+     48.27,
+     116.48
+    ],
+    [
+     35.68,
+     9.75,
+     96.38
+    ],
+    [
+     -9.05,
+     49.7,
+     104.03
+    ],
+    [
+     35.68,
+     10.16,
+     112.56
+    ],
+    [
+     57.9,
+     13.74,
+     112.83
+    ],
+    [
+     0.0,
+     49.7,
+     114.03
+    ],
+    [
+     35.68,
+     7.48,
+     100.82
+    ],
+    [
+     57.9,
+     10.59,
+     99.03
+    ],
+    [
+     0.15,
+     49.7,
+     95.83
+    ],
+    [
+     59.3,
+     23.78,
+     96.24
+    ],
+    [
+     59.3,
+     41.69,
+     113.22
+    ],
+    [
+     55.7,
+     14.71,
+     92.62
+    ],
+    [
+     35.68,
+     18.35,
+     116.76
+    ],
+    [
+     -6.74,
+     49.7,
+     111.04
+    ],
+    [
+     35.68,
+     18.35,
+     91.7
+    ]
+   ]
+  },
+  {
+   "nombre": "bloque_L",
+   "cuerpo": "giro_L",
+   "grupo": "cadera_L",
+   "tipo": "convexo",
+   "puntos_mm": [
+    [
+     5.08,
+     7.1,
+     93.93
+    ],
+    [
+     5.08,
+     29.9,
+     93.93
+    ],
+    [
+     5.13,
+     6.95,
+     93.93
+    ],
+    [
+     5.14,
+     29.3,
+     76.0
+    ],
+    [
+     5.19,
+     30.2,
+     93.93
+    ],
+    [
+     5.4,
+     30.53,
+     76.43
+    ],
+    [
+     5.53,
+     6.27,
+     93.93
+    ],
+    [
+     5.63,
+     30.85,
+     93.93
+    ],
+    [
+     5.76,
+     6.87,
+     75.37
+    ],
+    [
+     5.76,
+     6.15,
+     76.14
+    ],
+    [
+     5.9,
+     29.93,
+     75.17
+    ],
+    [
+     6.0,
+     5.85,
+     93.93
+    ],
+    [
+     6.04,
+     30.75,
+     75.6
+    ],
+    [
+     6.28,
+     31.3,
+     93.93
+    ],
+    [
+     6.58,
+     5.59,
+     93.93
+    ],
+    [
+     6.68,
+     6.62,
+     75.0
+    ],
+    [
+     6.73,
+     31.45,
+     93.93
+    ],
+    [
+     6.86,
+     30.17,
+     74.87
+    ],
+    [
+     6.9,
+     5.72,
+     75.86
+    ],
+    [
+     7.04,
+     31.41,
+     76.14
+    ],
+    [
+     22.07,
+     31.5,
+     93.93
+    ],
+    [
+     32.8,
+     5.5,
+     93.93
+    ],
+    [
+     45.29,
+     5.55,
+     76.73
+    ],
+    [
+     45.29,
+     30.89,
+     75.37
+    ],
+    [
+     45.33,
+     7.34,
+     74.78
+    ],
+    [
+     45.63,
+     6.26,
+     75.37
+    ],
+    [
+     45.9,
+     31.2,
+     76.73
+    ],
+    [
+     46.04,
+     5.88,
+     91.13
+    ],
+    [
+     46.15,
+     29.83,
+     75.17
+    ],
+    [
+     46.35,
+     6.26,
+     76.14
+    ],
+    [
+     46.37,
+     30.55,
+     75.86
+    ],
+    [
+     46.62,
+     6.46,
+     91.13
+    ],
+    [
+     46.63,
+     7.42,
+     75.6
+    ],
+    [
+     46.78,
+     6.75,
+     91.13
+    ],
+    [
+     46.97,
+     29.46,
+     76.43
+    ],
+    [
+     46.98,
+     29.6,
+     86.06
+    ],
+    [
+     46.99,
+     7.54,
+     91.13
+    ],
+    [
+     47.0,
+     17.05,
+     91.13
+    ],
+    [
+     45.11,
+     31.48,
+     85.13
+    ],
+    [
+     5.01,
+     7.7,
+     76.58
+    ]
+   ]
+  },
+  {
+   "nombre": "suela_R",
+   "cuerpo": "pie_R",
+   "grupo": "pata_R",
+   "tipo": "suela",
+   "contorno_mm": [
+    [
+     -32.91,
+     -58.92
+    ],
+    [
+     -32.57,
+     -53.15
+    ],
+    [
+     -28.63,
+     -44.01
+    ],
+    [
+     -26.38,
+     -40.92
+    ],
+    [
+     -25.36,
+     -40.11
+    ],
+    [
+     -20.3,
+     -38.2
+    ],
+    [
+     32.67,
+     -31.1
+    ],
+    [
+     34.56,
+     -31.75
+    ],
+    [
+     47.53,
+     -49.37
+    ],
+    [
+     49.14,
+     -54.43
+    ],
+    [
+     49.61,
+     -58.1
+    ],
+    [
+     49.23,
+     -61.15
+    ],
+    [
+     47.59,
+     -66.7
+    ],
+    [
+     34.56,
+     -84.25
+    ],
+    [
+     34.31,
+     -84.5
+    ],
+    [
+     34.16,
+     -84.54
+    ],
+    [
+     33.29,
+     -84.67
+    ],
+    [
+     -21.45,
+     -77.45
+    ],
+    [
+     -24.73,
+     -76.33
+    ],
+    [
+     -26.29,
+     -74.99
+    ],
+    [
+     -30.17,
+     -69.34
+    ],
+    [
+     -32.22,
+     -64.03
+    ]
+   ],
+   "z_mm": 0.0,
+   "alto_mm": 6.0
+  },
+  {
+   "nombre": "pie_R",
+   "cuerpo": "pie_R",
+   "grupo": "pata_R",
+   "tipo": "convexo",
+   "puntos_mm": [
+    [
+     -36.15,
+     -57.37,
+     8.0
+    ],
+    [
+     -35.52,
+     -52.74,
+     8.4
+    ],
+    [
+     -35.09,
+     -64.84,
+     8.24
+    ],
+    [
+     -34.3,
+     -49.52,
+     7.8
+    ],
+    [
+     -32.57,
+     -70.2,
+     7.87
+    ],
+    [
+     -31.85,
+     -44.48,
+     8.07
+    ],
+    [
+     -28.53,
+     -75.07,
+     8.08
+    ],
+    [
+     -27.69,
+     -40.41,
+     7.9
+    ],
+    [
+     -25.58,
+     -76.63,
+     7.73
+    ],
+    [
+     -22.68,
+     -38.42,
+     15.98
+    ],
+    [
+     -22.02,
+     -38.04,
+     7.71
+    ],
+    [
+     -21.94,
+     -67.42,
+     34.95
+    ],
+    [
+     -20.58,
+     -77.7,
+     20.35
+    ],
+    [
+     -20.26,
+     -72.76,
+     34.41
+    ],
+    [
+     -20.09,
+     -45.15,
+     35.52
+    ],
+    [
+     -19.49,
+     -42.68,
+     34.76
+    ],
+    [
+     -17.66,
+     -74.2,
+     35.23
+    ],
+    [
+     -14.28,
+     -40.37,
+     35.13
+    ],
+    [
+     -10.72,
+     -76.14,
+     34.72
+    ],
+    [
+     2.67,
+     -74.69,
+     35.33
+    ],
+    [
+     31.4,
+     -85.79,
+     7.94
+    ],
+    [
+     32.05,
+     -30.07,
+     8.09
+    ],
+    [
+     33.83,
+     -31.32,
+     16.45
+    ],
+    [
+     48.62,
+     -56.29,
+     21.09
+    ],
+    [
+     61.03,
+     -58.14,
+     8.61
+    ],
+    [
+     61.68,
+     -57.78,
+     5.37
+    ],
+    [
+     61.71,
+     -57.41,
+     6.8
+    ],
+    [
+     61.84,
+     -58.14,
+     5.49
+    ],
+    [
+     61.99,
+     -58.31,
+     6.07
+    ],
+    [
+     62.04,
+     -57.96,
+     5.88
+    ],
+    [
+     42.7,
+     -34.05,
+     14.21
+    ],
+    [
+     45.72,
+     -32.72,
+     5.49
+    ],
+    [
+     48.2,
+     -33.55,
+     6.07
+    ],
+    [
+     48.38,
+     -33.79,
+     5.67
+    ],
+    [
+     41.86,
+     -80.74,
+     15.81
+    ],
+    [
+     44.56,
+     -83.79,
+     5.88
+    ],
+    [
+     46.55,
+     -82.84,
+     8.75
+    ],
+    [
+     47.4,
+     -82.61,
+     5.46
+    ],
+    [
+     48.01,
+     -81.82,
+     5.23
+    ],
+    [
+     48.38,
+     -82.21,
+     5.67
+    ],
+    [
+     3.01,
+     -40.93,
+     35.16
+    ],
+    [
+     33.66,
+     -84.44,
+     17.01
+    ],
+    [
+     54.78,
+     -59.82,
+     16.31
+    ],
+    [
+     35.85,
+     -36.19,
+     20.11
+    ],
+    [
+     -28.89,
+     -45.71,
+     20.43
+    ],
+    [
+     -18.96,
+     -79.09,
+     8.4
+    ],
+    [
+     -30.82,
+     -56.29,
+     20.58
+    ],
+    [
+     56.09,
+     -55.89,
+     14.83
+    ],
+    [
+     -28.87,
+     -70.53,
+     20.19
+    ],
+    [
+     48.69,
+     -61.95,
+     20.49
+    ],
+    [
+     35.41,
+     -81.1,
+     19.64
+    ],
+    [
+     -22.23,
+     -48.7,
+     34.58
+    ],
+    [
+     -25.54,
+     -41.32,
+     20.51
+    ],
+    [
+     -25.76,
+     -74.72,
+     19.86
+    ],
+    [
+     -16.05,
+     -37.54,
+     22.12
+    ],
+    [
+     -15.24,
+     -76.14,
+     33.91
+    ],
+    [
+     39.2,
+     -83.69,
+     5.29
+    ],
+    [
+     39.2,
+     -32.31,
+     5.29
+    ],
+    [
+     44.37,
+     -32.58,
+     10.31
+    ],
+    [
+     -31.97,
+     -63.23,
+     17.57
+    ],
+    [
+     -17.99,
+     -36.79,
+     11.47
+    ],
+    [
+     -17.03,
+     -40.51,
+     33.91
+    ],
+    [
+     35.28,
+     -33.01,
+     18.29
+    ],
+    [
+     46.66,
+     -34.18,
+     9.98
+    ],
+    [
+     49.32,
+     -52.75,
+     19.5
+    ],
+    [
+     2.67,
+     -75.88,
+     34.6
+    ],
+    [
+     42.85,
+     -82.67,
+     13.25
+    ],
+    [
+     -20.25,
+     -69.04,
+     35.66
+    ],
+    [
+     33.88,
+     -85.42,
+     12.92
+    ],
+    [
+     -18.96,
+     -36.93,
+     8.24
+    ],
+    [
+     -21.43,
+     -45.29,
+     34.56
+    ],
+    [
+     -24.29,
+     -38.4,
+     8.4
+    ],
+    [
+     57.89,
+     -60.16,
+     12.55
+    ],
+    [
+     -29.83,
+     -72.96,
+     12.44
+    ],
+    [
+     -22.83,
+     -78.03,
+     10.82
+    ],
+    [
+     -15.41,
+     -78.44,
+     22.77
+    ]
+   ]
+  },
+  {
+   "nombre": "tibia_R",
+   "cuerpo": "tibia_R",
+   "grupo": "pata_R",
+   "tipo": "convexo",
+   "puntos_mm": [
+    [
+     -21.32,
+     -38.0,
+     67.63
+    ],
+    [
+     -21.07,
+     -38.0,
+     71.53
+    ],
+    [
+     -20.84,
+     -38.0,
+     72.28
+    ],
+    [
+     -18.92,
+     -38.0,
+     75.68
+    ],
+    [
+     -18.39,
+     -40.5,
+     76.26
+    ],
+    [
+     -18.24,
+     -71.43,
+     44.91
+    ],
+    [
+     -17.71,
+     -71.99,
+     45.8
+    ],
+    [
+     -17.62,
+     -72.3,
+     44.57
+    ],
+    [
+     -17.29,
+     -41.83,
+     41.99
+    ],
+    [
+     -16.89,
+     -72.71,
+     45.21
+    ],
+    [
+     -14.45,
+     -38.0,
+     78.78
+    ],
+    [
+     -14.22,
+     -49.7,
+     77.37
+    ],
+    [
+     -12.94,
+     -38.0,
+     79.2
+    ],
+    [
+     -10.17,
+     -48.2,
+     78.67
+    ],
+    [
+     -7.52,
+     -38.0,
+     78.84
+    ],
+    [
+     -6.08,
+     -38.0,
+     78.23
+    ],
+    [
+     -4.79,
+     -48.2,
+     76.56
+    ],
+    [
+     -4.12,
+     -38.0,
+     76.92
+    ],
+    [
+     -2.44,
+     -29.5,
+     13.85
+    ],
+    [
+     1.09,
+     -29.5,
+     11.99
+    ],
+    [
+     1.27,
+     -72.37,
+     53.16
+    ],
+    [
+     1.65,
+     -29.5,
+     11.88
+    ],
+    [
+     5.07,
+     -29.5,
+     12.14
+    ],
+    [
+     7.14,
+     -29.5,
+     13.13
+    ],
+    [
+     9.46,
+     -72.37,
+     49.06
+    ],
+    [
+     9.47,
+     -29.5,
+     15.64
+    ],
+    [
+     10.22,
+     -70.81,
+     49.25
+    ],
+    [
+     10.48,
+     -29.5,
+     18.92
+    ],
+    [
+     12.35,
+     -71.61,
+     43.25
+    ],
+    [
+     13.93,
+     -40.89,
+     37.55
+    ],
+    [
+     -2.91,
+     -69.5,
+     6.94
+    ],
+    [
+     -2.91,
+     -46.5,
+     6.94
+    ],
+    [
+     15.63,
+     -69.5,
+     14.43
+    ],
+    [
+     15.63,
+     -46.5,
+     14.43
+    ],
+    [
+     -20.02,
+     -48.2,
+     72.48
+    ],
+    [
+     -11.43,
+     -33.94,
+     31.51
+    ],
+    [
+     -0.01,
+     -29.5,
+     26.66
+    ],
+    [
+     10.22,
+     -42.0,
+     49.25
+    ],
+    [
+     14.3,
+     -67.98,
+     36.19
+    ],
+    [
+     -4.88,
+     -29.5,
+     18.92
+    ],
+    [
+     -1.02,
+     -38.0,
+     72.45
+    ],
+    [
+     -17.57,
+     -48.2,
+     76.08
+    ],
+    [
+     1.26,
+     -72.81,
+     39.86
+    ],
+    [
+     10.69,
+     -72.78,
+     43.54
+    ],
+    [
+     7.14,
+     -29.5,
+     25.86
+    ],
+    [
+     -7.58,
+     -49.7,
+     77.37
+    ],
+    [
+     8.81,
+     -33.94,
+     37.12
+    ],
+    [
+     -18.31,
+     -42.0,
+     44.62
+    ],
+    [
+     9.74,
+     -29.5,
+     22.84
+    ],
+    [
+     -20.7,
+     -48.2,
+     68.9
+    ],
+    [
+     -13.79,
+     -48.2,
+     78.27
+    ],
+    [
+     -2.06,
+     -40.5,
+     74.56
+    ],
+    [
+     -4.14,
+     -29.5,
+     16.15
+    ],
+    [
+     -18.42,
+     -49.7,
+     74.03
+    ]
+   ]
+  },
+  {
+   "nombre": "muslo_R",
+   "cuerpo": "muslo_R",
+   "grupo": "pata_R",
+   "tipo": "convexo",
+   "puntos_mm": [
+    [
+     -36.55,
+     -51.69,
+     57.46
+    ],
+    [
+     -36.52,
+     -51.15,
+     57.86
+    ],
+    [
+     -35.53,
+     -51.59,
+     57.1
+    ],
+    [
+     -35.47,
+     -50.76,
+     57.99
+    ],
+    [
+     -27.15,
+     -51.31,
+     111.57
+    ],
+    [
+     -26.84,
+     -50.8,
+     110.78
+    ],
+    [
+     -10.83,
+     -51.89,
+     120.17
+    ],
+    [
+     -10.32,
+     -51.31,
+     120.07
+    ],
+    [
+     -1.17,
+     -76.31,
+     57.03
+    ],
+    [
+     -0.89,
+     -51.15,
+     57.46
+    ],
+    [
+     -0.74,
+     -76.89,
+     57.38
+    ],
+    [
+     -0.29,
+     -51.89,
+     57.38
+    ],
+    [
+     -0.02,
+     -77.05,
+     58.26
+    ],
+    [
+     0.05,
+     -51.31,
+     58.09
+    ],
+    [
+     0.18,
+     -76.31,
+     57.87
+    ],
+    [
+     6.37,
+     -76.31,
+     120.3
+    ],
+    [
+     6.45,
+     -50.8,
+     119.38
+    ],
+    [
+     7.0,
+     -51.89,
+     120.09
+    ],
+    [
+     7.09,
+     -51.31,
+     119.76
+    ],
+    [
+     9.3,
+     -51.49,
+     116.97
+    ],
+    [
+     12.29,
+     -50.89,
+     96.67
+    ],
+    [
+     12.94,
+     -51.89,
+     96.36
+    ],
+    [
+     -62.42,
+     -82.34,
+     93.96
+    ],
+    [
+     -62.41,
+     -77.9,
+     92.64
+    ],
+    [
+     -62.1,
+     -77.9,
+     96.58
+    ],
+    [
+     -61.91,
+     -77.9,
+     90.72
+    ],
+    [
+     -61.55,
+     -82.78,
+     90.86
+    ],
+    [
+     -61.09,
+     -82.65,
+     98.27
+    ],
+    [
+     -60.58,
+     -83.05,
+     97.98
+    ],
+    [
+     -60.14,
+     -81.99,
+     100.0
+    ],
+    [
+     -56.24,
+     -82.5,
+     102.34
+    ],
+    [
+     -45.61,
+     -82.34,
+     57.05
+    ],
+    [
+     -41.12,
+     -82.5,
+     54.45
+    ],
+    [
+     -41.0,
+     -82.98,
+     54.95
+    ],
+    [
+     5.96,
+     -82.89,
+     116.89
+    ],
+    [
+     10.87,
+     -82.34,
+     115.55
+    ],
+    [
+     12.7,
+     -82.89,
+     112.9
+    ],
+    [
+     13.21,
+     -83.05,
+     105.78
+    ],
+    [
+     13.47,
+     -81.99,
+     112.6
+    ],
+    [
+     14.36,
+     -82.34,
+     109.42
+    ],
+    [
+     -10.47,
+     -76.31,
+     120.28
+    ],
+    [
+     -36.74,
+     -51.01,
+     79.2
+    ],
+    [
+     12.92,
+     -76.1,
+     96.22
+    ],
+    [
+     -59.18,
+     -77.9,
+     100.91
+    ],
+    [
+     -46.84,
+     -77.9,
+     58.62
+    ],
+    [
+     -43.62,
+     -77.9,
+     55.31
+    ],
+    [
+     -33.67,
+     -83.07,
+     56.97
+    ],
+    [
+     -39.18,
+     -77.9,
+     54.03
+    ],
+    [
+     -10.84,
+     -51.89,
+     56.55
+    ],
+    [
+     -37.27,
+     -82.78,
+     54.59
+    ],
+    [
+     14.35,
+     -77.9,
+     110.09
+    ],
+    [
+     -46.03,
+     -83.07,
+     59.07
+    ],
+    [
+     14.17,
+     -82.17,
+     106.14
+    ]
+   ]
+  },
+  {
+   "nombre": "escuadra_R",
+   "cuerpo": "balanceo_R",
+   "grupo": "cadera_R",
+   "tipo": "convexo",
+   "puntos_mm": [
+    [
+     -10.0,
+     -38.6,
+     116.83
+    ],
+    [
+     -9.99,
+     -34.35,
+     91.63
+    ],
+    [
+     -9.97,
+     -47.79,
+     114.93
+    ],
+    [
+     -9.97,
+     -34.21,
+     116.83
+    ],
+    [
+     -9.86,
+     -33.86,
+     91.63
+    ],
+    [
+     -9.86,
+     -33.86,
+     116.83
+    ],
+    [
+     -9.6,
+     -48.04,
+     115.79
+    ],
+    [
+     -9.58,
+     -48.22,
+     92.98
+    ],
+    [
+     -9.43,
+     -47.94,
+     92.34
+    ],
+    [
+     -9.36,
+     -48.32,
+     115.56
+    ],
+    [
+     -8.72,
+     -48.01,
+     116.58
+    ],
+    [
+     -8.46,
+     -47.98,
+     91.78
+    ],
+    [
+     -8.38,
+     -48.31,
+     92.1
+    ],
+    [
+     -0.9,
+     -11.4,
+     100.23
+    ],
+    [
+     -0.9,
+     -11.4,
+     108.23
+    ],
+    [
+     35.68,
+     -14.71,
+     92.63
+    ],
+    [
+     35.68,
+     -7.48,
+     100.82
+    ],
+    [
+     37.6,
+     -48.27,
+     116.48
+    ],
+    [
+     55.7,
+     -46.59,
+     93.62
+    ],
+    [
+     55.7,
+     -46.39,
+     92.89
+    ],
+    [
+     55.7,
+     -46.39,
+     115.57
+    ],
+    [
+     55.7,
+     -45.88,
+     92.2
+    ],
+    [
+     55.7,
+     -45.34,
+     116.62
+    ],
+    [
+     55.7,
+     -44.83,
+     116.79
+    ],
+    [
+     55.7,
+     -44.62,
+     91.64
+    ],
+    [
+     55.7,
+     -17.72,
+     116.69
+    ],
+    [
+     55.7,
+     -16.49,
+     92.02
+    ],
+    [
+     55.7,
+     -11.03,
+     113.47
+    ],
+    [
+     55.7,
+     -10.58,
+     95.43
+    ],
+    [
+     55.7,
+     -9.37,
+     96.88
+    ],
+    [
+     55.7,
+     -7.87,
+     108.83
+    ],
+    [
+     55.7,
+     -7.0,
+     103.92
+    ],
+    [
+     57.9,
+     -44.4,
+     93.83
+    ],
+    [
+     57.9,
+     -12.91,
+     96.27
+    ],
+    [
+     57.9,
+     -10.35,
+     108.98
+    ],
+    [
+     59.3,
+     -43.38,
+     111.61
+    ],
+    [
+     59.3,
+     -41.69,
+     113.22
+    ],
+    [
+     35.68,
+     -14.14,
+     115.58
+    ],
+    [
+     37.6,
+     -48.38,
+     92.24
+    ],
+    [
+     35.68,
+     -9.37,
+     111.58
+    ],
+    [
+     59.3,
+     -25.09,
+     113.0
+    ],
+    [
+     59.3,
+     -25.83,
+     95.27
+    ],
+    [
+     -9.05,
+     -49.7,
+     104.03
+    ],
+    [
+     35.68,
+     -7.2,
+     106.42
+    ],
+    [
+     35.68,
+     -10.16,
+     95.9
+    ],
+    [
+     0.0,
+     -49.7,
+     114.03
+    ],
+    [
+     59.3,
+     -42.91,
+     95.86
+    ],
+    [
+     57.9,
+     -15.56,
+     113.81
+    ],
+    [
+     57.9,
+     -9.36,
+     102.43
+    ],
+    [
+     -0.3,
+     -49.7,
+     95.83
+    ],
+    [
+     35.68,
+     -17.72,
+     116.69
+    ],
+    [
+     57.9,
+     -17.54,
+     94.04
+    ],
+    [
+     55.7,
+     -7.66,
+     100.22
+    ],
+    [
+     55.7,
+     -14.13,
+     115.58
+    ],
+    [
+     57.9,
+     -44.4,
+     114.63
+    ],
+    [
+     35.68,
+     -18.35,
+     91.7
+    ],
+    [
+     -6.74,
+     -49.7,
+     111.04
+    ]
+   ]
+  },
+  {
+   "nombre": "bloque_R",
+   "cuerpo": "giro_R",
+   "grupo": "cadera_R",
+   "tipo": "convexo",
+   "puntos_mm": [
+    [
+     5.08,
+     -29.9,
+     93.93
+    ],
+    [
+     5.08,
+     -7.1,
+     93.93
+    ],
+    [
+     5.13,
+     -30.05,
+     93.93
+    ],
+    [
+     5.14,
+     -7.7,
+     76.0
+    ],
+    [
+     5.19,
+     -6.8,
+     93.93
+    ],
+    [
+     5.31,
+     -6.61,
+     76.43
+    ],
+    [
+     5.53,
+     -30.73,
+     93.93
+    ],
+    [
+     5.63,
+     -6.15,
+     93.93
+    ],
+    [
+     5.82,
+     -30.24,
+     75.37
+    ],
+    [
+     5.85,
+     -7.17,
+     75.17
+    ],
+    [
+     5.88,
+     -30.95,
+     76.14
+    ],
+    [
+     6.0,
+     -31.15,
+     93.93
+    ],
+    [
+     6.16,
+     -6.17,
+     75.6
+    ],
+    [
+     6.28,
+     -5.7,
+     93.93
+    ],
+    [
+     6.58,
+     -31.41,
+     93.93
+    ],
+    [
+     6.6,
+     -30.34,
+     75.0
+    ],
+    [
+     6.73,
+     -5.55,
+     93.93
+    ],
+    [
+     7.05,
+     -31.3,
+     75.86
+    ],
+    [
+     7.06,
+     -6.78,
+     74.87
+    ],
+    [
+     7.2,
+     -5.59,
+     76.14
+    ],
+    [
+     22.07,
+     -31.5,
+     93.93
+    ],
+    [
+     45.13,
+     -5.53,
+     91.13
+    ],
+    [
+     45.17,
+     -6.08,
+     75.37
+    ],
+    [
+     45.29,
+     -31.45,
+     76.73
+    ],
+    [
+     45.36,
+     -29.62,
+     74.78
+    ],
+    [
+     45.52,
+     -30.8,
+     75.37
+    ],
+    [
+     45.9,
+     -5.79,
+     76.73
+    ],
+    [
+     45.99,
+     -31.15,
+     85.13
+    ],
+    [
+     46.18,
+     -7.27,
+     75.17
+    ],
+    [
+     46.24,
+     -30.85,
+     76.14
+    ],
+    [
+     46.27,
+     -6.34,
+     75.86
+    ],
+    [
+     46.3,
+     -6.09,
+     91.13
+    ],
+    [
+     46.61,
+     -29.71,
+     75.6
+    ],
+    [
+     46.7,
+     -6.6,
+     91.13
+    ],
+    [
+     46.81,
+     -30.2,
+     85.13
+    ],
+    [
+     46.9,
+     -7.05,
+     91.13
+    ],
+    [
+     46.95,
+     -7.38,
+     76.43
+    ],
+    [
+     46.98,
+     -29.6,
+     86.06
+    ],
+    [
+     47.0,
+     -17.05,
+     91.13
+    ],
+    [
+     32.8,
+     -5.5,
+     93.93
+    ],
+    [
+     5.01,
+     -29.3,
+     76.58
+    ]
+   ]
+  },
+  {
+   "nombre": "bandeja",
+   "cuerpo": "torso",
+   "grupo": "torso",
+   "tipo": "caja",
+   "min_mm": [
+    -60.0,
+    -35.8,
+    83.93
+   ],
+   "max_mm": [
+    -10.6,
+    35.8,
+    125.0
+   ]
+  },
+  {
+   "nombre": "tapa_bateria",
+   "cuerpo": "torso",
+   "grupo": "torso",
+   "tipo": "convexo",
+   "puntos_mm": [
+    [
+     -52.8,
+     -4.0,
+     86.93
+    ],
+    [
+     -52.8,
+     -4.0,
+     89.33
+    ],
+    [
+     -52.8,
+     4.0,
+     86.93
+    ],
+    [
+     -52.8,
+     4.0,
+     89.33
+    ],
+    [
+     -46.6,
+     -4.0,
+     91.4
+    ],
+    [
+     -46.6,
+     4.0,
+     91.4
+    ],
+    [
+     -46.3,
+     -27.55,
+     86.93
+    ],
+    [
+     -46.3,
+     -27.55,
+     88.95
+    ],
+    [
+     -46.3,
+     27.55,
+     86.93
+    ],
+    [
+     -46.3,
+     27.55,
+     88.95
+    ],
+    [
+     -45.8,
+     -4.0,
+     91.4
+    ],
+    [
+     -45.8,
+     4.0,
+     91.4
+    ],
+    [
+     -39.6,
+     -33.6,
+     86.93
+    ],
+    [
+     -39.6,
+     -33.6,
+     88.95
+    ],
+    [
+     -39.6,
+     33.6,
+     86.93
+    ],
+    [
+     -39.6,
+     33.6,
+     88.95
+    ],
+    [
+     -37.5,
+     -24.1,
+     91.15
+    ],
+    [
+     -37.5,
+     24.1,
+     91.15
+    ],
+    [
+     -22.9,
+     -33.6,
+     86.93
+    ],
+    [
+     -22.9,
+     -33.6,
+     88.95
+    ],
+    [
+     -22.9,
+     33.6,
+     86.93
+    ],
+    [
+     -22.9,
+     33.6,
+     88.95
+    ],
+    [
+     -19.41,
+     -27.55,
+     86.93
+    ],
+    [
+     -19.41,
+     -27.55,
+     88.95
+    ],
+    [
+     -19.41,
+     27.55,
+     86.93
+    ],
+    [
+     -19.41,
+     27.55,
+     88.95
+    ],
+    [
+     -19.14,
+     -26.92,
+     86.93
+    ],
+    [
+     -19.14,
+     -26.92,
+     88.95
+    ],
+    [
+     -19.14,
+     26.92,
+     86.93
+    ],
+    [
+     -19.14,
+     26.92,
+     88.95
+    ],
+    [
+     -18.1,
+     -24.1,
+     91.15
+    ],
+    [
+     -18.1,
+     24.1,
+     91.15
+    ],
+    [
+     -17.85,
+     -23.46,
+     86.93
+    ],
+    [
+     -17.85,
+     -23.46,
+     88.95
+    ],
+    [
+     -17.85,
+     23.46,
+     86.93
+    ],
+    [
+     -17.85,
+     23.46,
+     88.95
+    ],
+    [
+     -17.8,
+     -23.32,
+     86.93
+    ],
+    [
+     -17.8,
+     -23.32,
+     88.95
+    ],
+    [
+     -17.8,
+     23.32,
+     86.93
+    ],
+    [
+     -17.8,
+     23.32,
+     88.95
+    ]
+   ]
+  },
+  {
+   "nombre": "brazo_izq",
+   "cuerpo": "torso",
+   "grupo": "torso",
+   "tipo": "convexo",
+   "puntos_mm": [
+    [
+     32.6,
+     40.27,
+     156.26
+    ],
+    [
+     32.85,
+     43.91,
+     158.1
+    ],
+    [
+     32.92,
+     44.59,
+     154.91
+    ],
+    [
+     33.05,
+     43.42,
+     153.1
+    ],
+    [
+     33.29,
+     40.0,
+     153.1
+    ],
+    [
+     33.77,
+     40.0,
+     159.7
+    ],
+    [
+     33.77,
+     45.05,
+     158.06
+    ],
+    [
+     33.8,
+     40.0,
+     159.76
+    ],
+    [
+     34.38,
+     40.72,
+     160.89
+    ],
+    [
+     34.65,
+     44.63,
+     160.64
+    ],
+    [
+     34.81,
+     40.18,
+     150.69
+    ],
+    [
+     35.0,
+     44.65,
+     150.88
+    ],
+    [
+     37.2,
+     43.86,
+     162.87
+    ],
+    [
+     37.45,
+     40.05,
+     162.78
+    ],
+    [
+     39.02,
+     44.7,
+     162.93
+    ],
+    [
+     40.26,
+     40.0,
+     163.21
+    ],
+    [
+     40.83,
+     40.32,
+     163.31
+    ],
+    [
+     53.44,
+     43.89,
+     135.01
+    ],
+    [
+     56.12,
+     40.0,
+     133.9
+    ],
+    [
+     56.57,
+     40.0,
+     133.8
+    ],
+    [
+     57.23,
+     47.6,
+     139.08
+    ],
+    [
+     88.77,
+     47.6,
+     144.78
+    ],
+    [
+     91.24,
+     44.63,
+     148.31
+    ],
+    [
+     98.17,
+     44.78,
+     124.49
+    ],
+    [
+     99.53,
+     41.62,
+     124.55
+    ],
+    [
+     99.53,
+     45.62,
+     125.13
+    ],
+    [
+     100.01,
+     40.71,
+     124.98
+    ],
+    [
+     100.04,
+     45.29,
+     141.81
+    ],
+    [
+     100.15,
+     41.06,
+     141.95
+    ],
+    [
+     100.89,
+     40.36,
+     140.4
+    ],
+    [
+     100.91,
+     44.78,
+     125.19
+    ],
+    [
+     101.58,
+     40.04,
+     127.92
+    ],
+    [
+     101.62,
+     41.62,
+     140.31
+    ],
+    [
+     101.87,
+     45.2,
+     139.02
+    ],
+    [
+     101.98,
+     45.43,
+     126.72
+    ],
+    [
+     102.04,
+     41.31,
+     126.19
+    ],
+    [
+     102.24,
+     45.76,
+     128.71
+    ],
+    [
+     102.36,
+     40.62,
+     127.35
+    ],
+    [
+     102.89,
+     41.03,
+     129.16
+    ],
+    [
+     102.93,
+     44.63,
+     128.25
+    ],
+    [
+     90.08,
+     40.73,
+     148.6
+    ],
+    [
+     39.23,
+     46.8,
+     157.78
+    ],
+    [
+     42.18,
+     43.88,
+     163.08
+    ],
+    [
+     56.56,
+     44.88,
+     134.22
+    ],
+    [
+     38.59,
+     46.8,
+     154.52
+    ],
+    [
+     53.64,
+     40.48,
+     134.87
+    ],
+    [
+     89.63,
+     45.6,
+     148.46
+    ],
+    [
+     89.58,
+     40.02,
+     147.61
+    ],
+    [
+     97.72,
+     40.76,
+     124.74
+    ],
+    [
+     56.12,
+     43.88,
+     133.7
+    ],
+    [
+     100.81,
+     45.96,
+     139.06
+    ],
+    [
+     98.17,
+     40.03,
+     125.74
+    ]
+   ]
+  },
+  {
+   "nombre": "brazo_der",
+   "cuerpo": "torso",
+   "grupo": "torso",
+   "tipo": "convexo",
+   "puntos_mm": [
+    [
+     32.53,
+     -43.88,
+     156.26
+    ],
+    [
+     32.8,
+     -40.0,
+     154.91
+    ],
+    [
+     32.93,
+     -40.46,
+     158.32
+    ],
+    [
+     32.98,
+     -40.0,
+     157.88
+    ],
+    [
+     33.06,
+     -40.72,
+     153.1
+    ],
+    [
+     33.63,
+     -44.91,
+     153.51
+    ],
+    [
+     33.85,
+     -44.55,
+     159.64
+    ],
+    [
+     34.18,
+     -45.06,
+     158.96
+    ],
+    [
+     34.39,
+     -43.88,
+     160.87
+    ],
+    [
+     34.63,
+     -44.34,
+     150.96
+    ],
+    [
+     34.7,
+     -40.0,
+     160.93
+    ],
+    [
+     35.07,
+     -40.0,
+     150.57
+    ],
+    [
+     37.18,
+     -40.7,
+     162.88
+    ],
+    [
+     37.7,
+     -44.34,
+     162.88
+    ],
+    [
+     39.02,
+     -40.0,
+     163.14
+    ],
+    [
+     40.38,
+     -44.95,
+     162.68
+    ],
+    [
+     40.83,
+     -43.88,
+     163.36
+    ],
+    [
+     53.64,
+     -40.48,
+     134.87
+    ],
+    [
+     56.13,
+     -44.35,
+     133.86
+    ],
+    [
+     56.18,
+     -40.0,
+     133.88
+    ],
+    [
+     89.58,
+     -40.13,
+     148.02
+    ],
+    [
+     91.24,
+     -41.33,
+     148.31
+    ],
+    [
+     97.72,
+     -45.86,
+     125.46
+    ],
+    [
+     98.17,
+     -41.17,
+     124.5
+    ],
+    [
+     99.53,
+     -40.57,
+     124.94
+    ],
+    [
+     99.53,
+     -44.78,
+     124.6
+    ],
+    [
+     99.86,
+     -45.12,
+     142.07
+    ],
+    [
+     100.02,
+     -40.68,
+     141.8
+    ],
+    [
+     100.02,
+     -45.25,
+     124.95
+    ],
+    [
+     100.9,
+     -41.18,
+     125.19
+    ],
+    [
+     100.91,
+     -45.62,
+     140.42
+    ],
+    [
+     101.62,
+     -44.33,
+     140.31
+    ],
+    [
+     101.64,
+     -45.94,
+     127.81
+    ],
+    [
+     101.8,
+     -40.71,
+     139.06
+    ],
+    [
+     101.96,
+     -40.54,
+     126.75
+    ],
+    [
+     102.04,
+     -44.65,
+     126.19
+    ],
+    [
+     102.07,
+     -45.51,
+     127.02
+    ],
+    [
+     102.24,
+     -40.24,
+     128.71
+    ],
+    [
+     102.9,
+     -44.95,
+     129.16
+    ],
+    [
+     102.9,
+     -41.44,
+     128.04
+    ],
+    [
+     57.23,
+     -47.6,
+     139.08
+    ],
+    [
+     89.63,
+     -45.37,
+     148.68
+    ],
+    [
+     88.77,
+     -47.6,
+     144.78
+    ],
+    [
+     39.23,
+     -46.8,
+     157.78
+    ],
+    [
+     42.18,
+     -40.72,
+     163.11
+    ],
+    [
+     53.44,
+     -43.89,
+     135.01
+    ],
+    [
+     38.59,
+     -46.8,
+     154.52
+    ],
+    [
+     100.45,
+     -40.01,
+     139.51
+    ]
+   ]
+  },
+  {
+   "nombre": "borde_carcasa_L",
+   "cuerpo": "torso",
+   "grupo": "torso",
+   "tipo": "convexo",
+   "puntos_mm": [
+    [
+     -45.85,
+     24.2,
+     131.5
+    ],
+    [
+     -46.07,
+     24.38,
+     131.71
+    ],
+    [
+     -44.4,
+     24.02,
+     131.62
+    ],
+    [
+     -44.56,
+     28.12,
+     131.54
+    ],
+    [
+     -46.14,
+     24.3,
+     139.03
+    ],
+    [
+     -41.65,
+     34.26,
+     132.05
+    ],
+    [
+     -38.35,
+     37.56,
+     131.75
+    ],
+    [
+     -35.8,
+     38.44,
+     131.5
+    ],
+    [
+     -34.7,
+     38.89,
+     131.76
+    ],
+    [
+     -45.92,
+     24.3,
+     145.63
+    ],
+    [
+     -44.74,
+     24.07,
+     145.63
+    ],
+    [
+     -43.29,
+     30.98,
+     145.63
+    ],
+    [
+     -39.28,
+     36.67,
+     145.63
+    ],
+    [
+     -36.79,
+     38.4,
+     145.75
+    ],
+    [
+     -35.3,
+     38.89,
+     145.63
+    ],
+    [
+     2.96,
+     37.21,
+     131.46
+    ],
+    [
+     2.96,
+     37.8,
+     132.58
+    ],
+    [
+     2.96,
+     37.81,
+     145.63
+    ]
+   ]
+  },
+  {
+   "nombre": "borde_carcasa_R",
+   "cuerpo": "torso",
+   "grupo": "torso",
+   "tipo": "convexo",
+   "puntos_mm": [
+    [
+     -42.72,
+     -32.23,
+     131.64
+    ],
+    [
+     -46.07,
+     -24.38,
+     131.71
+    ],
+    [
+     -45.85,
+     -24.2,
+     131.5
+    ],
+    [
+     -46.22,
+     -24.3,
+     132.43
+    ],
+    [
+     -45.72,
+     -25.54,
+     140.23
+    ],
+    [
+     -38.76,
+     -37.35,
+     131.94
+    ],
+    [
+     -37.44,
+     -37.82,
+     131.51
+    ],
+    [
+     -35.32,
+     -38.84,
+     131.76
+    ],
+    [
+     -40.97,
+     -34.76,
+     145.63
+    ],
+    [
+     -45.92,
+     -24.3,
+     145.63
+    ],
+    [
+     -44.74,
+     -24.02,
+     145.63
+    ],
+    [
+     -37.63,
+     -37.95,
+     145.63
+    ],
+    [
+     -35.9,
+     -38.74,
+     145.63
+    ],
+    [
+     -34.7,
+     -38.97,
+     145.63
+    ],
+    [
+     2.96,
+     -37.24,
+     131.45
+    ],
+    [
+     2.68,
+     -37.1,
+     131.47
+    ],
+    [
+     2.96,
+     -37.81,
+     132.58
+    ],
+    [
+     1.61,
+     -37.83,
+     145.63
+    ],
+    [
+     2.96,
+     -37.82,
+     145.18
+    ]
+   ]
+  }
+ ],
+ "chocan_entre_si": [
+  [
+   "pata_L",
+   "pata_R"
+  ],
+  [
+   "pata_L",
+   "torso"
+  ],
+  [
+   "pata_R",
+   "torso"
+  ],
+  [
+   "cadera_L",
+   "pata_L"
+  ],
+  [
+   "cadera_R",
+   "pata_R"
+  ],
+  [
+   "cadera_L",
+   "cadera_R"
+  ]
+ ],
+ "puntos_bajos": [
+  {
+   "nombre": "cola_punta",
+   "cuerpo": "torso",
+   "punto_mm": [
+    -231.28,
+    -3.75,
+    131.53
+   ]
+  },
+  {
+   "nombre": "cola_medio",
+   "cuerpo": "torso",
+   "punto_mm": [
+    -71.47,
+    -16.27,
+    87.7
+   ]
+  },
+  {
+   "nombre": "panza",
+   "cuerpo": "torso",
+   "punto_mm": [
+    -52.8,
+    -4.0,
+    86.93
+   ]
+  },
+  {
+   "nombre": "barbilla",
+   "cuerpo": "mandibula",
+   "punto_mm": [
+    124.38,
+    0.56,
+    177.27
+   ]
+  },
+  {
+   "nombre": "morro",
+   "cuerpo": "cabeza",
+   "punto_mm": [
+    165.82,
+    -1.38,
+    216.63
+   ]
+  },
+  {
+   "nombre": "mano_izq",
+   "cuerpo": "torso",
+   "punto_mm": [
+    98.62,
+    41.62,
+    124.43
+   ]
+  },
+  {
+   "nombre": "mano_der",
+   "cuerpo": "torso",
+   "punto_mm": [
+    98.62,
+    -44.33,
+    124.43
+   ]
+  }
+ ],
+ "procedencia": {
+  "hecho": "24-12-2026 09:44",
+  "pendiente": [],
+  "masas": {
+   "pata/piezas.json": "5cbc2eca413ec0c4",
+   "torso/masas.json": "6c3b35461dd9da54",
+   "cabeza/v1/piezas.json": "119dc14c16077801"
+  },
+  "topes": {
+   "fichero": "andar/topes.json",
+   "huella": "33432b3f2fa872da",
+   "cuando": "23-12-2026 23:44",
+   "margen_grados": 2.0
+  },
+  "montaje": {
+   "fichero": "juntos/montaje/montaje_robot.json",
+   "huella": "70fe4e07bea348fc",
+   "hora": "23-12-2026 23:48",
+   "pasos": 128,
+   "limpios": 128,
+   "sin_colocar": [],
+   "controles_bien": 5
+  },
+  "sujecion": {
+   "fichero": "juntos/montaje/sujeta.json",
+   "huella": "8e64eade9effcdf7",
+   "hora": "23-12-2026 23:49",
+   "sueltas": [],
+   "solo_clic": [
+    "cabeza.biela",
+    "cabeza.camara",
+    "cabeza.camara + cabeza.ojo_izq_camara",
+    "cabeza.lengua",
+    "cabeza.ojo_der",
+    "pata_L.garra_1",
+    "pata_L.garra_1 + pata_L.garra_2 + pata_L.garra_3 + pata_L.suela",
+    "pata_L.garra_2",
+    "pata_L.garra_3",
+    "pata_L.suela",
+    "pata_R.garra_1",
+    "pata_R.garra_1 + pata_R.garra_2 + pata_R.garra_3 + pata_R.suela",
+    "pata_R.garra_2",
+    "pata_R.garra_3",
+    "pata_R.suela",
+    "torso.brazo_der",
+    "torso.brazo_der + torso.brazo_izq + torso.pecho",
+    "torso.brazo_izq",
+    "torso.carcasa",
+    "torso.cola1_inf + torso.cola1_sup + torso.cola2_inf + torso.cola2_sup + torso.cola_espiga",
+    "torso.quilla",
+    "torso.tapa"
+   ]
+  },
+  "giros_prohibidos": {
+   "fichero": "juntos/montaje/giros_prohibidos.json",
+   "huella": "528b7b881371bc83",
+   "conjunto": "71eec84e345cf96a",
+   "cabeza": "fb3a852134b1dbd4",
+   "con_estas_piezas": true,
+   "prueba": {
+    "semilla": 142,
+    "chocan": 0,
+    "hora": "24-12-2026 00:24"
+   }
+  },
+  "piezas": {
+   "cabeza/v1/stl/bastidor.stl": "fcbc76c62c935e23",
+   "cabeza/v1/stl/biela.stl": "e20206616f942c4a",
+   "cabeza/v1/stl/craneo.stl": "493ee99e00783545",
+   "cabeza/v1/stl/horquilla_cabeza.stl": "07c0e83ac1f85bb5",
+   "cabeza/v1/stl/horquilla_cuello.stl": "e253a7d2d93d2263",
+   "cabeza/v1/stl/lengua.stl": "7aa33da7dac6b0d5",
+   "cabeza/v1/stl/mandibula.stl": "c8650952dd45470d",
+   "cabeza/v1/stl/manivela.stl": "def421283311a5a7",
+   "cabeza/v1/stl/ojo_der.stl": "73d8dfdb21677cda",
+   "cabeza/v1/stl/ojo_izq_camara.stl": "e81458b448d2bb9d",
+   "cabeza/v1/stl/puente.stl": "f754dc57774098c9",
+   "pata/stl/bloque_l.stl": "ebef0a0e11a9f804",
+   "pata/stl/brazo_l.stl": "ca0aeb0a485e79b5",
+   "pata/stl/escuadra_l.stl": "559b59ea5c2691ea",
+   "pata/stl/espinilla_l.stl": "b2241483f1b23ea6",
+   "pata/stl/garra_1_l.stl": "1602acd1590fe08a",
+   "pata/stl/garra_2_l.stl": "e4237140725bb4d2",
+   "pata/stl/garra_3_l.stl": "b73ad6737903b0a8",
+   "pata/stl/muslo_l.stl": "b52e1f231f2b6fdd",
+   "pata/stl/pie_l.stl": "85b59fad1dda40a6",
+   "pata/stl/suela_l.stl": "fe084f30a6f1f5b9",
+   "pata/stl/tapa_l.stl": "c3833c72ac9eaf4f",
+   "torso/stl/bandeja.stl": "6628c07866d897c9",
+   "torso/stl/bastidor.stl": "7149ca44b486f065",
+   "torso/stl/brazo_der.stl": "55aece78eb21d0d8",
+   "torso/stl/brazo_izq.stl": "8f73314733197aac",
+   "torso/stl/carcasa.stl": "4c608b3926350b67",
+   "torso/stl/cola1_inf.stl": "4e19745576851456",
+   "torso/stl/cola1_sup.stl": "573b0f3105497d3d",
+   "torso/stl/cola2_inf.stl": "a992741e57c9fbe5",
+   "torso/stl/cola2_sup.stl": "4c619b5d8ffded34",
+   "torso/stl/cola_espiga.stl": "9c04a91ec7c53acb",
+   "torso/stl/nudo.stl": "1d606f74c3a8f9b2",
+   "torso/stl/pecho.stl": "1271d9348e421778",
+   "torso/stl/quilla.stl": "40aa2bdd9abf13dc",
+   "torso/stl/tapa.stl": "e3d3023b77efb4d2"
+  },
+  "mallas": {
+   "cabeza.pieza.bastidor": "fcbc76c62c935e23",
+   "cabeza.pieza.biela": "e20206616f942c4a",
+   "cabeza.pieza.craneo": "493ee99e00783545",
+   "cabeza.pieza.horquilla_cabeza": "07c0e83ac1f85bb5",
+   "cabeza.pieza.horquilla_cuello": "e253a7d2d93d2263",
+   "cabeza.pieza.lengua": "7aa33da7dac6b0d5",
+   "cabeza.pieza.mandibula": "c8650952dd45470d",
+   "cabeza.pieza.manivela": "def421283311a5a7",
+   "cabeza.pieza.ojo_der": "73d8dfdb21677cda",
+   "cabeza.pieza.ojo_izq_camara": "e81458b448d2bb9d",
+   "cabeza.pieza.puente": "f754dc57774098c9",
+   "cabeza.servo.servo_12": "f3a4d63b7d6512c8",
+   "cabeza.servo.servo_13": "0a5eb59b2c81c6b2",
+   "cabeza.servo.servo_14": "af97e46b58fe28d8",
+   "cabeza.servo.servo_15": "82c25b828a1c1424",
+   "pata_L.pieza.bloque": "30b04c84a085337b",
+   "pata_L.pieza.brazo": "2064839d6684f224",
+   "pata_L.pieza.escuadra": "8080ef5e2d239c51",
+   "pata_L.pieza.espinilla": "be49adfe04e5b7c2",
+   "pata_L.pieza.garra_1": "3fd8f0b99174ffd4",
+   "pata_L.pieza.garra_2": "18fc0b67b3acec38",
+   "pata_L.pieza.garra_3": "059037d3f290c63e",
+   "pata_L.pieza.muslo": "40e11432f5db05ae",
+   "pata_L.pieza.pie": "540aab62d7e2b939",
+   "pata_L.pieza.suela": "497236bdeab038b4",
+   "pata_L.pieza.tapa": "4faebab2a7967324",
+   "pata_L.servo.servo3": "79ab83b66931a131",
+   "pata_L.servo.servo3_loca": "869f918377e3e77a",
+   "pata_L.servo.servo3_plato": "bc92c15335f53c8b",
+   "pata_L.servo.servo5": "7afa227dd70bb85f",
+   "pata_L.servo.servo5_plato": "0c81314f1bde7977",
+   "pata_L.servo.servo7": "5ce35f561c0dee0b",
+   "pata_L.servo.servo7_plato": "5a6e757b297e2284",
+   "pata_L.servo.servo9": "b1fd20fe8026ba8f",
+   "pata_L.servo.servo9_plato": "971e254e58e61e08",
+   "pata_L.tornillo.t_cuerpo3_2": "f3cb59b96a7536b3",
+   "pata_L.tornillo.t_cuerpo3_3": "b5c104db10e65fb2",
+   "pata_L.tornillo.t_cuerpo3_4": "5857203f39720404",
+   "pata_L.tornillo.t_cuerpo5_2": "3390698bff54b2b3",
+   "pata_L.tornillo.t_cuerpo5_4": "a46bb7579e652d0b",
+   "pata_L.tornillo.t_cuerpo7_3": "6a68f4de24e707f3",
+   "pata_L.tornillo.t_cuerpo7_4": "22f6ecafb1cfdbb4",
+   "pata_L.tornillo.t_cuerpo9_f3": "0585be05da001a23",
+   "pata_L.tornillo.t_cuerpo9_t3": "2870e0d500c17092",
+   "pata_L.tornillo.t_loca3_1": "2872d3f3f1498322",
+   "pata_L.tornillo.t_loca3_3": "a71b6f50ccb261ef",
+   "pata_L.tornillo.t_loca9_1": "662d6683a91452a4",
+   "pata_L.tornillo.t_loca9_2": "009054847bd90f5f",
+   "pata_L.tornillo.t_loca9_3": "eb17041083a799db",
+   "pata_L.tornillo.t_loca9_4": "594184f3acae3e23",
+   "pata_L.tornillo.t_plato1_1": "ef2e89beaa8f3cba",
+   "pata_L.tornillo.t_plato1_2": "55788b54f5b49bb3",
+   "pata_L.tornillo.t_plato1_3": "be05c5e93e348839",
+   "pata_L.tornillo.t_plato1_4": "e02c736970d2412d",
+   "pata_L.tornillo.t_plato3_1": "f560c214841d194c",
+   "pata_L.tornillo.t_plato3_2": "d69cc545eaec1286",
+   "pata_L.tornillo.t_plato3_3": "9f2142e57192db15",
+   "pata_L.tornillo.t_plato3_4": "3b597b0676ef8251",
+   "pata_L.tornillo.t_plato5_1": "6c11624c91b84430",
+   "pata_L.tornillo.t_plato5_2": "5f172bac0264d26a",
+   "pata_L.tornillo.t_plato5_3": "de0f8385a242fe6b",
+   "pata_L.tornillo.t_plato5_4": "b14bdb0b2d3765f5",
+   "pata_L.tornillo.t_plato7_1": "f01a01470919a8a5",
+   "pata_L.tornillo.t_plato7_2": "b27c69da3d18f893",
+   "pata_L.tornillo.t_plato7_3": "3ff426dceef2508f",
+   "pata_L.tornillo.t_plato7_4": "2fc92f8fecba9811",
+   "pata_L.tornillo.t_plato9_1": "1a269127ce9c71b4",
+   "pata_L.tornillo.t_plato9_2": "6a981944285fb61f",
+   "pata_L.tornillo.t_plato9_3": "c4cd0eea184f8a96",
+   "pata_L.tornillo.t_plato9_4": "eeac085bbea49d1b",
+   "pata_L.tornillo.t_tapa": "510c94f9a4c87fb2",
+   "pata_R.pieza.bloque": "0134785cde6ac3b5",
+   "pata_R.pieza.brazo": "30c247608cbb179f",
+   "pata_R.pieza.escuadra": "e714c4afe9f2fb37",
+   "pata_R.pieza.espinilla": "dd2fe732a565960a",
+   "pata_R.pieza.garra_1": "ba7646b656fa3ec9",
+   "pata_R.pieza.garra_2": "0e638b786bc0bd03",
+   "pata_R.pieza.garra_3": "ba9f89245e5a8034",
+   "pata_R.pieza.muslo": "404366fd74cd34ac",
+   "pata_R.pieza.pie": "dd855a0e66a8f06d",
+   "pata_R.pieza.suela": "69f0bd138765003e",
+   "pata_R.pieza.tapa": "9529ccd9b8d01533",
+   "pata_R.servo.servo3": "d9d3cb6077e749a4",
+   "pata_R.servo.servo3_loca": "f1f5c108a5e32bea",
+   "pata_R.servo.servo3_plato": "302139695b3ed928",
+   "pata_R.servo.servo5": "510539247400d316",
+   "pata_R.servo.servo5_plato": "e8c257af8276a140",
+   "pata_R.servo.servo7": "68c9020812720652",
+   "pata_R.servo.servo7_plato": "b9fc3cf6586948e1",
+   "pata_R.servo.servo9": "3358b85ed32eeafc",
+   "pata_R.servo.servo9_plato": "c89800f475915931",
+   "pata_R.tornillo.t_cuerpo3_2": "eaac0d9c3b47dd4a",
+   "pata_R.tornillo.t_cuerpo3_3": "7312f43a9d811f50",
+   "pata_R.tornillo.t_cuerpo3_4": "c3c55488c256b048",
+   "pata_R.tornillo.t_cuerpo5_2": "c1fc5e7442ffc42e",
+   "pata_R.tornillo.t_cuerpo5_4": "b7d112dddea18963",
+   "pata_R.tornillo.t_cuerpo7_3": "5db0a5d9a34b9e19",
+   "pata_R.tornillo.t_cuerpo7_4": "47680b813a8894f8",
+   "pata_R.tornillo.t_cuerpo9_f3": "1f6f62b8757345a3",
+   "pata_R.tornillo.t_cuerpo9_t3": "b5faa98993df9239",
+   "pata_R.tornillo.t_loca3_1": "22c1775beff18318",
+   "pata_R.tornillo.t_loca3_3": "e23d70a957441ced",
+   "pata_R.tornillo.t_loca9_1": "9c5cb2f605601ef0",
+   "pata_R.tornillo.t_loca9_2": "8f5ea592e0ab80fa",
+   "pata_R.tornillo.t_loca9_3": "075d7f666c3a9b99",
+   "pata_R.tornillo.t_loca9_4": "29dff60d0c02e0a3",
+   "pata_R.tornillo.t_plato1_1": "e2dcdc6ddf7151a1",
+   "pata_R.tornillo.t_plato1_2": "bed54945f9819f36",
+   "pata_R.tornillo.t_plato1_3": "6482e3f71a18bddb",
+   "pata_R.tornillo.t_plato1_4": "7cbd8c2b118f96fe",
+   "pata_R.tornillo.t_plato3_1": "944740d6f27e0b24",
+   "pata_R.tornillo.t_plato3_2": "83454702780b8ced",
+   "pata_R.tornillo.t_plato3_3": "0c572fca69d58bd3",
+   "pata_R.tornillo.t_plato3_4": "fb196af376005ae0",
+   "pata_R.tornillo.t_plato5_1": "12cf6842e4116cd9",
+   "pata_R.tornillo.t_plato5_2": "5b7da1198965efae",
+   "pata_R.tornillo.t_plato5_3": "794593ef192ad802",
+   "pata_R.tornillo.t_plato5_4": "a09cc7a35a944ceb",
+   "pata_R.tornillo.t_plato7_1": "4854b3b2ca11921a",
+   "pata_R.tornillo.t_plato7_2": "c34c622566f5c8e3",
+   "pata_R.tornillo.t_plato7_3": "6e658555c81a17c4",
+   "pata_R.tornillo.t_plato7_4": "2f00cd40e0afd5a1",
+   "pata_R.tornillo.t_plato9_1": "054c4db17f14c9fb",
+   "pata_R.tornillo.t_plato9_2": "7f4b037d48f20a7d",
+   "pata_R.tornillo.t_plato9_3": "6ce2194e3f8325b7",
+   "pata_R.tornillo.t_plato9_4": "ce1e6a5a0c30394c",
+   "pata_R.tornillo.t_tapa": "00a722307c08f1ad",
+   "torso.comprado.bateria": "ac501d656f4391f7",
+   "torso.comprado.conv": "bcefbe4f1dcb0755",
+   "torso.comprado.imu": "ff5caf05f6612e3f",
+   "torso.comprado.openrb": "54467fdd286ede8b",
+   "torso.comprado.pi": "7e052af696727f85",
+   "torso.pieza.bandeja": "6628c07866d897c9",
+   "torso.pieza.bastidor": "7149ca44b486f065",
+   "torso.pieza.brazo_der": "55aece78eb21d0d8",
+   "torso.pieza.brazo_izq": "8f73314733197aac",
+   "torso.pieza.carcasa": "4c608b3926350b67",
+   "torso.pieza.cola1_inf": "4e19745576851456",
+   "torso.pieza.cola1_sup": "573b0f3105497d3d",
+   "torso.pieza.cola2_inf": "a992741e57c9fbe5",
+   "torso.pieza.cola2_sup": "4c619b5d8ffded34",
+   "torso.pieza.cola_espiga": "9c04a91ec7c53acb",
+   "torso.pieza.nudo": "1d606f74c3a8f9b2",
+   "torso.pieza.pecho": "1271d9348e421778",
+   "torso.pieza.quilla": "40aa2bdd9abf13dc",
+   "torso.pieza.tapa": "e3d3023b77efb4d2",
+   "torso.servo.servo_1": "b82eb20b4695c918",
+   "torso.servo.servo_11": "bdb55db073cc6298",
+   "torso.servo.servo_2": "8b887fb0d8c22de3"
+  },
+  "huella_robot": "683fd92fe9716e21"
+ },
+ "suela_curva": {
+  "barras": 10,
+  "baja_mm": 4.36,
+  "n_mm": [
+   11,
+   40
+  ],
+  "ms": [
+   10,
+   41
+  ]
+ }
+}

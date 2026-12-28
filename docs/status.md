@@ -11,6 +11,10 @@
   control would.
 - **STEP files:** each one has the same volume and outer size as its STL.
 
+## V1 preview
+- **Walking with the new curved soles** (policy `model_5850`): none falls in 15 tests of 64 robots.
+  [The numbers, and what is missing](../v1-preview/README.md).
+
 ## Known problems
 - **The legs would not last.** Calculated fatigue life walking: thigh and shin, less than 1 hour; hip bracket, about 2.
 - **The first feet** would last less than 1 hour, printed standing up.

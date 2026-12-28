@@ -46,8 +46,11 @@ Every robot in those tests has slightly different weights, friction and motors. 
 
 ## V1, coming soon
 
-- New feet, with a curved rubber sole. The robot can stand on them, and we are training it to walk again with them.
+**It already walks with its new feet, in simulation.** The soles, the policy and a video are in the
+[V1 preview](v1-preview/README.md). Still to come:
+
 - Stronger legs.
+- The roar and the ball, with the new feet.
 - The definitive wiring, print settings and an assembly guide.
 
 ## What is in each folder
@@ -57,6 +60,7 @@ Every robot in those tests has slightly different weights, friction and motors. 
 | [`cad/`](cad/PARTS.md) | The printed parts, STL and STEP |
 | `robot/` | The whole robot for [MuJoCo](https://mujoco.org), the viewer and the three recordings |
 | [`training/`](docs/training.md) | What we trained the walk with, and the trained policy |
+| [`v1-preview/`](v1-preview/README.md) | The new feet, and the policy that walks with them |
 | [`wiring/`](wiring/README.md) | The wiring, as drawn today |
 | [`docs/`](docs/status.md) | What is checked and what is not |
 

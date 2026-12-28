@@ -1,6 +1,6 @@
 """Look at the T-rex moving. Needs: pip install mujoco numpy
 
-  python view.py clips/walk.npz      also clips/roar.npz and clips/ball.npz
+  python view.py clips/walk.npz      also clips/roar.npz, clips/ball.npz and ../v1-preview/walk.npz
 
 Each clip is a recording of a physics simulation, played back as it happened."""
 import os, sys, time
@@ -8,8 +8,8 @@ import mujoco, mujoco.viewer, numpy as np
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 
-def model(ball=0.0):
-    s = mujoco.MjSpec.from_file(f'{HERE}/trex_beta.xml'); w = s.worldbody; T = mujoco.mjtTexture
+def model(ball=0.0, xml='trex_beta.xml'):
+    s = mujoco.MjSpec.from_file(os.path.normpath(f'{HERE}/{xml}')); w = s.worldbody; T = mujoco.mjtTexture
     s.add_texture(name='sky_v', type=T.mjTEXTURE_SKYBOX, builtin=mujoco.mjtBuiltin.mjBUILTIN_GRADIENT, rgb1=[.93, .95, .97], rgb2=[.70, .76, .82], width=512, height=3072)
     s.add_texture(name='check_v', type=T.mjTEXTURE_2D, builtin=mujoco.mjtBuiltin.mjBUILTIN_CHECKER, rgb1=[.74, .76, .78], rgb2=[.62, .65, .68], width=1024, height=1024)
     f = s.add_material(name='floor_v'); f.textures[mujoco.mjtTextureRole.mjTEXROLE_RGB] = 'check_v'; f.texrepeat = [10, 10]; f.texuniform = True; f.specular = 0; f.reflectance = 0
@@ -32,7 +32,7 @@ def pose(m, d, z, k, front=None):
 
 
 if __name__ == '__main__':
-    z = np.load(sys.argv[1]); m = model(float(z['radius']) if 'ball' in z.files else 0); d = mujoco.MjData(m)
+    z = np.load(sys.argv[1]); m = model(float(z['radius']) if 'ball' in z.files else 0, str(z['xml']) if 'xml' in z.files else 'trex_beta.xml'); d = mujoco.MjData(m)
     with mujoco.viewer.launch_passive(m, d) as v:
         v.opt.geomgroup[:] = 0; v.opt.geomgroup[[0, 2]] = 1; v.cam.type = mujoco.mjtCamera.mjCAMERA_TRACKING; v.cam.trackbodyid = m.body('trunk_base').id; v.cam.distance = .7; v.cam.elevation = -18; k = 0
         while v.is_running(): pose(m, d, z, k); v.sync(); time.sleep(float(z['dt'])); k = (k + 1) % len(z['qpos'])

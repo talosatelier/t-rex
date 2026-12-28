@@ -339,6 +339,7 @@ def hace_cfg(caso, entornos=4096, **motor):
     # y resortear obliga a recalcular el modelo entero en cada paso (era un tercio del tiempo de entrenamiento).
     varia_masas(cfg, datos(caso)[0]['varia']); cfg.events['randomize_armature'].mode = 'startup'
     del c['com_range'], c['head_com_range']
+    import suela_curva; suela_curva.enchufa(cfg, datos(caso)[0])      # solo si el robot la lleva
     return cfg
 
 

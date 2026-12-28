@@ -62,6 +62,7 @@ def huella(r):
     """16 letras que cambian si cambia algo del robot que se simula (cuerpos, masas, topes, choques…) y no si cambian el nombre, las notas o el estado. Con ella se sabe si una política o una medida son de este robot."""
     q = {k: [{c: v for c, v in x.items() if not c.startswith(('tope_origen', 'tope_medido', 'plato_', 'caja_'))} for x in r[k]] if k in ('juntas', 'servos') else r.get(k) for k in
          ('formato', 'suelo_z_mm', 'tronco_origen_mm', 'imu_mm', 'flexion_de_pie_grados', 'pegados', 'juntas', 'servos', 'piezas', 'choques', 'chocan_entre_si', 'puntos_bajos')}
+    if r.get('suela_curva'): q['suela_curva'] = r['suela_curva']      # sin ella, la huella de siempre
     return hashlib.sha256(json.dumps(q, sort_keys=True, ensure_ascii=False, separators=(',', ':')).encode()).hexdigest()[:16]
 
 
@@ -225,7 +226,9 @@ def genera(ruta, destino):
     inf = dict(nombre=r['nombre'], estado=r['estado'], huella_robot=huella(r), xml=os.path.basename(x), masa_g=round(float(m.body_mass.sum() * 1000), 1), masa_por_origen_g={k: round(v, 1) for k, v in sorted(D['origen'].items())}, postura={k: round(v, 5) for k, v in a.items()}, z_tronco=round(z, 5),
                flexion_en_reposo_grados=round(reposo, 1), centro_masas_de_pie_mm=[round(float(c) * 1000, 2) for c in d.subtree_com[1]], suelas_choque=choque, motores={JUNTA[k][0]: MOTORES[D['S'][k]['modelo']] for k in JUNTA},
                punto_mas_bajo_de_pie_mm=[round(bajo[0], 1), bajo[1]], varia=varia(D), avisos=av)
-    json.dump(inf, open(f'{destino}/{n}.json', 'w'), indent=1, ensure_ascii=False); return inf
+    json.dump(inf, open(f'{destino}/{n}.json', 'w'), indent=1, ensure_ascii=False)
+    if r.get('suela_curva'): import suela_curva; suela_curva.pon(x, f'{destino}/{n}.json', r); inf = json.load(open(f'{destino}/{n}.json'))
+    return inf
 
 
 if __name__ == '__main__':
