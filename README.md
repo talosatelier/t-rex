@@ -64,6 +64,11 @@ The robot has 15 Dynamixel XL330-M288-T servos, an OpenRB-150 board, a Raspberry
 In the 3D model, the servos, the OpenRB board and the 5 V converter are plain blocks: we do not redistribute their makers'
 files. Download them from [ROBOTIS](https://www.robotis.com) and [Pololu](https://www.pololu.com/product/4091).
 
+## Made your own version? Show it to us
+
+Change it, share it, sell it: the license lets you. If you redesign it, we would love to see it in
+[Discussions](https://github.com/talosatelier/t-rex/discussions). Ideas, questions and fixes are welcome too.
+
 ## License
 
 [MIT](LICENSE), except what comes from others: see [NOTICE](NOTICE.md).
