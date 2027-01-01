@@ -28,8 +28,9 @@
   We used to say here that the shin passes less than 0.5 mm from the tray while walking: that came from an old walk. With the
   walk of the V1 preview it stays more than 4 mm away, in simulation. With the walk of this beta it is not measured.
 - **The tongue and the jaw overlap** by about 7 mm³.
-- **The strength of the neck,** and of the torso frame that holds it, is being worked out again: our calculation had a mistake in
-  it. The ring of that frame was never checked.
+- **The neck is too weak as drawn,** by our own calculation, now with its mistake corrected. Part of the problem is the gap
+  between the neck and its servo: tightening the screws to close it bends the part. V1 changes its shape.
+- **The torso frame** that holds the neck is still being worked out again, and its ring was never checked.
 - **The roar** falls over in 40 of 48 tests with the motor curve published by the maker.
 - **With the new curved soles, the ball motion of this beta falls over:** 48 of 48 tests, always forwards. With the flat soles of
   the beta and the same weight, 48 of 48 pick it up. The motion has to be written again for the new soles.
