@@ -34,5 +34,5 @@
 - The robot does not see the ball: it repeats the same motion, so the ball has to be in its exact place. In an earlier version of
   the motion, a ball 1 cm too close was picked up only 58 % of the time.
 - The roar and the ball were tested with a robot 7 g lighter than this one (1113 g instead of 1120 g).
-- There are no print settings and no assembly guide.
+- There are no print settings and no assembly guide. There is a [list of the screws](screws.md): nobody has put them in yet.
 - Tail and sound: the tail does not move and the roar is silent.

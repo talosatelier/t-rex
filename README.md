@@ -23,7 +23,7 @@
 > **Before you start, what we already know:**
 > - By our own calculation, the legs of this version are too weak for long walks. V1 changes their shape. If you want a robot
 >   that walks, wait for V1 before you buy the servos.
-> - There are no print settings and no assembly guide yet.
+> - There are no print settings and no assembly guide yet, only a [list of the screws](docs/screws.md).
 > - The [wiring](wiring/README.md) has never been tried with real wire. Do not solder from it, and do not connect a battery.
 
 ## What you can do today
@@ -71,7 +71,8 @@ Every robot in those tests has slightly different weights, friction and motors. 
 | [`wiring/`](wiring/README.md) | The wiring, as drawn today |
 | [`docs/`](docs/status.md) | What is checked and what is not |
 
-The robot has 15 Dynamixel XL330-M288-T servos, an OpenRB-150 board, a Raspberry Pi Zero 2 W and one camera battery.
+The robot has 15 Dynamixel XL330-M288-T servos, an OpenRB-150 board, a Raspberry Pi Zero 2 W and one camera battery. It also
+needs [107 screws](docs/screws.md) and 6 idlers, the free discs on the back of some servos, which are sold apart.
 In the 3D model, the servos, the OpenRB board and the 5 V converter are plain blocks: we do not redistribute their makers'
 files. Download them from [ROBOTIS](https://www.robotis.com) and [Pololu](https://www.pololu.com/product/4091).
 
