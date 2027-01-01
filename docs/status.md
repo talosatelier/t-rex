@@ -16,8 +16,9 @@
   [The numbers, and what is missing](../v1-preview/README.md).
 
 ## Known problems
-- **The legs would not last.** Calculated fatigue life walking: thigh and shin, less than 1 hour; hip bracket, about 2.
-- **The first feet** would last less than 1 hour, printed standing up.
+- **The legs are too weak for long walks,** by our own calculation: thigh, hip bracket and shin. V1 changes their shape.
+- **The first feet** are too weak as well, printed standing up.
+- We used to give hours here. They came from a calculation with a mistake in it, so we took them out while we redo it.
 - **The tongue and the jaw overlap** by about 7 mm³.
 - **The strength of the ring that holds the neck** is not checked.
 - **The roar** falls over in 40 of 48 tests with the motor curve published by the maker.

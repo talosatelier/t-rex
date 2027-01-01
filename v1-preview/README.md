@@ -29,7 +29,8 @@ The policy of the beta fell almost every time on these soles with soft rubber: i
 
 ## Not done yet
 
-- **The legs are still those of the beta,** and by our own calculation they would crack within hours. Do not print it.
+- **The legs are still those of the beta,** and by our own calculation they are too weak for long walks.
+  Nobody has printed it yet. If you do, tell us [how it went](https://github.com/talosatelier/t-rex/issues).
 - **The sole is only its outer shape.** How stiff it is depends on how it is printed inside, and nobody has tested that.
 - Not tested with these feet: bumps, turning, the roar and the ball.
 
