@@ -15,9 +15,16 @@
 
 <p align="center"><sub>Everything here is a physics simulation. Walking is learned. The roar and the ball are motions written by hand.</sub></p>
 
-> [!WARNING]
-> **Do not print it or buy the parts yet.** By our own calculation, the thigh, the hip bracket and the shin of this version
-> would crack after 0.5 to 2 hours of walking. We are changing their shape for V1.
+> [!IMPORTANT]
+> **Nobody has printed it yet. Want to be the first?** Print it, check it and tell us how it went: what fits, what does not
+> and what breaks. Every report makes the next version better. Open an [issue](https://github.com/talosatelier/t-rex/issues)
+> or write in [Discussions](https://github.com/talosatelier/t-rex/discussions).
+>
+> **Before you start, what we already know:**
+> - By our own calculation, the legs of this version are too weak for long walks. V1 changes their shape. If you want a robot
+>   that walks, wait for V1 before you buy the servos.
+> - There are no print settings and no assembly guide yet.
+> - The [wiring](wiring/README.md) has never been tried with real wire. Do not solder from it, and do not connect a battery.
 
 ## What you can do today
 
