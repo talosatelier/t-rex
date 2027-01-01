@@ -25,7 +25,8 @@
   We used to say here that the shin passes less than 0.5 mm from the tray while walking: that came from an old walk. With the
   walk of the V1 preview it stays more than 4 mm away, in simulation. With the walk of this beta it is not measured.
 - **The tongue and the jaw overlap** by about 7 mm³.
-- **The strength of the ring that holds the neck** is not checked.
+- **The strength of the neck,** and of the torso frame that holds it, is being worked out again: our calculation had a mistake in
+  it. The ring of that frame was never checked.
 - **The roar** falls over in 40 of 48 tests with the motor curve published by the maker.
 
 ## Not done
