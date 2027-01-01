@@ -19,6 +19,9 @@
 - **The legs are too weak for long walks,** by our own calculation: thigh, hip bracket and shin. V1 changes their shape.
 - **The first feet** are too weak as well, printed standing up.
 - We used to give hours here. They came from a calculation with a mistake in it, so we took them out while we redo it.
+- **The rear support of the hip roll servo is loose.** Its slot is 2.3 mm wide for a 2 mm screw, and nothing tightens it.
+- **The leg joints have some play.** The holes are 2.4 mm for 2 mm screws, so a part can turn a little if a screw loosens.
+- **The shin passes very close to the battery tray:** less than 0.5 mm while walking. With that play it could touch.
 - **The tongue and the jaw overlap** by about 7 mm³.
 - **The strength of the ring that holds the neck** is not checked.
 - **The roar** falls over in 40 of 48 tests with the motor curve published by the maker.
