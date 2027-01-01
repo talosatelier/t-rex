@@ -21,7 +21,9 @@
 - We used to give hours here. They came from a calculation with a mistake in it, so we took them out while we redo it.
 - **The rear support of the hip roll servo is loose.** Its slot is 2.3 mm wide for a 2 mm screw, and nothing tightens it.
 - **The leg joints have some play.** The holes are 2.4 mm for 2 mm screws, so a part can turn a little if a screw loosens.
-- **The shin passes very close to the battery tray:** less than 0.5 mm while walking. With that play it could touch.
+- **In some extreme poses, parts of the leg overlap** the battery tray, the casing or the foot, by up to 0.6 mm in the model.
+  We used to say here that the shin passes less than 0.5 mm from the tray while walking: that came from an old walk. With the
+  walk of the V1 preview it stays more than 4 mm away, in simulation. With the walk of this beta it is not measured.
 - **The tongue and the jaw overlap** by about 7 mm³.
 - **The strength of the ring that holds the neck** is not checked.
 - **The roar** falls over in 40 of 48 tests with the motor curve published by the maker.
