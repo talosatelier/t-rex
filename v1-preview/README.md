@@ -32,7 +32,10 @@ The policy of the beta fell almost every time on these soles with soft rubber: i
 - **The legs are still those of the beta,** and by our own calculation they are too weak for long walks.
   Nobody has printed it yet. If you do, tell us [how it went](https://github.com/talosatelier/t-rex/issues).
 - **The sole is only its outer shape.** How stiff it is depends on how it is printed inside, and nobody has tested that.
-- Not tested with these feet: bumps, turning, the roar and the ball.
+- **The ball motion of the beta does not work with these feet:** it falls over in 48 of 48 tests. It has to be written again.
+- **Bumps slow it down.** On ±3 mm bumps, asked for 0.10 m/s, with medium rubber (20 N/mm): 1 of 192 falls and it makes
+  0.08 m/s. With the weaker motor curve, 2 of 192 fall and it makes 0.06 m/s.
+- Not tested with these feet: turning and the roar.
 
 ## Files
 
